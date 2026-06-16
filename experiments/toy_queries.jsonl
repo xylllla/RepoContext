@@ -1,0 +1,5 @@
+{"query": "Where is user authentication handled?", "gold_files": ["auth.py"], "gold_symbols": ["AuthService", "AuthService.login"]}
+{"query": "How does login verify password?", "gold_files": ["auth.py", "utils.py"], "gold_symbols": ["AuthService.login", "verify_password"]}
+{"query": "Where is session token created and saved?", "gold_files": ["auth.py", "utils.py", "db.py"], "gold_symbols": ["make_session_token", "UserDatabase.save_user_session", "AuthService.login"]}
+{"query": "Find the database lookup for user email", "gold_files": ["db.py"], "gold_symbols": ["UserDatabase.find_user_by_email"]}
+{"query": "Which code checks whether a user is an admin?", "gold_files": ["auth.py"], "gold_symbols": ["AuthService.is_admin"]}
