@@ -1,0 +1,310 @@
+{
+  "aggregate": {
+    "candidate_coverage": {
+      "file": {
+        "applicable_task_count": 1,
+        "fully_covered_tasks": 1,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 1
+      },
+      "symbol_complete": {
+        "applicable_task_count": 1,
+        "fully_covered_tasks": 1,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 1
+      },
+      "symbol_partial": {
+        "applicable_task_count": 0,
+        "fully_covered_tasks": 0,
+        "incomplete_tasks": 0,
+        "mean_coverage": null,
+        "task_count": 0
+      },
+      "symbol_unavailable": {
+        "applicable_task_count": 0,
+        "fully_covered_tasks": 0,
+        "incomplete_tasks": 0,
+        "mean_coverage": null,
+        "task_count": 0
+      }
+    },
+    "difficulty_groups": {
+      "explicit_file_false": {
+        "file": {
+          "FileHit@1": 1.0,
+          "FileHit@3": 1.0,
+          "FileHit@5": 1.0,
+          "FileMRR@5": 1.0,
+          "FileRecall@1": 1.0,
+          "FileRecall@3": 1.0,
+          "FileRecall@5": 1.0,
+          "task_count": 1
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 1.0,
+          "SymbolHit@3": 1.0,
+          "SymbolHit@5": 1.0,
+          "SymbolMRR@5": 1.0,
+          "SymbolRecall@1": 1.0,
+          "SymbolRecall@3": 1.0,
+          "SymbolRecall@5": 1.0,
+          "task_count": 1
+        },
+        "task_count": 1
+      },
+      "explicit_file_true": {
+        "file": {
+          "task_count": 0
+        },
+        "symbol_complete": {
+          "task_count": 0
+        },
+        "task_count": 0
+      },
+      "explicit_symbol_false": {
+        "file": {
+          "FileHit@1": 1.0,
+          "FileHit@3": 1.0,
+          "FileHit@5": 1.0,
+          "FileMRR@5": 1.0,
+          "FileRecall@1": 1.0,
+          "FileRecall@3": 1.0,
+          "FileRecall@5": 1.0,
+          "task_count": 1
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 1.0,
+          "SymbolHit@3": 1.0,
+          "SymbolHit@5": 1.0,
+          "SymbolMRR@5": 1.0,
+          "SymbolRecall@1": 1.0,
+          "SymbolRecall@3": 1.0,
+          "SymbolRecall@5": 1.0,
+          "task_count": 1
+        },
+        "task_count": 1
+      },
+      "explicit_symbol_true": {
+        "file": {
+          "task_count": 0
+        },
+        "symbol_complete": {
+          "task_count": 0
+        },
+        "task_count": 0
+      },
+      "multi_file_false": {
+        "file": {
+          "FileHit@1": 1.0,
+          "FileHit@3": 1.0,
+          "FileHit@5": 1.0,
+          "FileMRR@5": 1.0,
+          "FileRecall@1": 1.0,
+          "FileRecall@3": 1.0,
+          "FileRecall@5": 1.0,
+          "task_count": 1
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 1.0,
+          "SymbolHit@3": 1.0,
+          "SymbolHit@5": 1.0,
+          "SymbolMRR@5": 1.0,
+          "SymbolRecall@1": 1.0,
+          "SymbolRecall@3": 1.0,
+          "SymbolRecall@5": 1.0,
+          "task_count": 1
+        },
+        "task_count": 1
+      },
+      "multi_file_true": {
+        "file": {
+          "task_count": 0
+        },
+        "symbol_complete": {
+          "task_count": 0
+        },
+        "task_count": 0
+      }
+    },
+    "file": {
+      "FileHit@1": 1.0,
+      "FileHit@3": 1.0,
+      "FileHit@5": 1.0,
+      "FileMRR@5": 1.0,
+      "FileRecall@1": 1.0,
+      "FileRecall@3": 1.0,
+      "FileRecall@5": 1.0,
+      "task_count": 1
+    },
+    "symbol_complete": {
+      "SymbolHit@1": 1.0,
+      "SymbolHit@3": 1.0,
+      "SymbolHit@5": 1.0,
+      "SymbolMRR@5": 1.0,
+      "SymbolRecall@1": 1.0,
+      "SymbolRecall@3": 1.0,
+      "SymbolRecall@5": 1.0,
+      "task_count": 1
+    },
+    "symbol_partial": {
+      "task_count": 0
+    },
+    "symbol_unavailable": {
+      "task_count": 0
+    },
+    "task_count": 1
+  },
+  "display_name": "Dense (CodeRankEmbed)",
+  "evaluation_protocol_version": "0.1",
+  "method": "dense_coderank",
+  "method_config": {
+    "ann": "none; exact cosine ranking over all candidates",
+    "batch_size": 1,
+    "device": "cpu",
+    "display_name": "Dense (CodeRankEmbed)",
+    "document_representation": "CodeChunk.text",
+    "document_representation_version": "dense-code-v1",
+    "embedding_dimension": 768,
+    "family": "dense-code",
+    "max_seq_length": 8192,
+    "method_id": "dense_coderank",
+    "model_id": "nomic-ai/CodeRankEmbed",
+    "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+    "normalize_embeddings": true,
+    "query_prefix": "Represent this query for searching relevant code: ",
+    "query_source": "DatasetInstance.query",
+    "similarity": "cosine",
+    "tie_break": "score descending, then candidate identity ascending",
+    "trust_remote_code": true
+  },
+  "method_family": "dense-code",
+  "method_id": "dense_coderank",
+  "random_note": null,
+  "requested_method": "dense_coderank",
+  "tasks": [
+    {
+      "base_commit": "22623bd8c265b78b161542663ee980738441c307",
+      "candidate_count": 554,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "0697e305d24c4d7bb318d29a70ac2e35bc8cf7c93de5583f6bf62c151709f097",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 1,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\1e4d38ab268939072fa0793d2cf22268d7605c1ea23ae322d83f66cfe7aa8831",
+        "cache_size_bytes": 1773757,
+        "candidate_count": 554,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 47824,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.10421160003170371,
+        "query_token_count": 93,
+        "query_truncated": false,
+        "truncated_candidate_count": 7,
+        "truncated_candidate_ratio": 0.01263537906137184
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "requests/models.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 395,
+          "file": "requests/models.py",
+          "start_line": 388,
+          "symbol": "PreparedRequest.prepare_content_length",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "psf__requests-1142",
+      "repo": "psf/requests",
+      "retrieved": [
+        {
+          "chunk_type": "method",
+          "end_line": 395,
+          "file": "requests/models.py",
+          "rank": 1,
+          "score": 0.44767990708351135,
+          "start_line": 388,
+          "symbol": "PreparedRequest.prepare_content_length"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 240,
+          "file": "test_requests.py",
+          "rank": 2,
+          "score": 0.3709920048713684,
+          "start_line": 234,
+          "symbol": "RequestsTestCase.test_unicode_get"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 82,
+          "file": "test_requests.py",
+          "rank": 3,
+          "score": 0.33518707752227783,
+          "start_line": 76,
+          "symbol": "RequestsTestCase.test_HTTP_200_OK_GET_ALTERNATIVE"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 86,
+          "file": "test_requests.py",
+          "rank": 4,
+          "score": 0.2960376739501953,
+          "start_line": 84,
+          "symbol": "RequestsTestCase.test_HTTP_302_ALLOW_REDIRECT_GET"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 165,
+          "file": "requests/auth.py",
+          "rank": 5,
+          "score": 0.2828138470649719,
+          "start_line": 144,
+          "symbol": "HTTPDigestAuth.handle_401"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 1.0,
+        "SymbolHit@3": 1.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 1.0,
+        "SymbolRecall@1": 1.0,
+        "SymbolRecall@3": 1.0,
+        "SymbolRecall@5": 1.0
+      }
+    }
+  ],
+  "top_k": 5
+}

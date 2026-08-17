@@ -6,3 +6,7 @@ results.md
 
 # Python packaging artifacts
 *.egg-info/
+
+# Local repository/data caches
+data/cache/
+.cache/repos/

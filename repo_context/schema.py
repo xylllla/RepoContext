@@ -6,7 +6,7 @@ from typing import Any
 
 
 @dataclass(frozen=True)
-class CodeChunk:
+class CodeChunk: #定义核心数据结构：可被检索的代码片段
     """A retrievable unit of repository context."""
 
     chunk_id: str

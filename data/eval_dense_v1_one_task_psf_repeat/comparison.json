@@ -1,0 +1,190 @@
+{
+  "methods": {
+    "dense_coderank": {
+      "aggregate": {
+        "candidate_coverage": {
+          "file": {
+            "applicable_task_count": 1,
+            "fully_covered_tasks": 1,
+            "incomplete_tasks": 0,
+            "mean_coverage": 1.0,
+            "task_count": 1
+          },
+          "symbol_complete": {
+            "applicable_task_count": 1,
+            "fully_covered_tasks": 1,
+            "incomplete_tasks": 0,
+            "mean_coverage": 1.0,
+            "task_count": 1
+          },
+          "symbol_partial": {
+            "applicable_task_count": 0,
+            "fully_covered_tasks": 0,
+            "incomplete_tasks": 0,
+            "mean_coverage": null,
+            "task_count": 0
+          },
+          "symbol_unavailable": {
+            "applicable_task_count": 0,
+            "fully_covered_tasks": 0,
+            "incomplete_tasks": 0,
+            "mean_coverage": null,
+            "task_count": 0
+          }
+        },
+        "difficulty_groups": {
+          "explicit_file_false": {
+            "file": {
+              "FileHit@1": 1.0,
+              "FileHit@3": 1.0,
+              "FileHit@5": 1.0,
+              "FileMRR@5": 1.0,
+              "FileRecall@1": 1.0,
+              "FileRecall@3": 1.0,
+              "FileRecall@5": 1.0,
+              "task_count": 1
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 1.0,
+              "SymbolHit@3": 1.0,
+              "SymbolHit@5": 1.0,
+              "SymbolMRR@5": 1.0,
+              "SymbolRecall@1": 1.0,
+              "SymbolRecall@3": 1.0,
+              "SymbolRecall@5": 1.0,
+              "task_count": 1
+            },
+            "task_count": 1
+          },
+          "explicit_file_true": {
+            "file": {
+              "task_count": 0
+            },
+            "symbol_complete": {
+              "task_count": 0
+            },
+            "task_count": 0
+          },
+          "explicit_symbol_false": {
+            "file": {
+              "FileHit@1": 1.0,
+              "FileHit@3": 1.0,
+              "FileHit@5": 1.0,
+              "FileMRR@5": 1.0,
+              "FileRecall@1": 1.0,
+              "FileRecall@3": 1.0,
+              "FileRecall@5": 1.0,
+              "task_count": 1
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 1.0,
+              "SymbolHit@3": 1.0,
+              "SymbolHit@5": 1.0,
+              "SymbolMRR@5": 1.0,
+              "SymbolRecall@1": 1.0,
+              "SymbolRecall@3": 1.0,
+              "SymbolRecall@5": 1.0,
+              "task_count": 1
+            },
+            "task_count": 1
+          },
+          "explicit_symbol_true": {
+            "file": {
+              "task_count": 0
+            },
+            "symbol_complete": {
+              "task_count": 0
+            },
+            "task_count": 0
+          },
+          "multi_file_false": {
+            "file": {
+              "FileHit@1": 1.0,
+              "FileHit@3": 1.0,
+              "FileHit@5": 1.0,
+              "FileMRR@5": 1.0,
+              "FileRecall@1": 1.0,
+              "FileRecall@3": 1.0,
+              "FileRecall@5": 1.0,
+              "task_count": 1
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 1.0,
+              "SymbolHit@3": 1.0,
+              "SymbolHit@5": 1.0,
+              "SymbolMRR@5": 1.0,
+              "SymbolRecall@1": 1.0,
+              "SymbolRecall@3": 1.0,
+              "SymbolRecall@5": 1.0,
+              "task_count": 1
+            },
+            "task_count": 1
+          },
+          "multi_file_true": {
+            "file": {
+              "task_count": 0
+            },
+            "symbol_complete": {
+              "task_count": 0
+            },
+            "task_count": 0
+          }
+        },
+        "file": {
+          "FileHit@1": 1.0,
+          "FileHit@3": 1.0,
+          "FileHit@5": 1.0,
+          "FileMRR@5": 1.0,
+          "FileRecall@1": 1.0,
+          "FileRecall@3": 1.0,
+          "FileRecall@5": 1.0,
+          "task_count": 1
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 1.0,
+          "SymbolHit@3": 1.0,
+          "SymbolHit@5": 1.0,
+          "SymbolMRR@5": 1.0,
+          "SymbolRecall@1": 1.0,
+          "SymbolRecall@3": 1.0,
+          "SymbolRecall@5": 1.0,
+          "task_count": 1
+        },
+        "symbol_partial": {
+          "task_count": 0
+        },
+        "symbol_unavailable": {
+          "task_count": 0
+        },
+        "task_count": 1
+      },
+      "display_name": "Dense (CodeRankEmbed)",
+      "evaluation_protocol_version": "0.1",
+      "method_config": {
+        "ann": "none; exact cosine ranking over all candidates",
+        "batch_size": 1,
+        "device": "cpu",
+        "display_name": "Dense (CodeRankEmbed)",
+        "document_representation": "CodeChunk.text",
+        "document_representation_version": "dense-code-v1",
+        "embedding_dimension": 768,
+        "family": "dense-code",
+        "max_seq_length": 8192,
+        "method_id": "dense_coderank",
+        "model_id": "nomic-ai/CodeRankEmbed",
+        "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+        "normalize_embeddings": true,
+        "query_prefix": "Represent this query for searching relevant code: ",
+        "query_source": "DatasetInstance.query",
+        "similarity": "cosine",
+        "tie_break": "score descending, then candidate identity ascending",
+        "trust_remote_code": true
+      },
+      "method_family": "dense-code",
+      "method_id": "dense_coderank",
+      "random_note": null,
+      "requested_method": "dense_coderank",
+      "top_k": 5
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "methods": {
+    "random": {
+      "aggregate": {
+        "candidate_coverage": {
+          "file": {
+            "applicable_task_count": 10,
+            "fully_covered_tasks": 10,
+            "incomplete_tasks": 0,
+            "mean_coverage": 1.0,
+            "task_count": 10
+          },
+          "symbol_complete": {
+            "applicable_task_count": 7,
+            "fully_covered_tasks": 7,
+            "incomplete_tasks": 0,
+            "mean_coverage": 1.0,
+            "task_count": 7
+          },
+          "symbol_partial": {
+            "applicable_task_count": 3,
+            "fully_covered_tasks": 3,
+            "incomplete_tasks": 0,
+            "mean_coverage": 1.0,
+            "task_count": 3
+          },
+          "symbol_unavailable": {
+            "applicable_task_count": 0,
+            "fully_covered_tasks": 0,
+            "incomplete_tasks": 0,
+            "mean_coverage": null,
+            "task_count": 0
+          }
+        },
+        "difficulty_groups": {
+          "explicit_file_false": {
+            "file": {
+              "FileHit@1": 0.0,
+              "FileHit@3": 0.0,
+              "FileHit@5": 0.14285714285714285,
+              "FileMRR@5": 0.028571428571428574,
+              "FileRecall@1": 0.0,
+              "FileRecall@3": 0.0,
+              "FileRecall@5": 0.14285714285714285,
+              "task_count": 7
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 0.0,
+              "SymbolHit@3": 0.0,
+              "SymbolHit@5": 0.0,
+              "SymbolMRR@5": 0.0,
+              "SymbolRecall@1": 0.0,
+              "SymbolRecall@3": 0.0,
+              "SymbolRecall@5": 0.0,
+              "task_count": 5
+            },
+            "task_count": 7
+          },
+          "explicit_file_true": {
+            "file": {
+              "FileHit@1": 0.0,
+              "FileHit@3": 0.0,
+              "FileHit@5": 0.0,
+              "FileMRR@5": 0.0,
+              "FileRecall@1": 0.0,
+              "FileRecall@3": 0.0,
+              "FileRecall@5": 0.0,
+              "task_count": 3
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 0.0,
+              "SymbolHit@3": 0.0,
+              "SymbolHit@5": 0.0,
+              "SymbolMRR@5": 0.0,
+              "SymbolRecall@1": 0.0,
+              "SymbolRecall@3": 0.0,
+              "SymbolRecall@5": 0.0,
+              "task_count": 2
+            },
+            "task_count": 3
+          },
+          "explicit_symbol_false": {
+            "file": {
+              "FileHit@1": 0.0,
+              "FileHit@3": 0.0,
+              "FileHit@5": 0.16666666666666666,
+              "FileMRR@5": 0.03333333333333333,
+              "FileRecall@1": 0.0,
+              "FileRecall@3": 0.0,
+              "FileRecall@5": 0.16666666666666666,
+              "task_count": 6
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 0.0,
+              "SymbolHit@3": 0.0,
+              "SymbolHit@5": 0.0,
+              "SymbolMRR@5": 0.0,
+              "SymbolRecall@1": 0.0,
+              "SymbolRecall@3": 0.0,
+              "SymbolRecall@5": 0.0,
+              "task_count": 5
+            },
+            "task_count": 6
+          },
+          "explicit_symbol_true": {
+            "file": {
+              "FileHit@1": 0.0,
+              "FileHit@3": 0.0,
+              "FileHit@5": 0.0,
+              "FileMRR@5": 0.0,
+              "FileRecall@1": 0.0,
+              "FileRecall@3": 0.0,
+              "FileRecall@5": 0.0,
+              "task_count": 4
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 0.0,
+              "SymbolHit@3": 0.0,
+              "SymbolHit@5": 0.0,
+              "SymbolMRR@5": 0.0,
+              "SymbolRecall@1": 0.0,
+              "SymbolRecall@3": 0.0,
+              "SymbolRecall@5": 0.0,
+              "task_count": 2
+            },
+            "task_count": 4
+          },
+          "multi_file_false": {
+            "file": {
+              "FileHit@1": 0.0,
+              "FileHit@3": 0.0,
+              "FileHit@5": 0.1111111111111111,
+              "FileMRR@5": 0.022222222222222223,
+              "FileRecall@1": 0.0,
+              "FileRecall@3": 0.0,
+              "FileRecall@5": 0.1111111111111111,
+              "task_count": 9
+            },
+            "symbol_complete": {
+              "SymbolHit@1": 0.0,
+              "SymbolHit@3": 0.0,
+              "SymbolHit@5": 0.0,
+              "SymbolMRR@5": 0.0,
+              "SymbolRecall@1": 0.0,
+              "SymbolRecall@3": 0.0,
+              "SymbolRecall@5": 0.0,
+              "task_count": 7
+            },
+            "task_count": 9
+          },
+          "multi_file_true": {
+            "file": {
+              "FileHit@1": 0.0,
+              "FileHit@3": 0.0,
+              "FileHit@5": 0.0,
+              "FileMRR@5": 0.0,
+              "FileRecall@1": 0.0,
+              "FileRecall@3": 0.0,
+              "FileRecall@5": 0.0,
+              "task_count": 1
+            },
+            "symbol_complete": {
+              "task_count": 0
+            },
+            "task_count": 1
+          }
+        },
+        "file": {
+          "FileHit@1": 0.0,
+          "FileHit@3": 0.0,
+          "FileHit@5": 0.1,
+          "FileMRR@5": 0.02,
+          "FileRecall@1": 0.0,
+          "FileRecall@3": 0.0,
+          "FileRecall@5": 0.1,
+          "task_count": 10
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.0,
+          "SymbolHit@3": 0.0,
+          "SymbolHit@5": 0.0,
+          "SymbolMRR@5": 0.0,
+          "SymbolRecall@1": 0.0,
+          "SymbolRecall@3": 0.0,
+          "SymbolRecall@5": 0.0,
+          "task_count": 7
+        },
+        "symbol_partial": {
+          "task_count": 3
+        },
+        "symbol_unavailable": {
+          "task_count": 0
+        },
+        "task_count": 10
+      },
+      "display_name": "Random",
+      "evaluation_protocol_version": "0.1",
+      "method_config": {
+        "deterministic_algorithm": "sort candidates by file_path, symbol, chunk_type, start_line, end_line; derive random seed from SHA-256(global_seed + query); shuffle with random.Random",
+        "display_name": "Random",
+        "family": "random",
+        "method_id": "random",
+        "seed": 42,
+        "tie_break": "not applicable after deterministic shuffle over sorted candidate identities"
+      },
+      "method_family": "random",
+      "method_id": "random",
+      "random_note": "Random baseline is deterministic for the same seed, query, and candidate fingerprint.",
+      "requested_method": "random",
+      "top_k": 5
+    }
+  }
+}

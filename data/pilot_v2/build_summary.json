@@ -1,0 +1,61 @@
+{
+  "accepted": 10,
+  "accounting_invariants": {
+    "processed_equals_accepted_plus_filtered": true,
+    "scanned_equals_processed_plus_skipped_repo_cap": true
+  },
+  "attempted": 10,
+  "attempted_definition": "deprecated alias for processed",
+  "filter_reason_counts": {},
+  "filter_reasons": {},
+  "filtered": 0,
+  "no_base_symbol": 2,
+  "processed": 10,
+  "repositories_represented": [
+    "astropy/astropy",
+    "django/django",
+    "mwaskom/seaborn",
+    "pallets/flask",
+    "psf/requests",
+    "pydata/xarray",
+    "pylint-dev/pylint",
+    "pytest-dev/pytest",
+    "scikit-learn/scikit-learn",
+    "sphinx-doc/sphinx"
+  ],
+  "scanned": 10,
+  "skipped_repo_cap": 0,
+  "source_fields": [
+    "FAIL_TO_PASS",
+    "PASS_TO_PASS",
+    "base_commit",
+    "created_at",
+    "difficulty",
+    "environment_setup_commit",
+    "hints_text",
+    "instance_id",
+    "patch",
+    "problem_statement",
+    "repo",
+    "test_patch",
+    "version"
+  ],
+  "symbol_status": {
+    "complete": 7,
+    "partial": 3
+  },
+  "symbol_unavailable": 4,
+  "tasks_per_repository": {
+    "astropy/astropy": 1,
+    "django/django": 1,
+    "mwaskom/seaborn": 1,
+    "pallets/flask": 1,
+    "psf/requests": 1,
+    "pydata/xarray": 1,
+    "pylint-dev/pylint": 1,
+    "pytest-dev/pytest": 1,
+    "scikit-learn/scikit-learn": 1,
+    "sphinx-doc/sphinx": 1
+  },
+  "unresolved": 0
+}

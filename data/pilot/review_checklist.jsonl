@@ -1,0 +1,10 @@
+{"instance_id": "astropy__astropy-12907", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "astropy__astropy-14365", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "astropy__astropy-14995", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "astropy__astropy-6938", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "astropy__astropy-7746", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "django__django-11133", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "django__django-11179", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "django__django-11283", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "django__django-11422", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}
+{"instance_id": "django__django-11564", "query_ok": null, "base_commit_ok": null, "edit_files_ok": null, "edit_symbols_ok": null, "symbol_status_ok": null, "leakage_detected": null, "notes": ""}

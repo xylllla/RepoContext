@@ -1,0 +1,1293 @@
+{
+  "aggregate": {
+    "candidate_coverage": {
+      "file": {
+        "fully_covered_tasks": 10,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 10
+      },
+      "symbol_complete": {
+        "fully_covered_tasks": 7,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 7
+      },
+      "symbol_partial": {
+        "fully_covered_tasks": 3,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 3
+      },
+      "symbol_unavailable": {
+        "fully_covered_tasks": 0,
+        "incomplete_tasks": 0,
+        "mean_coverage": null,
+        "task_count": 0
+      }
+    },
+    "difficulty_groups": {
+      "explicit_file_false": {
+        "file": {
+          "FileHit@1": 0.2857142857142857,
+          "FileHit@3": 0.2857142857142857,
+          "FileHit@5": 0.5714285714285714,
+          "FileMRR@5": 0.35000000000000003,
+          "FileRecall@1": 0.2857142857142857,
+          "FileRecall@3": 0.2857142857142857,
+          "FileRecall@5": 0.5714285714285714,
+          "task_count": 7
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.2,
+          "SymbolHit@3": 0.2,
+          "SymbolHit@5": 0.4,
+          "SymbolMRR@5": 0.24,
+          "SymbolRecall@1": 0.06666666666666667,
+          "SymbolRecall@3": 0.13333333333333333,
+          "SymbolRecall@5": 0.3333333333333333,
+          "task_count": 5
+        },
+        "task_count": 7
+      },
+      "explicit_file_true": {
+        "file": {
+          "FileHit@1": 0.3333333333333333,
+          "FileHit@3": 1.0,
+          "FileHit@5": 1.0,
+          "FileMRR@5": 0.5555555555555555,
+          "FileRecall@1": 0.3333333333333333,
+          "FileRecall@3": 1.0,
+          "FileRecall@5": 1.0,
+          "task_count": 3
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.0,
+          "SymbolHit@3": 0.0,
+          "SymbolHit@5": 0.0,
+          "SymbolMRR@5": 0.0,
+          "SymbolRecall@1": 0.0,
+          "SymbolRecall@3": 0.0,
+          "SymbolRecall@5": 0.0,
+          "task_count": 2
+        },
+        "task_count": 3
+      },
+      "explicit_symbol_false": {
+        "file": {
+          "FileHit@1": 0.3333333333333333,
+          "FileHit@3": 0.5,
+          "FileHit@5": 0.5,
+          "FileMRR@5": 0.3888888888888889,
+          "FileRecall@1": 0.3333333333333333,
+          "FileRecall@3": 0.5,
+          "FileRecall@5": 0.5,
+          "task_count": 6
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.0,
+          "SymbolHit@3": 0.0,
+          "SymbolHit@5": 0.0,
+          "SymbolMRR@5": 0.0,
+          "SymbolRecall@1": 0.0,
+          "SymbolRecall@3": 0.0,
+          "SymbolRecall@5": 0.0,
+          "task_count": 5
+        },
+        "task_count": 6
+      },
+      "explicit_symbol_true": {
+        "file": {
+          "FileHit@1": 0.25,
+          "FileHit@3": 0.5,
+          "FileHit@5": 1.0,
+          "FileMRR@5": 0.4458333333333333,
+          "FileRecall@1": 0.25,
+          "FileRecall@3": 0.5,
+          "FileRecall@5": 1.0,
+          "task_count": 4
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.5,
+          "SymbolHit@3": 0.5,
+          "SymbolHit@5": 1.0,
+          "SymbolMRR@5": 0.6,
+          "SymbolRecall@1": 0.16666666666666666,
+          "SymbolRecall@3": 0.3333333333333333,
+          "SymbolRecall@5": 0.8333333333333333,
+          "task_count": 2
+        },
+        "task_count": 4
+      },
+      "multi_file_false": {
+        "file": {
+          "FileHit@1": 0.3333333333333333,
+          "FileHit@3": 0.5555555555555556,
+          "FileHit@5": 0.7777777777777778,
+          "FileMRR@5": 0.4574074074074074,
+          "FileRecall@1": 0.3333333333333333,
+          "FileRecall@3": 0.5555555555555556,
+          "FileRecall@5": 0.7777777777777778,
+          "task_count": 9
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.14285714285714285,
+          "SymbolHit@3": 0.14285714285714285,
+          "SymbolHit@5": 0.2857142857142857,
+          "SymbolMRR@5": 0.17142857142857143,
+          "SymbolRecall@1": 0.047619047619047616,
+          "SymbolRecall@3": 0.09523809523809523,
+          "SymbolRecall@5": 0.23809523809523808,
+          "task_count": 7
+        },
+        "task_count": 9
+      },
+      "multi_file_true": {
+        "file": {
+          "FileHit@1": 0.0,
+          "FileHit@3": 0.0,
+          "FileHit@5": 0.0,
+          "FileMRR@5": 0.0,
+          "FileRecall@1": 0.0,
+          "FileRecall@3": 0.0,
+          "FileRecall@5": 0.0,
+          "task_count": 1
+        },
+        "symbol_complete": {
+          "task_count": 0
+        },
+        "task_count": 1
+      }
+    },
+    "file": {
+      "FileHit@1": 0.3,
+      "FileHit@3": 0.5,
+      "FileHit@5": 0.7,
+      "FileMRR@5": 0.4116666666666666,
+      "FileRecall@1": 0.3,
+      "FileRecall@3": 0.5,
+      "FileRecall@5": 0.7,
+      "task_count": 10
+    },
+    "symbol_complete": {
+      "SymbolHit@1": 0.14285714285714285,
+      "SymbolHit@3": 0.14285714285714285,
+      "SymbolHit@5": 0.2857142857142857,
+      "SymbolMRR@5": 0.17142857142857143,
+      "SymbolRecall@1": 0.047619047619047616,
+      "SymbolRecall@3": 0.09523809523809523,
+      "SymbolRecall@5": 0.23809523809523808,
+      "task_count": 7
+    },
+    "symbol_partial": {
+      "task_count": 3
+    },
+    "symbol_unavailable": {
+      "task_count": 0
+    },
+    "task_count": 10
+  },
+  "method": "bm25",
+  "random_note": null,
+  "tasks": [
+    {
+      "base_commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607",
+      "candidate_count": 17599,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "6588641ca35b2b27a9cb3cd618d3e50647f48a44ee8c998f35d4de3e2260a147",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "astropy/modeling/separable.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 247,
+          "file": "astropy/modeling/separable.py",
+          "start_line": 219,
+          "symbol": "_cstack",
+          "symbol_type": "function"
+        }
+      ],
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 102,
+          "file": "astropy/modeling/separable.py",
+          "rank": 1,
+          "score": 871.0145406205168,
+          "start_line": 66,
+          "symbol": "separability_matrix"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 63,
+          "file": "astropy/modeling/separable.py",
+          "rank": 2,
+          "score": 752.5238665765269,
+          "start_line": 27,
+          "symbol": "is_separable"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 890,
+          "file": "astropy/modeling/tests/test_core.py",
+          "rank": 3,
+          "score": 526.4134062452,
+          "start_line": 862,
+          "symbol": "test__validate_input_shape"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 699,
+          "file": "astropy/nddata/bitmask.py",
+          "rank": 4,
+          "score": 505.57031654106004,
+          "start_line": 466,
+          "symbol": "bitfield_to_boolean_mask"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 2793,
+          "file": "astropy/modeling/core.py",
+          "rank": 5,
+          "score": 503.1609522644924,
+          "start_line": 501,
+          "symbol": "Model"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "b9cf764be62e77b4777b3a75ec256f6209a57671",
+      "candidate_count": 29830,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "4b1c68c06b9bbf46b3643914c4a961bfb001ead7d2f66bdfc57e52f99d8d75e6",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.2,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "django/core/validators.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 149,
+          "file": "django/core/validators.py",
+          "start_line": 74,
+          "symbol": "URLValidator",
+          "symbol_type": "class"
+        }
+      ],
+      "instance_id": "django__django-10097",
+      "repo": "django/django",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 382,
+          "file": "django/utils/http.py",
+          "rank": 1,
+          "score": 1126.8128508362772,
+          "start_line": 356,
+          "symbol": "_is_safe_url"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 326,
+          "file": "django/middleware/csrf.py",
+          "rank": 2,
+          "score": 1093.4667245893293,
+          "start_line": 132,
+          "symbol": "CsrfViewMiddleware"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 312,
+          "file": "django/middleware/csrf.py",
+          "rank": 3,
+          "score": 1092.4284193612395,
+          "start_line": 205,
+          "symbol": "CsrfViewMiddleware.process_view"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 366,
+          "file": "tests/auth_tests/test_views.py",
+          "rank": 4,
+          "score": 998.5724757624503,
+          "start_line": 100,
+          "symbol": "PasswordResetTest"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 149,
+          "file": "django/core/validators.py",
+          "rank": 5,
+          "score": 962.3596372675222,
+          "start_line": 74,
+          "symbol": "URLValidator"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 0.2,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 1.0
+      }
+    },
+    {
+      "base_commit": "54cab15bdacfaa05a88fbc5502a5b322d99f148e",
+      "candidate_count": 2643,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "b15e5962c6596e670084aeb642e7bff9b51981d10f686d0450185c3b1b0aa003",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 2,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 2,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.25,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "seaborn/_core/plot.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 1288,
+          "file": "seaborn/_core/plot.py",
+          "start_line": 1170,
+          "symbol": "Plotter._setup_scales",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 1649,
+          "file": "seaborn/_core/plot.py",
+          "start_line": 1628,
+          "symbol": "Plotter._finalize_figure",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3069",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "mwaskom/seaborn",
+      "retrieved": [
+        {
+          "chunk_type": "method",
+          "end_line": 1450,
+          "file": "seaborn/_oldcore.py",
+          "rank": 1,
+          "score": 708.9080470041132,
+          "start_line": 1359,
+          "symbol": "VectorPlotter.scale_categorical"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1450,
+          "file": "seaborn/_oldcore.py",
+          "rank": 2,
+          "score": 693.5140305920028,
+          "start_line": 613,
+          "symbol": "VectorPlotter"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 411,
+          "file": "seaborn/categorical.py",
+          "rank": 3,
+          "score": 663.7085275653021,
+          "start_line": 44,
+          "symbol": "_CategoricalPlotterNew"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 856,
+          "file": "seaborn/_core/plot.py",
+          "rank": 4,
+          "score": 648.1230289244121,
+          "start_line": 149,
+          "symbol": "Plot"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 168,
+          "file": "seaborn/categorical.py",
+          "rank": 5,
+          "score": 642.1398188206585,
+          "start_line": 121,
+          "symbol": "_CategoricalPlotterNew._hue_backcompat"
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "candidate_count": 967,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "7f4eae88879ca93f3e7b69f093b00bc4595820d737b263ad9448585724182388",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "src/flask/blueprints.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 206,
+          "file": "src/flask/blueprints.py",
+          "start_line": 172,
+          "symbol": "Blueprint.__init__",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "pallets__flask-5014",
+      "repo": "pallets/flask",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 133,
+          "file": "src/flask/wrappers.py",
+          "rank": 1,
+          "score": 106.7014334584466,
+          "start_line": 15,
+          "symbol": "Request"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 2228,
+          "file": "src/flask/app.py",
+          "rank": 2,
+          "score": 101.44612200169163,
+          "start_line": 105,
+          "symbol": "Flask"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 1716,
+          "file": "src/flask/app.py",
+          "rank": 3,
+          "score": 100.67437360114647,
+          "start_line": 1593,
+          "symbol": "Flask.url_for"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 770,
+          "file": "src/flask/scaffold.py",
+          "rank": 4,
+          "score": 95.65769388784709,
+          "start_line": 54,
+          "symbol": "Scaffold"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 520,
+          "file": "src/flask/app.py",
+          "rank": 5,
+          "score": 95.64756423020407,
+          "start_line": 367,
+          "symbol": "Flask.__init__"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "22623bd8c265b78b161542663ee980738441c307",
+      "candidate_count": 554,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "0697e305d24c4d7bb318d29a70ac2e35bc8cf7c93de5583f6bf62c151709f097",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "requests/models.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 395,
+          "file": "requests/models.py",
+          "start_line": 388,
+          "symbol": "PreparedRequest.prepare_content_length",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "psf__requests-1142",
+      "repo": "psf/requests",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 429,
+          "file": "requests/models.py",
+          "rank": 1,
+          "score": 217.30741777542943,
+          "start_line": 234,
+          "symbol": "PreparedRequest"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 657,
+          "file": "requests/models.py",
+          "rank": 2,
+          "score": 212.09228048399748,
+          "start_line": 432,
+          "symbol": "Response"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 142,
+          "file": "requests/packages/urllib3/request.py",
+          "rank": 3,
+          "score": 200.52819977650591,
+          "start_line": 18,
+          "symbol": "RequestMethods"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 142,
+          "file": "requests/packages/urllib3/request.py",
+          "rank": 4,
+          "score": 177.990760693102,
+          "start_line": 90,
+          "symbol": "RequestMethods.request_encode_body"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 386,
+          "file": "requests/models.py",
+          "rank": 5,
+          "score": 177.35387272247755,
+          "start_line": 332,
+          "symbol": "PreparedRequest.prepare_body"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614",
+      "candidate_count": 4915,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "96a25e17f159efb6bdce5e6c4d5ebae1228f3aa76fac2113265994a2a195e504",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.3333333333333333,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "xarray/core/variable.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 256,
+          "file": "xarray/core/variable.py",
+          "start_line": 189,
+          "symbol": "as_compatible_data",
+          "symbol_type": "function"
+        }
+      ],
+      "instance_id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 4337,
+          "file": "xarray/core/dataarray.py",
+          "rank": 1,
+          "score": 561.8143225004602,
+          "start_line": 221,
+          "symbol": "DataArray"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 6972,
+          "file": "xarray/core/dataset.py",
+          "rank": 2,
+          "score": 556.6387670096805,
+          "start_line": 512,
+          "symbol": "Dataset"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 2481,
+          "file": "xarray/core/variable.py",
+          "rank": 3,
+          "score": 535.4503040759221,
+          "start_line": 285,
+          "symbol": "Variable"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1501,
+          "file": "xarray/core/common.py",
+          "rank": 4,
+          "score": 534.4663610139571,
+          "start_line": 338,
+          "symbol": "DataWithCoords"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 59,
+          "file": "xarray/util/print_versions.py",
+          "rank": 5,
+          "score": 530.796734713402,
+          "start_line": 11,
+          "symbol": "get_sys_info"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "99589b08de8c5a2c6cc61e13a37420a868c80599",
+      "candidate_count": 6300,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 4,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 4,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "5e8b97e7970602c68cb5affeca56324c578e8eb6a5c17b536bca1e750ba09660",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 4,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 4,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "pylint/pyreverse/diagrams.py",
+        "pylint/pyreverse/inspector.py",
+        "pylint/pyreverse/utils.py",
+        "pylint/pyreverse/writer.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 132,
+          "file": "pylint/pyreverse/diagrams.py",
+          "start_line": 118,
+          "symbol": "ClassDiagram.class_names",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 224,
+          "file": "pylint/pyreverse/inspector.py",
+          "start_line": 192,
+          "symbol": "Linker.visit_assignname",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 237,
+          "file": "pylint/pyreverse/inspector.py",
+          "start_line": 227,
+          "symbol": "Linker.handle_assignattr_type",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 145,
+          "file": "pylint/pyreverse/writer.py",
+          "start_line": 126,
+          "symbol": "DotWriter.get_values",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-4551",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "pylint-dev/pylint",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 15,
+          "file": "tests/functional/n/no/no_self_argument_py37.py",
+          "rank": 1,
+          "score": 262.4691292677132,
+          "start_line": 6,
+          "symbol": "Toto"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 466,
+          "file": "pylint/lint/pylinter.py",
+          "rank": 2,
+          "score": 254.80382788346031,
+          "start_line": 170,
+          "symbol": "PyLinter.make_options"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 11,
+          "file": "tests/functional/n/no/no_self_argument_py37.py",
+          "rank": 3,
+          "score": 243.4429342863118,
+          "start_line": 8,
+          "symbol": "Toto.__class_getitem__"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 625,
+          "file": "pylint/checkers/stdlib.py",
+          "rank": 4,
+          "score": 225.3546420144794,
+          "start_line": 313,
+          "symbol": "StdlibChecker"
+        },
+        {
+          "chunk_type": "file",
+          "end_line": 15,
+          "file": "tests/functional/s/star/star_needs_assignment_target_py35.py",
+          "rank": 5,
+          "score": 221.16025185667962,
+          "start_line": 1,
+          "symbol": ""
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "candidate_count": 4928,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "79c5e8bea81b5aa841d2391ec7a9eae02b0e2545626bf58bb4c8e1b3b2fedb9f",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.3333333333333333,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "src/_pytest/logging.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 443,
+          "file": "src/_pytest/logging.py",
+          "start_line": 441,
+          "symbol": "LogCaptureFixture.clear",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "pytest-dev__pytest-10051",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "pytest-dev/pytest",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 151,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 1,
+          "score": 640.9709623351815,
+          "start_line": 144,
+          "symbol": "test_clear"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 172,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 2,
+          "score": 629.1050874280648,
+          "start_line": 163,
+          "symbol": "test_caplog_captures_for_all_stages"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 500,
+          "file": "src/_pytest/logging.py",
+          "rank": 3,
+          "score": 592.6847691293477,
+          "start_line": 487,
+          "symbol": "caplog"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 160,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 4,
+          "score": 590.8104028180401,
+          "start_line": 155,
+          "symbol": "logging_during_setup_and_teardown"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 310,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 5,
+          "score": 540.0036575530495,
+          "start_line": 271,
+          "symbol": "test_log_report_captures_according_to_config_option_upon_failure"
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+      "candidate_count": 7413,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "f174320d7abc4fb1c7c2c22145866b88a11861ba853aa61ca95376a8ec7be0ee",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 3,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 3,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "sklearn/linear_model/ridge.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 1244,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1147,
+          "symbol": "RidgeCV",
+          "symbol_type": "class"
+        },
+        {
+          "end_line": 1381,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1247,
+          "symbol": "RidgeClassifierCV",
+          "symbol_type": "class"
+        },
+        {
+          "end_line": 1340,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1335,
+          "symbol": "RidgeClassifierCV.__init__",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "repo": "scikit-learn/scikit-learn",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 1244,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 1,
+          "score": 694.1974930615876,
+          "start_line": 1147,
+          "symbol": "RidgeCV"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1381,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 2,
+          "score": 645.6628478710254,
+          "start_line": 1247,
+          "symbol": "RidgeClassifierCV"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 598,
+          "file": "sklearn/linear_model/tests/test_ridge.py",
+          "rank": 3,
+          "score": 579.1537266258558,
+          "start_line": 577,
+          "symbol": "test_ridgecv_store_cv_values"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1144,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 4,
+          "score": 565.9972518851341,
+          "start_line": 1087,
+          "symbol": "_BaseRidgeCV"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1084,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 5,
+          "score": 556.3379159025685,
+          "start_line": 843,
+          "symbol": "_RidgeGCV"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 1.0,
+        "SymbolHit@3": 1.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 1.0,
+        "SymbolRecall@1": 0.3333333333333333,
+        "SymbolRecall@3": 0.6666666666666666,
+        "SymbolRecall@5": 0.6666666666666666
+      }
+    },
+    {
+      "base_commit": "31eba1a76dd485dc633cae48227b46879eda5df4",
+      "candidate_count": 7297,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "86ea17cd39e3291f405d27410d393f957027cca47a6188df4d631f017608ac94",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "sphinx/directives/code.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 234,
+          "file": "sphinx/directives/code.py",
+          "start_line": 219,
+          "symbol": "LiteralIncludeReader.read",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "sphinx-doc__sphinx-10323",
+      "repo": "sphinx-doc/sphinx",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 187,
+          "file": "sphinx/cmd/build.py",
+          "rank": 1,
+          "score": 735.3232446265747,
+          "start_line": 95,
+          "symbol": "get_parser"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 128,
+          "file": "tests/test_build_texinfo.py",
+          "rank": 2,
+          "score": 714.0743844883941,
+          "start_line": 118,
+          "symbol": "test_texinfo_xrefs"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 318,
+          "file": "sphinx/cmd/quickstart.py",
+          "rank": 3,
+          "score": 710.2780533762145,
+          "start_line": 183,
+          "symbol": "ask_user"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1292,
+          "file": "sphinx/application.py",
+          "rank": 4,
+          "score": 699.8134725215258,
+          "start_line": 118,
+          "symbol": "Sphinx"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 547,
+          "file": "sphinx/ext/doctest.py",
+          "rank": 5,
+          "score": 667.8917511668777,
+          "start_line": 272,
+          "symbol": "DocTestBuilder"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    }
+  ],
+  "top_k": 5
+}
