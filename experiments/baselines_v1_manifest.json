@@ -1,0 +1,267 @@
+{
+  "algorithm_vs_runtime_policy": {
+    "algorithm_config_defines_method_identity": true,
+    "execution_only_fields": [
+      "device",
+      "batch_size",
+      "candidate_encoding_seconds",
+      "query_encoding_seconds",
+      "cache_path",
+      "cache_hit",
+      "cache_size_bytes"
+    ],
+    "note": "Device, batch size, cache location, cache-hit status, and timing metadata do not create different baselines when the algorithm-defining fields are unchanged."
+  },
+  "artifacts": {
+    "bm25": {
+      "artifact_path": "data/eval_baselines_v1_final/bm25.json",
+      "git_tracked": true,
+      "sha256": "a961ba1e8c8340983456e4ce04b0899036ad5e227547fad9eb422244f7f82074",
+      "status": "available_tracked"
+    },
+    "comparison": {
+      "artifact_path": "data/eval_hybrid_v1/comparison.json",
+      "git_tracked": false,
+      "sha256": "aeb0bee45a19901d1beb1684de353b2e9cfcf7e625d97969648eef11447e28ce",
+      "status": "available_untracked"
+    },
+    "dense_coderank": {
+      "artifact_path": "data/eval_dense_v1_gpu/dense_coderank.json",
+      "git_tracked": false,
+      "sha256": "c25ee5ae684641eb5f5bb739c524c7dfeb0b356f978362f6089ebfd5e6a771ea",
+      "status": "available_untracked"
+    },
+    "hybrid_rrf": {
+      "artifact_path": "data/eval_hybrid_v1/hybrid_rrf.json",
+      "git_tracked": false,
+      "sha256": "a8354559e60f382504b25b3f0259fa14e0cf00e103592d77926570fd4116ec7b",
+      "status": "available_untracked"
+    },
+    "path": {
+      "artifact_path": "data/eval_baselines_v1_final/path.json",
+      "git_tracked": true,
+      "sha256": "b835c8dbe8338a04816b2d85b0c30c3d38a18a3151dbf22694daa2fd27679278",
+      "status": "available_tracked"
+    },
+    "random": {
+      "artifact_path": "data/eval_baselines_v1_final/random.json",
+      "git_tracked": true,
+      "sha256": "8409f818118363fe99edc4eca3c850335edad2e30949aec0a89e09983833866c",
+      "status": "available_tracked"
+    },
+    "structure": {
+      "artifact_path": "data/eval_baselines_v1_final/structure.json",
+      "git_tracked": true,
+      "sha256": "194150b62877a56a4568acbb52f46e6e3bcb5e935273384296bc3193c52e507e",
+      "status": "available_tracked"
+    }
+  },
+  "baseline_suite_version": "1",
+  "candidate_contract": {
+    "candidate_fingerprint_algorithm": "Sort candidate identities; join each identity as tab-separated file_path, symbol, chunk_type, start_line, end_line; join rows with newline; SHA-256 over UTF-8 bytes.",
+    "candidate_fingerprint_function": "repo_context.evaluation.metrics.candidate_fingerprint",
+    "candidate_identity_fields": [
+      "file_path",
+      "symbol",
+      "chunk_type",
+      "start_line",
+      "end_line"
+    ],
+    "candidate_identity_function": "repo_context.retrievers.candidate_identity",
+    "candidate_unit": "CodeChunk",
+    "fairness_contract": [
+      "All retrieval methods operate on the same EvaluationCase and RepoIndex candidate universe per task.",
+      "Gold labels cannot affect candidate generation or ranking.",
+      "Candidate counts and candidate fingerprints must match across frozen methods for each task."
+    ]
+  },
+  "dataset_pipeline_version": "0.1",
+  "dataset_schema_version": "0.2",
+  "evaluation_protocol_version": "0.1",
+  "frozen_at": "2026-08-18T19:55:00+08:00",
+  "git": {
+    "head_commit_sha_at_manifest_creation": "bfb074ccf05e1ff7d01dfbc061ca8652da8e453d",
+    "note": "The manifest records the current HEAD available during Phase 5E creation; Phase 5D/5E working-tree changes should be committed after user review."
+  },
+  "methods": {
+    "bm25": {
+      "algorithm_config": {
+        "b": 0.75,
+        "document_length": "number of repo_context.text.tokenize tokens in indexed document",
+        "idf_variant": "log(1 + (N - df + 0.5) / (df + 0.5))",
+        "indexed_fields": [
+          "file_path",
+          "chunk_type",
+          "symbol",
+          "text"
+        ],
+        "k1": 1.5,
+        "representation_note": "AST-derived imports/calls are not injected into the BM25 baseline document.",
+        "score_formula": "sum over query tokens: idf(term) * tf * (k1 + 1) / (tf + k1 * (1 - b + b * dl / avgdl))",
+        "tie_break": "score descending, then candidate identity ascending",
+        "tokenizer": "repo_context.text.tokenize"
+      },
+      "display_name": "BM25",
+      "family": "lexical-bm25",
+      "method_id": "bm25",
+      "role": "baseline"
+    },
+    "dense_coderank": {
+      "algorithm_config": {
+        "ann": "none; exact cosine ranking over all candidates",
+        "document_representation": "CodeChunk.text",
+        "document_representation_version": "dense-code-v1",
+        "embedding_dimension": 768,
+        "max_seq_length": 8192,
+        "model_id": "nomic-ai/CodeRankEmbed",
+        "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+        "normalize_embeddings": true,
+        "query_prefix": "Represent this query for searching relevant code: ",
+        "query_source": "DatasetInstance.query",
+        "similarity": "cosine",
+        "tie_break": "score descending, then candidate identity ascending",
+        "trust_remote_code": true
+      },
+      "display_name": "Dense (CodeRankEmbed)",
+      "execution_only_config": [
+        "device",
+        "batch_size",
+        "candidate_encoding_seconds",
+        "query_encoding_seconds",
+        "cache_path",
+        "cache_hit",
+        "cache_size_bytes"
+      ],
+      "family": "dense-code",
+      "method_id": "dense_coderank",
+      "reference_runtime": {
+        "gpu_dense_run": {
+          "batch_size": 4,
+          "device": "cuda:0"
+        },
+        "hybrid_cache_reuse_run": {
+          "batch_size": 32,
+          "device": "cpu"
+        }
+      },
+      "role": "baseline"
+    },
+    "hybrid_rrf": {
+      "algorithm_config": {
+        "components": [
+          "bm25",
+          "dense_coderank"
+        ],
+        "dense_document_representation_version": "dense-code-v1",
+        "dense_model_id": "nomic-ai/CodeRankEmbed",
+        "dense_model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+        "fusion": "sum(1 / (rrf_k + source_rank))",
+        "rank_indexing": "1-based",
+        "rrf_k": 60,
+        "source_depth": 100,
+        "source_union": "union of BM25 top-100 and Dense top-100",
+        "tie_break": "RRF score descending, then candidate identity ascending"
+      },
+      "display_name": "Hybrid (BM25 + CodeRankEmbed RRF)",
+      "execution_only_config": [
+        "dense.device",
+        "dense.batch_size",
+        "dense.cache_path",
+        "dense.cache_hit",
+        "dense.candidate_encoding_seconds",
+        "dense.query_encoding_seconds"
+      ],
+      "family": "hybrid-lexical-semantic",
+      "method_id": "hybrid_rrf",
+      "role": "baseline"
+    },
+    "path": {
+      "algorithm_config": {
+        "fields": [
+          "file_path",
+          "symbol"
+        ],
+        "scoring_rule": "1.0 * query/path token overlap + 2.0 * query/symbol token overlap",
+        "tie_break": "score descending, then candidate identity ascending",
+        "tokenizer": "repo_context.text.tokenize",
+        "weights": {
+          "path": 1.0,
+          "symbol": 2.0
+        }
+      },
+      "display_name": "Path/Symbol Matching",
+      "family": "lexical-path-symbol",
+      "method_id": "path",
+      "role": "baseline"
+    },
+    "random": {
+      "algorithm_config": {
+        "candidate_identity_fields": [
+          "file_path",
+          "symbol",
+          "chunk_type",
+          "start_line",
+          "end_line"
+        ],
+        "deterministic_algorithm": "sort candidates by file_path, symbol, chunk_type, start_line, end_line; derive random seed from SHA-256(global_seed + query); shuffle with random.Random",
+        "seed": 42,
+        "tie_break": "not applicable after deterministic shuffle over sorted candidate identities"
+      },
+      "display_name": "Random",
+      "family": "random",
+      "method_id": "random",
+      "role": "baseline"
+    },
+    "structure": {
+      "algorithm_config": {
+        "bm25_component": true,
+        "compact_bonus": 0.25,
+        "compact_max_lines": 60,
+        "indexed_fields": [
+          "file_path",
+          "chunk_type",
+          "symbol",
+          "calls",
+          "imports",
+          "methods",
+          "text"
+        ],
+        "score_formula": "(bm25 + path + symbol + dependency + compact_bonus) * type_prior",
+        "signals": {
+          "bm25": "BM25 over structure document",
+          "compact_bonus": "0.25 if line_count <= 60 else 0",
+          "dependency": "0.35 * query/call token overlap + 0.2 * query/import token overlap",
+          "path": "0.3 * query/path token overlap",
+          "symbol": "0.75 * query/symbol token overlap",
+          "type_prior": {
+            "class": 1.08,
+            "file": 0.9,
+            "function": 1.12,
+            "import_block": 0.95,
+            "method": 1.15
+          }
+        },
+        "tie_break": "score descending, then candidate identity ascending",
+        "tokenizer": "repo_context.text.tokenize",
+        "type_prior": {
+          "class": 1.08,
+          "file": 0.9,
+          "function": 1.12,
+          "import_block": 0.95,
+          "method": 1.15
+        },
+        "weights": {
+          "call": 0.35,
+          "import": 0.2,
+          "path": 0.3,
+          "symbol": 0.75
+        }
+      },
+      "display_name": "RepoContext-v0",
+      "family": "structure-aware",
+      "method_id": "structure",
+      "role": "project_method_v0"
+    }
+  },
+  "suite_status": "FROZEN"
+}

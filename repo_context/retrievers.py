@@ -15,7 +15,7 @@ from .text import BM25, tokenize
 class RetrievalResult:
     chunk: CodeChunk
     score: float
-    explanation: dict[str, float | str]
+    explanation: dict[str, Any]
 
 
 class Retriever(Protocol):
@@ -174,6 +174,18 @@ def make_retriever(
             batch_size=dense_batch_size,
             model_id=dense_model_id,
             device=dense_device,
+        )
+    if method in {"hybrid", "hybrid_rrf"}:
+        from .hybrid import HybridRetriever
+
+        return HybridRetriever(
+            index,
+            dense_backend=dense_backend,
+            candidate_fingerprint=candidate_fingerprint,
+            dense_cache_dir=dense_cache_dir,
+            dense_batch_size=dense_batch_size,
+            dense_device=dense_device,
+            dense_model_id=dense_model_id,
         )
     raise ValueError(f"Unknown retrieval method: {method}")
 

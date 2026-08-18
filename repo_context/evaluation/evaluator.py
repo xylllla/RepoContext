@@ -14,6 +14,7 @@ from repo_context.dense import (
     dense_method_config,
     is_dense_method,
 )
+from repo_context.hybrid import hybrid_method_config, is_hybrid_method
 from repo_context.index import RepoIndex
 from repo_context.retrievers import PathRetriever, RetrievalResult, StructureAwareRetriever, make_retriever
 from repo_context.text import BM25_DEFAULT_B, BM25_DEFAULT_K1
@@ -82,7 +83,11 @@ def evaluate_methods(
     method_records: dict[str, list[dict[str, Any]]] = {method: [] for method in methods}
     method_configs: dict[str, dict[str, Any] | None] = {method: None for method in methods}
     shared_dense_backend = dense_backend
-    if shared_dense_backend is None and any(is_dense_method(method) for method in methods) and instances:
+    if (
+        shared_dense_backend is None
+        and any(is_dense_method(method) or is_hybrid_method(method) for method in methods)
+        and instances
+    ):
         shared_dense_backend = SentenceTransformerEmbeddingBackend(model_id=dense_model_id, device=dense_device)
     cases = [prepare_evaluation_case(instance, cache_dir=cache_dir, git_timeout=git_timeout) for instance in instances]
     for case in cases:
@@ -181,6 +186,13 @@ def evaluate_method(
         method_config = getattr(retriever, "method_config", None)
         if callable(method_config):
             record["_runtime_method_config"] = method_config()
+    elif is_hybrid_method(method):
+        hybrid_diagnostics = getattr(retriever, "last_diagnostics", {})
+        record["hybrid_diagnostics"] = hybrid_diagnostics
+        record["dense_diagnostics"] = hybrid_diagnostics.get("dense_diagnostics", {})
+        method_config = getattr(retriever, "method_config", None)
+        if callable(method_config):
+            record["_runtime_method_config"] = method_config(bm25_config=_method_config("bm25", seed))
     return record
 
 
@@ -198,7 +210,7 @@ def _retrieved_chunk(result: RetrievalResult) -> RetrievedChunk:
 
 def _retrieval_record(rank: int, result: RetrievalResult) -> dict[str, Any]:
     chunk = result.chunk
-    return {
+    item = {
         "rank": rank,
         "file": chunk.file_path,
         "symbol": chunk.symbol,
@@ -207,6 +219,9 @@ def _retrieval_record(rank: int, result: RetrievalResult) -> dict[str, Any]:
         "end_line": chunk.end_line,
         "score": float(result.score),
     }
+    if result.explanation:
+        item["explanation"] = result.explanation
+    return item
 
 
 def _aggregate(records: list[dict[str, Any]]) -> dict[str, Any]:
@@ -302,5 +317,15 @@ def _method_config(
             batch_size=dense_batch_size,
             requested_device=dense_device,
             model_id=dense_model_id,
+        )
+    if is_hybrid_method(method):
+        return hybrid_method_config(
+            dense_config=dense_method_config(
+                dense_backend,
+                batch_size=dense_batch_size,
+                requested_device=dense_device,
+                model_id=dense_model_id,
+            ),
+            bm25_config=_method_config("bm25", seed),
         )
     raise ValueError(f"Unknown retrieval method: {method}")

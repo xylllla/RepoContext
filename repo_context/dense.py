@@ -30,6 +30,10 @@ class DenseDependencyError(RuntimeError):
     pass
 
 
+class DenseCacheMissError(RuntimeError):
+    pass
+
+
 class EmbeddingBackend(Protocol):
     model_id: str
     model_revision: str | None
@@ -171,11 +175,13 @@ class DenseRetriever:
         model_id: str = DENSE_MODEL_ID,
         device: str | None = None,
         normalize_embeddings: bool = DENSE_NORMALIZE_EMBEDDINGS,
+        allow_cache_miss: bool = True,
     ):
         self.index = index
         self.backend = backend or SentenceTransformerEmbeddingBackend(model_id=model_id, device=device)
         self.batch_size = batch_size
         self.normalize_embeddings = normalize_embeddings
+        self.allow_cache_miss = allow_cache_miss
         self.ordered_chunks = sorted(index.chunks, key=candidate_identity)
         self.candidate_fingerprint = candidate_fingerprint or _fingerprint_ordered_candidates(self.ordered_chunks)
         self.documents = [chunk.text for chunk in self.ordered_chunks]
@@ -219,6 +225,11 @@ class DenseRetriever:
         cached = self.cache.load(self.cache_metadata)
         if cached is not None:
             return cached, True, 0.0
+        if not self.allow_cache_miss:
+            raise DenseCacheMissError(
+                f"Dense embedding cache missing or invalid for candidate fingerprint "
+                f"{self.candidate_fingerprint}: {self.cache_paths.path}"
+            )
 
         start = time.perf_counter()
         embeddings = self.backend.encode_documents(self.documents, batch_size=self.batch_size)

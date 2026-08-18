@@ -1,0 +1,1482 @@
+{
+  "aggregate": {
+    "candidate_coverage": {
+      "file": {
+        "applicable_task_count": 10,
+        "fully_covered_tasks": 10,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 10
+      },
+      "symbol_complete": {
+        "applicable_task_count": 7,
+        "fully_covered_tasks": 7,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 7
+      },
+      "symbol_partial": {
+        "applicable_task_count": 3,
+        "fully_covered_tasks": 3,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 3
+      },
+      "symbol_unavailable": {
+        "applicable_task_count": 0,
+        "fully_covered_tasks": 0,
+        "incomplete_tasks": 0,
+        "mean_coverage": null,
+        "task_count": 0
+      }
+    },
+    "difficulty_groups": {
+      "explicit_file_false": {
+        "file": {
+          "FileHit@1": 0.2857142857142857,
+          "FileHit@3": 0.5714285714285714,
+          "FileHit@5": 0.5714285714285714,
+          "FileMRR@5": 0.40476190476190477,
+          "FileRecall@1": 0.2857142857142857,
+          "FileRecall@3": 0.5714285714285714,
+          "FileRecall@5": 0.5714285714285714,
+          "task_count": 7
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.4,
+          "SymbolHit@3": 0.6,
+          "SymbolHit@5": 0.6,
+          "SymbolMRR@5": 0.4666666666666667,
+          "SymbolRecall@1": 0.4,
+          "SymbolRecall@3": 0.4666666666666667,
+          "SymbolRecall@5": 0.6,
+          "task_count": 5
+        },
+        "task_count": 7
+      },
+      "explicit_file_true": {
+        "file": {
+          "FileHit@1": 0.3333333333333333,
+          "FileHit@3": 0.3333333333333333,
+          "FileHit@5": 0.6666666666666666,
+          "FileMRR@5": 0.39999999999999997,
+          "FileRecall@1": 0.3333333333333333,
+          "FileRecall@3": 0.3333333333333333,
+          "FileRecall@5": 0.6666666666666666,
+          "task_count": 3
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.0,
+          "SymbolHit@3": 0.0,
+          "SymbolHit@5": 0.0,
+          "SymbolMRR@5": 0.0,
+          "SymbolRecall@1": 0.0,
+          "SymbolRecall@3": 0.0,
+          "SymbolRecall@5": 0.0,
+          "task_count": 2
+        },
+        "task_count": 3
+      },
+      "explicit_symbol_false": {
+        "file": {
+          "FileHit@1": 0.3333333333333333,
+          "FileHit@3": 0.5,
+          "FileHit@5": 0.5,
+          "FileMRR@5": 0.3888888888888889,
+          "FileRecall@1": 0.3333333333333333,
+          "FileRecall@3": 0.5,
+          "FileRecall@5": 0.5,
+          "task_count": 6
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.2,
+          "SymbolHit@3": 0.2,
+          "SymbolHit@5": 0.2,
+          "SymbolMRR@5": 0.2,
+          "SymbolRecall@1": 0.2,
+          "SymbolRecall@3": 0.2,
+          "SymbolRecall@5": 0.2,
+          "task_count": 5
+        },
+        "task_count": 6
+      },
+      "explicit_symbol_true": {
+        "file": {
+          "FileHit@1": 0.25,
+          "FileHit@3": 0.5,
+          "FileHit@5": 0.75,
+          "FileMRR@5": 0.425,
+          "FileRecall@1": 0.25,
+          "FileRecall@3": 0.5,
+          "FileRecall@5": 0.75,
+          "task_count": 4
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.5,
+          "SymbolHit@3": 1.0,
+          "SymbolHit@5": 1.0,
+          "SymbolMRR@5": 0.6666666666666666,
+          "SymbolRecall@1": 0.5,
+          "SymbolRecall@3": 0.6666666666666666,
+          "SymbolRecall@5": 1.0,
+          "task_count": 2
+        },
+        "task_count": 4
+      },
+      "multi_file_false": {
+        "file": {
+          "FileHit@1": 0.3333333333333333,
+          "FileHit@3": 0.5555555555555556,
+          "FileHit@5": 0.6666666666666666,
+          "FileMRR@5": 0.44814814814814813,
+          "FileRecall@1": 0.3333333333333333,
+          "FileRecall@3": 0.5555555555555556,
+          "FileRecall@5": 0.6666666666666666,
+          "task_count": 9
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.2857142857142857,
+          "SymbolHit@3": 0.42857142857142855,
+          "SymbolHit@5": 0.42857142857142855,
+          "SymbolMRR@5": 0.33333333333333337,
+          "SymbolRecall@1": 0.2857142857142857,
+          "SymbolRecall@3": 0.33333333333333337,
+          "SymbolRecall@5": 0.42857142857142855,
+          "task_count": 7
+        },
+        "task_count": 9
+      },
+      "multi_file_true": {
+        "file": {
+          "FileHit@1": 0.0,
+          "FileHit@3": 0.0,
+          "FileHit@5": 0.0,
+          "FileMRR@5": 0.0,
+          "FileRecall@1": 0.0,
+          "FileRecall@3": 0.0,
+          "FileRecall@5": 0.0,
+          "task_count": 1
+        },
+        "symbol_complete": {
+          "task_count": 0
+        },
+        "task_count": 1
+      }
+    },
+    "file": {
+      "FileHit@1": 0.3,
+      "FileHit@3": 0.5,
+      "FileHit@5": 0.6,
+      "FileMRR@5": 0.4033333333333333,
+      "FileRecall@1": 0.3,
+      "FileRecall@3": 0.5,
+      "FileRecall@5": 0.6,
+      "task_count": 10
+    },
+    "symbol_complete": {
+      "SymbolHit@1": 0.2857142857142857,
+      "SymbolHit@3": 0.42857142857142855,
+      "SymbolHit@5": 0.42857142857142855,
+      "SymbolMRR@5": 0.33333333333333337,
+      "SymbolRecall@1": 0.2857142857142857,
+      "SymbolRecall@3": 0.33333333333333337,
+      "SymbolRecall@5": 0.42857142857142855,
+      "task_count": 7
+    },
+    "symbol_partial": {
+      "task_count": 3
+    },
+    "symbol_unavailable": {
+      "task_count": 0
+    },
+    "task_count": 10
+  },
+  "display_name": "Dense (CodeRankEmbed)",
+  "evaluation_protocol_version": "0.1",
+  "method": "dense_coderank",
+  "method_config": {
+    "ann": "none; exact cosine ranking over all candidates",
+    "batch_size": 4,
+    "device": "cuda:0",
+    "display_name": "Dense (CodeRankEmbed)",
+    "document_representation": "CodeChunk.text",
+    "document_representation_version": "dense-code-v1",
+    "embedding_dimension": 768,
+    "family": "dense-code",
+    "max_seq_length": 8192,
+    "method_id": "dense_coderank",
+    "model_id": "nomic-ai/CodeRankEmbed",
+    "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+    "normalize_embeddings": true,
+    "query_prefix": "Represent this query for searching relevant code: ",
+    "query_source": "DatasetInstance.query",
+    "similarity": "cosine",
+    "tie_break": "score descending, then candidate identity ascending",
+    "trust_remote_code": true
+  },
+  "method_family": "dense-code",
+  "method_id": "dense_coderank",
+  "random_note": null,
+  "requested_method": "dense_coderank",
+  "tasks": [
+    {
+      "base_commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607",
+      "candidate_count": 17599,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "6588641ca35b2b27a9cb3cd618d3e50647f48a44ee8c998f35d4de3e2260a147",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/2e3797079e961d583fac9122120a10e7f7af0a24c738df5bc6309f2da9a24fd4",
+        "cache_size_bytes": 56357093,
+        "candidate_count": 17599,
+        "candidate_encoding_seconds": 195.63649016799172,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 38611,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.01915428802021779,
+        "query_token_count": 368,
+        "query_truncated": false,
+        "truncated_candidate_count": 40,
+        "truncated_candidate_ratio": 0.002272856412296153
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "astropy/modeling/separable.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 247,
+          "file": "astropy/modeling/separable.py",
+          "start_line": 219,
+          "symbol": "_cstack",
+          "symbol_type": "function"
+        }
+      ],
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 102,
+          "file": "astropy/modeling/separable.py",
+          "rank": 1,
+          "score": 0.6626023054122925,
+          "start_line": 66,
+          "symbol": "separability_matrix"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 135,
+          "file": "astropy/modeling/tests/test_separable.py",
+          "rank": 2,
+          "score": 0.6433067321777344,
+          "start_line": 133,
+          "symbol": "test_separable"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 150,
+          "file": "astropy/modeling/tests/test_separable.py",
+          "rank": 3,
+          "score": 0.6127016544342041,
+          "start_line": 138,
+          "symbol": "test_custom_model_separable"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 1081,
+          "file": "astropy/modeling/tests/test_models.py",
+          "rank": 4,
+          "score": 0.5872260332107544,
+          "start_line": 1076,
+          "symbol": "test_custom_separability_matrix"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 815,
+          "file": "astropy/modeling/core.py",
+          "rank": 5,
+          "score": 0.574671745300293,
+          "start_line": 808,
+          "symbol": "Model._calculate_separability_matrix"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "b9cf764be62e77b4777b3a75ec256f6209a57671",
+      "candidate_count": 29830,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "4b1c68c06b9bbf46b3643914c4a961bfb001ead7d2f66bdfc57e52f99d8d75e6",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/4b5b4b908666e27e5dc6b55a8b39d2ba2b0d9673b5dacdc67a0196f0ab7e7ba9",
+        "cache_size_bytes": 95540193,
+        "candidate_count": 29830,
+        "candidate_encoding_seconds": 245.05169876199216,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 55985,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.03246216999832541,
+        "query_token_count": 658,
+        "query_truncated": false,
+        "truncated_candidate_count": 37,
+        "truncated_candidate_ratio": 0.00124036205162588
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "django/core/validators.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 149,
+          "file": "django/core/validators.py",
+          "start_line": 74,
+          "symbol": "URLValidator",
+          "symbol_type": "class"
+        }
+      ],
+      "instance_id": "django__django-10097",
+      "repo": "django/django",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 149,
+          "file": "django/core/validators.py",
+          "rank": 1,
+          "score": 0.5736072659492493,
+          "start_line": 74,
+          "symbol": "URLValidator"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 25,
+          "file": "django/contrib/auth/validators.py",
+          "rank": 2,
+          "score": 0.4548168182373047,
+          "start_line": 19,
+          "symbol": "UnicodeUsernameValidator"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 15,
+          "file": "django/contrib/auth/validators.py",
+          "rank": 3,
+          "score": 0.443719744682312,
+          "start_line": 9,
+          "symbol": "ASCIIUsernameValidator"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 70,
+          "file": "tests/forms_tests/field_tests/test_urlfield.py",
+          "rank": 4,
+          "score": 0.44253814220428467,
+          "start_line": 61,
+          "symbol": "URLFieldTest.test_url_regex_ticket11198"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 172,
+          "file": "tests/handlers/tests.py",
+          "rank": 5,
+          "score": 0.4321923851966858,
+          "start_line": 161,
+          "symbol": "HandlerRequestTests.test_invalid_urls"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 1.0,
+        "SymbolHit@3": 1.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 1.0,
+        "SymbolRecall@1": 1.0,
+        "SymbolRecall@3": 1.0,
+        "SymbolRecall@5": 1.0
+      }
+    },
+    {
+      "base_commit": "54cab15bdacfaa05a88fbc5502a5b322d99f148e",
+      "candidate_count": 2643,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "b15e5962c6596e670084aeb642e7bff9b51981d10f686d0450185c3b1b0aa003",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 2,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 2,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/30f2ec7afcd557872d2820a3e3b7890f4e28641f386ca7e580d064bb97d30509",
+        "cache_size_bytes": 8439655,
+        "candidate_count": 2643,
+        "candidate_encoding_seconds": 35.704989902995294,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 12836,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.016580175986746326,
+        "query_token_count": 279,
+        "query_truncated": false,
+        "truncated_candidate_count": 5,
+        "truncated_candidate_ratio": 0.0018917896329928112
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "seaborn/_core/plot.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 1288,
+          "file": "seaborn/_core/plot.py",
+          "start_line": 1170,
+          "symbol": "Plotter._setup_scales",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 1649,
+          "file": "seaborn/_core/plot.py",
+          "start_line": 1628,
+          "symbol": "Plotter._finalize_figure",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3069",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "mwaskom/seaborn",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 295,
+          "file": "seaborn/_core/scales.py",
+          "rank": 1,
+          "score": 0.5708301663398743,
+          "start_line": 138,
+          "symbol": "Nominal"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 339,
+          "file": "seaborn/_core/properties.py",
+          "rank": 2,
+          "score": 0.4908890724182129,
+          "start_line": 338,
+          "symbol": "ObjectProperty.infer_scale"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 336,
+          "file": "seaborn/_core/properties.py",
+          "rank": 3,
+          "score": 0.4666478633880615,
+          "start_line": 335,
+          "symbol": "ObjectProperty.default_scale"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 614,
+          "file": "tests/_core/test_plot.py",
+          "rank": 4,
+          "score": 0.45525532960891724,
+          "start_line": 604,
+          "symbol": "TestScaling.test_inferred_nominal_passed_to_stat"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 301,
+          "file": "seaborn/_core/scales.py",
+          "rank": 5,
+          "score": 0.45235955715179443,
+          "start_line": 299,
+          "symbol": "Ordinal"
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "candidate_count": 967,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "7f4eae88879ca93f3e7b69f093b00bc4595820d737b263ad9448585724182388",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/27c96a95570458494d68254d86eda6e694788d9deec5946cfcac5bacf98e12da",
+        "cache_size_bytes": 3081271,
+        "candidate_count": 967,
+        "candidate_encoding_seconds": 7.667860412009759,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 20773,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.014381282002432272,
+        "query_token_count": 63,
+        "query_truncated": false,
+        "truncated_candidate_count": 1,
+        "truncated_candidate_ratio": 0.001034126163391934
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "src/flask/blueprints.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 206,
+          "file": "src/flask/blueprints.py",
+          "start_line": 172,
+          "symbol": "Blueprint.__init__",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "pallets__flask-5014",
+      "repo": "pallets/flask",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 256,
+          "file": "tests/test_blueprints.py",
+          "rank": 1,
+          "score": 0.46516692638397217,
+          "start_line": 254,
+          "symbol": "test_dotted_name_not_allowed"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 1010,
+          "file": "tests/test_blueprints.py",
+          "rank": 2,
+          "score": 0.4239000678062439,
+          "start_line": 996,
+          "symbol": "test_unique_blueprint_names"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 1016,
+          "file": "tests/test_blueprints.py",
+          "rank": 3,
+          "score": 0.40070825815200806,
+          "start_line": 1013,
+          "symbol": "test_self_registration"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 678,
+          "file": "tests/test_cli.py",
+          "rank": 4,
+          "score": 0.3942541480064392,
+          "start_line": 672,
+          "symbol": "test_cli_empty"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 92,
+          "file": "src/flask/wrappers.py",
+          "rank": 5,
+          "score": 0.3923790454864502,
+          "start_line": 76,
+          "symbol": "Request.blueprint"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "22623bd8c265b78b161542663ee980738441c307",
+      "candidate_count": 554,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "0697e305d24c4d7bb318d29a70ac2e35bc8cf7c93de5583f6bf62c151709f097",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": true,
+        "cache_path": "data/cache/embeddings/1e4d38ab268939072fa0793d2cf22268d7605c1ea23ae322d83f66cfe7aa8831",
+        "cache_size_bytes": 1769866,
+        "candidate_count": 554,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 47824,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.015235425991704687,
+        "query_token_count": 93,
+        "query_truncated": false,
+        "truncated_candidate_count": 7,
+        "truncated_candidate_ratio": 0.01263537906137184
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "requests/models.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 395,
+          "file": "requests/models.py",
+          "start_line": 388,
+          "symbol": "PreparedRequest.prepare_content_length",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "psf__requests-1142",
+      "repo": "psf/requests",
+      "retrieved": [
+        {
+          "chunk_type": "method",
+          "end_line": 395,
+          "file": "requests/models.py",
+          "rank": 1,
+          "score": 0.44767993688583374,
+          "start_line": 388,
+          "symbol": "PreparedRequest.prepare_content_length"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 240,
+          "file": "test_requests.py",
+          "rank": 2,
+          "score": 0.37099209427833557,
+          "start_line": 234,
+          "symbol": "RequestsTestCase.test_unicode_get"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 82,
+          "file": "test_requests.py",
+          "rank": 3,
+          "score": 0.3351871967315674,
+          "start_line": 76,
+          "symbol": "RequestsTestCase.test_HTTP_200_OK_GET_ALTERNATIVE"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 86,
+          "file": "test_requests.py",
+          "rank": 4,
+          "score": 0.2960376441478729,
+          "start_line": 84,
+          "symbol": "RequestsTestCase.test_HTTP_302_ALLOW_REDIRECT_GET"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 165,
+          "file": "requests/auth.py",
+          "rank": 5,
+          "score": 0.2828138470649719,
+          "start_line": 144,
+          "symbol": "HTTPDigestAuth.handle_401"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 1.0,
+        "SymbolHit@3": 1.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 1.0,
+        "SymbolRecall@1": 1.0,
+        "SymbolRecall@3": 1.0,
+        "SymbolRecall@5": 1.0
+      }
+    },
+    {
+      "base_commit": "7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614",
+      "candidate_count": 4915,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "96a25e17f159efb6bdce5e6c4d5ebae1228f3aa76fac2113265994a2a195e504",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/32afffe573199a88ef0ac214f7d5f945159d72ce2e5bcd48bb43211896299e51",
+        "cache_size_bytes": 15709408,
+        "candidate_count": 4915,
+        "candidate_encoding_seconds": 50.70390230201883,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 72816,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.023320918990066275,
+        "query_token_count": 760,
+        "query_truncated": false,
+        "truncated_candidate_count": 10,
+        "truncated_candidate_ratio": 0.002034587995930824
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "xarray/core/variable.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 256,
+          "file": "xarray/core/variable.py",
+          "start_line": 189,
+          "symbol": "as_compatible_data",
+          "symbol_type": "function"
+        }
+      ],
+      "instance_id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "retrieved": [
+        {
+          "chunk_type": "method",
+          "end_line": 1873,
+          "file": "xarray/tests/test_variable.py",
+          "rank": 1,
+          "score": 0.5094637870788574,
+          "start_line": 1782,
+          "symbol": "TestVariable.test_setitem_fancy"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 675,
+          "file": "xarray/tests/test_dataarray.py",
+          "rank": 2,
+          "score": 0.47222578525543213,
+          "start_line": 647,
+          "symbol": "TestDataArray.test_setitem_fancy"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 1780,
+          "file": "xarray/tests/test_variable.py",
+          "rank": 3,
+          "score": 0.44966211915016174,
+          "start_line": 1764,
+          "symbol": "TestVariable.test_setitem"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 3383,
+          "file": "xarray/tests/test_dataset.py",
+          "rank": 4,
+          "score": 0.4424695372581482,
+          "start_line": 3348,
+          "symbol": "TestDataset.test_setitem"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 194,
+          "file": "xarray/core/common.py",
+          "rank": 5,
+          "score": 0.42921024560928345,
+          "start_line": 121,
+          "symbol": "AbstractArray"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "99589b08de8c5a2c6cc61e13a37420a868c80599",
+      "candidate_count": 6300,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 4,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 4,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "5e8b97e7970602c68cb5affeca56324c578e8eb6a5c17b536bca1e750ba09660",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 4,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 4,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/2eb67c3c4cffa30558b8f15a019c7ed7e0de88000d7f1cac63a5f5fbc4b1834c",
+        "cache_size_bytes": 20176533,
+        "candidate_count": 6300,
+        "candidate_encoding_seconds": 38.78421026899014,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 16942,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.0175144319946412,
+        "query_token_count": 292,
+        "query_truncated": false,
+        "truncated_candidate_count": 9,
+        "truncated_candidate_ratio": 0.0014285714285714286
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "pylint/pyreverse/diagrams.py",
+        "pylint/pyreverse/inspector.py",
+        "pylint/pyreverse/utils.py",
+        "pylint/pyreverse/writer.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 132,
+          "file": "pylint/pyreverse/diagrams.py",
+          "start_line": 118,
+          "symbol": "ClassDiagram.class_names",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 224,
+          "file": "pylint/pyreverse/inspector.py",
+          "start_line": 192,
+          "symbol": "Linker.visit_assignname",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 237,
+          "file": "pylint/pyreverse/inspector.py",
+          "start_line": 227,
+          "symbol": "Linker.handle_assignattr_type",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 145,
+          "file": "pylint/pyreverse/writer.py",
+          "start_line": 126,
+          "symbol": "DotWriter.get_values",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-4551",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "pylint-dev/pylint",
+      "retrieved": [
+        {
+          "chunk_type": "file",
+          "end_line": 2,
+          "file": "tests/functional/u/unused/unused_global_variable2.py",
+          "rank": 1,
+          "score": 0.40542036294937134,
+          "start_line": 1,
+          "symbol": ""
+        },
+        {
+          "chunk_type": "file",
+          "end_line": 2,
+          "file": "tests/functional/u/unused/unused_global_variable1.py",
+          "rank": 2,
+          "score": 0.4034459590911865,
+          "start_line": 1,
+          "symbol": ""
+        },
+        {
+          "chunk_type": "import_block",
+          "end_line": 8,
+          "file": "pylint/reporters/base_reporter.py",
+          "rank": 3,
+          "score": 0.4007197618484497,
+          "start_line": 4,
+          "symbol": "imports"
+        },
+        {
+          "chunk_type": "file",
+          "end_line": 8,
+          "file": "tests/functional/u/use/used_before_assignement.py",
+          "rank": 4,
+          "score": 0.3939366936683655,
+          "start_line": 1,
+          "symbol": ""
+        },
+        {
+          "chunk_type": "import_block",
+          "end_line": 9,
+          "file": "pylint/message/message_definition.py",
+          "rank": 5,
+          "score": 0.39346233010292053,
+          "start_line": 4,
+          "symbol": "imports"
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "candidate_count": 4928,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "79c5e8bea81b5aa841d2391ec7a9eae02b0e2545626bf58bb4c8e1b3b2fedb9f",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/926e83c88b78728b653ce7948286f9945bc90460806f71de45a95c316e39f539",
+        "cache_size_bytes": 15762074,
+        "candidate_count": 4928,
+        "candidate_encoding_seconds": 42.8265496029926,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 10802,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.017833249003160745,
+        "query_token_count": 511,
+        "query_truncated": false,
+        "truncated_candidate_count": 8,
+        "truncated_candidate_ratio": 0.0016233766233766235
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.2,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "src/_pytest/logging.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 443,
+          "file": "src/_pytest/logging.py",
+          "start_line": 441,
+          "symbol": "LogCaptureFixture.clear",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "pytest-dev__pytest-10051",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "pytest-dev/pytest",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 172,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 1,
+          "score": 0.5258368253707886,
+          "start_line": 163,
+          "symbol": "test_caplog_captures_for_all_stages"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 151,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 2,
+          "score": 0.5252380967140198,
+          "start_line": 144,
+          "symbol": "test_clear"
+        },
+        {
+          "chunk_type": "import_block",
+          "end_line": 5,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 3,
+          "score": 0.4524805247783661,
+          "start_line": 1,
+          "symbol": "imports"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 126,
+          "file": "testing/logging/test_fixture.py",
+          "rank": 4,
+          "score": 0.45020008087158203,
+          "start_line": 108,
+          "symbol": "test_messages"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 399,
+          "file": "src/_pytest/logging.py",
+          "rank": 5,
+          "score": 0.4254952669143677,
+          "start_line": 388,
+          "symbol": "LogCaptureFixture.get_records"
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+      "candidate_count": 7413,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "f174320d7abc4fb1c7c2c22145866b88a11861ba853aa61ca95376a8ec7be0ee",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 3,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 3,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/1dc91527f8cf6724e70dab0cebca60de17cf39b4a99f75fa7121c76989fe82cd",
+        "cache_size_bytes": 23735347,
+        "candidate_count": 7413,
+        "candidate_encoding_seconds": 81.48732638399815,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 13049,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.018245971004944295,
+        "query_token_count": 466,
+        "query_truncated": false,
+        "truncated_candidate_count": 1,
+        "truncated_candidate_ratio": 0.00013489815189531904
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.5,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "sklearn/linear_model/ridge.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 1244,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1147,
+          "symbol": "RidgeCV",
+          "symbol_type": "class"
+        },
+        {
+          "end_line": 1381,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1247,
+          "symbol": "RidgeClassifierCV",
+          "symbol_type": "class"
+        },
+        {
+          "end_line": 1340,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1335,
+          "symbol": "RidgeClassifierCV.__init__",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "repo": "scikit-learn/scikit-learn",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 598,
+          "file": "sklearn/linear_model/tests/test_ridge.py",
+          "rank": 1,
+          "score": 0.7637388706207275,
+          "start_line": 577,
+          "symbol": "test_ridgecv_store_cv_values"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1144,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 2,
+          "score": 0.5299469828605652,
+          "start_line": 1087,
+          "symbol": "_BaseRidgeCV"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 1340,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 3,
+          "score": 0.5171204805374146,
+          "start_line": 1335,
+          "symbol": "RidgeClassifierCV.__init__"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1381,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 4,
+          "score": 0.506744384765625,
+          "start_line": 1247,
+          "symbol": "RidgeClassifierCV"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1244,
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 5,
+          "score": 0.4932987689971924,
+          "start_line": 1147,
+          "symbol": "RidgeCV"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 1.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 0.3333333333333333,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.3333333333333333,
+        "SymbolRecall@5": 1.0
+      }
+    },
+    {
+      "base_commit": "31eba1a76dd485dc633cae48227b46879eda5df4",
+      "candidate_count": 7297,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "86ea17cd39e3291f405d27410d393f957027cca47a6188df4d631f017608ac94",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 4,
+        "cache_hit": false,
+        "cache_path": "data/cache/embeddings/35797e77804518c1a40e974391dd9ca5c8d7f2557adaff30feb762262c41e24e",
+        "cache_size_bytes": 23290829,
+        "candidate_count": 7297,
+        "candidate_encoding_seconds": 60.89544585501426,
+        "device": "cuda:0",
+        "max_candidate_token_count_observed": 29852,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.03167552698869258,
+        "query_token_count": 950,
+        "query_truncated": false,
+        "truncated_candidate_count": 15,
+        "truncated_candidate_ratio": 0.002055639303823489
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.3333333333333333,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "sphinx/directives/code.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 234,
+          "file": "sphinx/directives/code.py",
+          "start_line": 219,
+          "symbol": "LiteralIncludeReader.read",
+          "symbol_type": "method"
+        }
+      ],
+      "instance_id": "sphinx-doc__sphinx-10323",
+      "repo": "sphinx-doc/sphinx",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 216,
+          "file": "tests/test_directive_code.py",
+          "rank": 1,
+          "score": 0.6020435690879822,
+          "start_line": 210,
+          "symbol": "test_LiteralIncludeReader_prepend"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 385,
+          "file": "tests/test_directive_code.py",
+          "rank": 2,
+          "score": 0.5376079082489014,
+          "start_line": 377,
+          "symbol": "test_literal_include"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 448,
+          "file": "sphinx/directives/code.py",
+          "rank": 3,
+          "score": 0.5066319704055786,
+          "start_line": 364,
+          "symbol": "LiteralInclude"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 409,
+          "file": "tests/test_directive_code.py",
+          "rank": 4,
+          "score": 0.4970875382423401,
+          "start_line": 389,
+          "symbol": "test_literal_include_block_start_with_comment_or_brank"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 541,
+          "file": "tests/test_directive_code.py",
+          "rank": 5,
+          "score": 0.4961547255516052,
+          "start_line": 504,
+          "symbol": "test_literalinclude_pydecorators"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    }
+  ],
+  "top_k": 5
+}

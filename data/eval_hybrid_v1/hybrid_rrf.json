@@ -1,0 +1,2188 @@
+{
+  "aggregate": {
+    "candidate_coverage": {
+      "file": {
+        "applicable_task_count": 10,
+        "fully_covered_tasks": 10,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 10
+      },
+      "symbol_complete": {
+        "applicable_task_count": 7,
+        "fully_covered_tasks": 7,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 7
+      },
+      "symbol_partial": {
+        "applicable_task_count": 3,
+        "fully_covered_tasks": 3,
+        "incomplete_tasks": 0,
+        "mean_coverage": 1.0,
+        "task_count": 3
+      },
+      "symbol_unavailable": {
+        "applicable_task_count": 0,
+        "fully_covered_tasks": 0,
+        "incomplete_tasks": 0,
+        "mean_coverage": null,
+        "task_count": 0
+      }
+    },
+    "difficulty_groups": {
+      "explicit_file_false": {
+        "file": {
+          "FileHit@1": 0.42857142857142855,
+          "FileHit@3": 0.7142857142857143,
+          "FileHit@5": 0.7142857142857143,
+          "FileMRR@5": 0.5476190476190477,
+          "FileRecall@1": 0.42857142857142855,
+          "FileRecall@3": 0.7142857142857143,
+          "FileRecall@5": 0.7142857142857143,
+          "task_count": 7
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.2,
+          "SymbolHit@3": 0.4,
+          "SymbolHit@5": 0.6,
+          "SymbolMRR@5": 0.30666666666666664,
+          "SymbolRecall@1": 0.2,
+          "SymbolRecall@3": 0.26666666666666666,
+          "SymbolRecall@5": 0.6,
+          "task_count": 5
+        },
+        "task_count": 7
+      },
+      "explicit_file_true": {
+        "file": {
+          "FileHit@1": 0.6666666666666666,
+          "FileHit@3": 1.0,
+          "FileHit@5": 1.0,
+          "FileMRR@5": 0.7777777777777778,
+          "FileRecall@1": 0.6666666666666666,
+          "FileRecall@3": 1.0,
+          "FileRecall@5": 1.0,
+          "task_count": 3
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.0,
+          "SymbolHit@3": 0.0,
+          "SymbolHit@5": 0.0,
+          "SymbolMRR@5": 0.0,
+          "SymbolRecall@1": 0.0,
+          "SymbolRecall@3": 0.0,
+          "SymbolRecall@5": 0.0,
+          "task_count": 2
+        },
+        "task_count": 3
+      },
+      "explicit_symbol_false": {
+        "file": {
+          "FileHit@1": 0.6666666666666666,
+          "FileHit@3": 0.8333333333333334,
+          "FileHit@5": 0.8333333333333334,
+          "FileMRR@5": 0.7222222222222222,
+          "FileRecall@1": 0.6666666666666666,
+          "FileRecall@3": 0.8333333333333334,
+          "FileRecall@5": 0.8333333333333334,
+          "task_count": 6
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.0,
+          "SymbolHit@3": 0.0,
+          "SymbolHit@5": 0.2,
+          "SymbolMRR@5": 0.04,
+          "SymbolRecall@1": 0.0,
+          "SymbolRecall@3": 0.0,
+          "SymbolRecall@5": 0.2,
+          "task_count": 5
+        },
+        "task_count": 6
+      },
+      "explicit_symbol_true": {
+        "file": {
+          "FileHit@1": 0.25,
+          "FileHit@3": 0.75,
+          "FileHit@5": 0.75,
+          "FileMRR@5": 0.4583333333333333,
+          "FileRecall@1": 0.25,
+          "FileRecall@3": 0.75,
+          "FileRecall@5": 0.75,
+          "task_count": 4
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.5,
+          "SymbolHit@3": 1.0,
+          "SymbolHit@5": 1.0,
+          "SymbolMRR@5": 0.6666666666666666,
+          "SymbolRecall@1": 0.5,
+          "SymbolRecall@3": 0.6666666666666666,
+          "SymbolRecall@5": 1.0,
+          "task_count": 2
+        },
+        "task_count": 4
+      },
+      "multi_file_false": {
+        "file": {
+          "FileHit@1": 0.5555555555555556,
+          "FileHit@3": 0.8888888888888888,
+          "FileHit@5": 0.8888888888888888,
+          "FileMRR@5": 0.6851851851851852,
+          "FileRecall@1": 0.5555555555555556,
+          "FileRecall@3": 0.8888888888888888,
+          "FileRecall@5": 0.8888888888888888,
+          "task_count": 9
+        },
+        "symbol_complete": {
+          "SymbolHit@1": 0.14285714285714285,
+          "SymbolHit@3": 0.2857142857142857,
+          "SymbolHit@5": 0.42857142857142855,
+          "SymbolMRR@5": 0.21904761904761902,
+          "SymbolRecall@1": 0.14285714285714285,
+          "SymbolRecall@3": 0.19047619047619047,
+          "SymbolRecall@5": 0.42857142857142855,
+          "task_count": 7
+        },
+        "task_count": 9
+      },
+      "multi_file_true": {
+        "file": {
+          "FileHit@1": 0.0,
+          "FileHit@3": 0.0,
+          "FileHit@5": 0.0,
+          "FileMRR@5": 0.0,
+          "FileRecall@1": 0.0,
+          "FileRecall@3": 0.0,
+          "FileRecall@5": 0.0,
+          "task_count": 1
+        },
+        "symbol_complete": {
+          "task_count": 0
+        },
+        "task_count": 1
+      }
+    },
+    "file": {
+      "FileHit@1": 0.5,
+      "FileHit@3": 0.8,
+      "FileHit@5": 0.8,
+      "FileMRR@5": 0.6166666666666667,
+      "FileRecall@1": 0.5,
+      "FileRecall@3": 0.8,
+      "FileRecall@5": 0.8,
+      "task_count": 10
+    },
+    "symbol_complete": {
+      "SymbolHit@1": 0.14285714285714285,
+      "SymbolHit@3": 0.2857142857142857,
+      "SymbolHit@5": 0.42857142857142855,
+      "SymbolMRR@5": 0.21904761904761902,
+      "SymbolRecall@1": 0.14285714285714285,
+      "SymbolRecall@3": 0.19047619047619047,
+      "SymbolRecall@5": 0.42857142857142855,
+      "task_count": 7
+    },
+    "symbol_partial": {
+      "task_count": 3
+    },
+    "symbol_unavailable": {
+      "task_count": 0
+    },
+    "task_count": 10
+  },
+  "display_name": "Hybrid (BM25 + CodeRankEmbed RRF)",
+  "evaluation_protocol_version": "0.1",
+  "method": "hybrid_rrf",
+  "method_config": {
+    "bm25_config": {
+      "b": 0.75,
+      "display_name": "BM25",
+      "document_length": "number of repo_context.text.tokenize tokens in indexed document",
+      "family": "lexical-bm25",
+      "idf_variant": "log(1 + (N - df + 0.5) / (df + 0.5))",
+      "indexed_fields": [
+        "file_path",
+        "chunk_type",
+        "symbol",
+        "text"
+      ],
+      "k1": 1.5,
+      "method_id": "bm25",
+      "representation_note": "AST-derived imports/calls are not injected into the BM25 baseline document.",
+      "score_formula": "sum over query tokens: idf(term) * tf * (k1 + 1) / (tf + k1 * (1 - b + b * dl / avgdl))",
+      "tie_break": "score descending, then candidate identity ascending",
+      "tokenization": "repo_context.text.tokenize"
+    },
+    "components": [
+      "bm25",
+      "dense_coderank"
+    ],
+    "dense_config": {
+      "ann": "none; exact cosine ranking over all candidates",
+      "batch_size": 32,
+      "device": "cpu",
+      "display_name": "Dense (CodeRankEmbed)",
+      "document_representation": "CodeChunk.text",
+      "document_representation_version": "dense-code-v1",
+      "embedding_dimension": 768,
+      "family": "dense-code",
+      "max_seq_length": 8192,
+      "method_id": "dense_coderank",
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "normalize_embeddings": true,
+      "query_prefix": "Represent this query for searching relevant code: ",
+      "query_source": "DatasetInstance.query",
+      "similarity": "cosine",
+      "tie_break": "score descending, then candidate identity ascending",
+      "trust_remote_code": true
+    },
+    "dense_document_representation_version": "dense-code-v1",
+    "dense_model_id": "nomic-ai/CodeRankEmbed",
+    "dense_model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+    "display_name": "Hybrid (BM25 + CodeRankEmbed RRF)",
+    "family": "hybrid-lexical-semantic",
+    "fusion": "sum(1 / (rrf_k + source_rank))",
+    "method_id": "hybrid_rrf",
+    "rank_indexing": "1-based",
+    "rrf_k": 60,
+    "source_depth": 100,
+    "tie_break": "RRF score descending, then candidate identity ascending"
+  },
+  "method_family": "hybrid-lexical-semantic",
+  "method_id": "hybrid_rrf",
+  "random_note": null,
+  "requested_method": "hybrid_rrf",
+  "tasks": [
+    {
+      "base_commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607",
+      "candidate_count": 17599,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "6588641ca35b2b27a9cb3cd618d3e50647f48a44ee8c998f35d4de3e2260a147",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\2e3797079e961d583fac9122120a10e7f7af0a24c738df5bc6309f2da9a24fd4",
+        "cache_size_bytes": 56357093,
+        "candidate_count": 17599,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 38611,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.3545223996043205,
+        "query_token_count": 368,
+        "query_truncated": false,
+        "truncated_candidate_count": 40,
+        "truncated_candidate_ratio": 0.002272856412296153
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "astropy/modeling/separable.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 247,
+          "file": "astropy/modeling/separable.py",
+          "start_line": 219,
+          "symbol": "_cstack",
+          "symbol_type": "function"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\2e3797079e961d583fac9122120a10e7f7af0a24c738df5bc6309f2da9a24fd4",
+          "cache_size_bytes": 56357093,
+          "candidate_count": 17599,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 38611,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.3545223996043205,
+          "query_token_count": 368,
+          "query_truncated": false,
+          "truncated_candidate_count": 40,
+          "truncated_candidate_ratio": 0.002272856412296153
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 102,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.03278688524590164,
+            "source_depth": 100
+          },
+          "file": "astropy/modeling/separable.py",
+          "rank": 1,
+          "score": 0.03278688524590164,
+          "start_line": 66,
+          "symbol": "separability_matrix"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 150,
+          "explanation": {
+            "bm25_rank": 4,
+            "bm25_rrf": 0.015625,
+            "dense_rank": 3,
+            "dense_rrf": 0.015873015873015872,
+            "rrf_k": 60,
+            "rrf_score": 0.03149801587301587,
+            "source_depth": 100
+          },
+          "file": "astropy/modeling/tests/test_separable.py",
+          "rank": 2,
+          "score": 0.03149801587301587,
+          "start_line": 138,
+          "symbol": "test_custom_model_separable"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 135,
+          "explanation": {
+            "bm25_rank": 7,
+            "bm25_rrf": 0.014925373134328358,
+            "dense_rank": 2,
+            "dense_rrf": 0.016129032258064516,
+            "rrf_k": 60,
+            "rrf_score": 0.031054405392392875,
+            "source_depth": 100
+          },
+          "file": "astropy/modeling/tests/test_separable.py",
+          "rank": 3,
+          "score": 0.031054405392392875,
+          "start_line": 133,
+          "symbol": "test_separable"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 1081,
+          "explanation": {
+            "bm25_rank": 5,
+            "bm25_rrf": 0.015384615384615385,
+            "dense_rank": 4,
+            "dense_rrf": 0.015625,
+            "rrf_k": 60,
+            "rrf_score": 0.031009615384615385,
+            "source_depth": 100
+          },
+          "file": "astropy/modeling/tests/test_models.py",
+          "rank": 4,
+          "score": 0.031009615384615385,
+          "start_line": 1076,
+          "symbol": "test_custom_separability_matrix"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 63,
+          "explanation": {
+            "bm25_rank": 2,
+            "bm25_rrf": 0.016129032258064516,
+            "dense_rank": 8,
+            "dense_rrf": 0.014705882352941176,
+            "rrf_k": 60,
+            "rrf_score": 0.030834914611005692,
+            "source_depth": 100
+          },
+          "file": "astropy/modeling/separable.py",
+          "rank": 5,
+          "score": 0.030834914611005692,
+          "start_line": 27,
+          "symbol": "is_separable"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "b9cf764be62e77b4777b3a75ec256f6209a57671",
+      "candidate_count": 29830,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "4b1c68c06b9bbf46b3643914c4a961bfb001ead7d2f66bdfc57e52f99d8d75e6",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\4b5b4b908666e27e5dc6b55a8b39d2ba2b0d9673b5dacdc67a0196f0ab7e7ba9",
+        "cache_size_bytes": 95540193,
+        "candidate_count": 29830,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 55985,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.5614693998359144,
+        "query_token_count": 658,
+        "query_truncated": false,
+        "truncated_candidate_count": 37,
+        "truncated_candidate_ratio": 0.00124036205162588
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "django/core/validators.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 149,
+          "file": "django/core/validators.py",
+          "start_line": 74,
+          "symbol": "URLValidator",
+          "symbol_type": "class"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\4b5b4b908666e27e5dc6b55a8b39d2ba2b0d9673b5dacdc67a0196f0ab7e7ba9",
+          "cache_size_bytes": 95540193,
+          "candidate_count": 29830,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 55985,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.5614693998359144,
+          "query_token_count": 658,
+          "query_truncated": false,
+          "truncated_candidate_count": 37,
+          "truncated_candidate_ratio": 0.00124036205162588
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "django__django-10097",
+      "repo": "django/django",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 149,
+          "explanation": {
+            "bm25_rank": 10,
+            "bm25_rrf": 0.014285714285714285,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.030679156908665108,
+            "source_depth": 100
+          },
+          "file": "django/core/validators.py",
+          "rank": 1,
+          "score": 0.030679156908665108,
+          "start_line": 74,
+          "symbol": "URLValidator"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 695,
+          "explanation": {
+            "bm25_rank": 2,
+            "bm25_rrf": 0.016129032258064516,
+            "dense_rank": 13,
+            "dense_rrf": 0.0136986301369863,
+            "rrf_k": 60,
+            "rrf_score": 0.029827662395050816,
+            "source_depth": 100
+          },
+          "file": "django/forms/fields.py",
+          "rank": 2,
+          "score": 0.029827662395050816,
+          "start_line": 656,
+          "symbol": "URLField"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 598,
+          "explanation": {
+            "bm25_rank": 3,
+            "bm25_rrf": 0.015873015873015872,
+            "dense_rank": 14,
+            "dense_rrf": 0.013513513513513514,
+            "rrf_k": 60,
+            "rrf_score": 0.029386529386529386,
+            "source_depth": 100
+          },
+          "file": "tests/auth_tests/test_views.py",
+          "rank": 3,
+          "score": 0.029386529386529386,
+          "start_line": 548,
+          "symbol": "LoginTest.test_security_check"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 1060,
+          "explanation": {
+            "bm25_rank": 9,
+            "bm25_rrf": 0.014492753623188406,
+            "dense_rank": 20,
+            "dense_rrf": 0.0125,
+            "rrf_k": 60,
+            "rrf_score": 0.026992753623188405,
+            "source_depth": 100
+          },
+          "file": "tests/auth_tests/test_views.py",
+          "rank": 4,
+          "score": 0.026992753623188405,
+          "start_line": 1012,
+          "symbol": "LogoutTest.test_security_check"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 134,
+          "explanation": {
+            "bm25_rank": 53,
+            "bm25_rrf": 0.008849557522123894,
+            "dense_rank": 11,
+            "dense_rrf": 0.014084507042253521,
+            "rrf_k": 60,
+            "rrf_score": 0.022934064564377417,
+            "source_depth": 100
+          },
+          "file": "django/urls/resolvers.py",
+          "rank": 5,
+          "score": 0.022934064564377417,
+          "start_line": 104,
+          "symbol": "CheckURLMixin"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 1.0,
+        "SymbolHit@3": 1.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 1.0,
+        "SymbolRecall@1": 1.0,
+        "SymbolRecall@3": 1.0,
+        "SymbolRecall@5": 1.0
+      }
+    },
+    {
+      "base_commit": "54cab15bdacfaa05a88fbc5502a5b322d99f148e",
+      "candidate_count": 2643,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "b15e5962c6596e670084aeb642e7bff9b51981d10f686d0450185c3b1b0aa003",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 2,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 2,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\30f2ec7afcd557872d2820a3e3b7890f4e28641f386ca7e580d064bb97d30509",
+        "cache_size_bytes": 8439655,
+        "candidate_count": 2643,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 12836,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.2104480997659266,
+        "query_token_count": 279,
+        "query_truncated": false,
+        "truncated_candidate_count": 5,
+        "truncated_candidate_ratio": 0.0018917896329928112
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "seaborn/_core/plot.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 1288,
+          "file": "seaborn/_core/plot.py",
+          "start_line": 1170,
+          "symbol": "Plotter._setup_scales",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 1649,
+          "file": "seaborn/_core/plot.py",
+          "start_line": 1628,
+          "symbol": "Plotter._finalize_figure",
+          "symbol_type": "method"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\30f2ec7afcd557872d2820a3e3b7890f4e28641f386ca7e580d064bb97d30509",
+          "cache_size_bytes": 8439655,
+          "candidate_count": 2643,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 12836,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.2104480997659266,
+          "query_token_count": 279,
+          "query_truncated": false,
+          "truncated_candidate_count": 5,
+          "truncated_candidate_ratio": 0.0018917896329928112
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "mwaskom__seaborn-3069",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "mwaskom/seaborn",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 295,
+          "explanation": {
+            "bm25_rank": 6,
+            "bm25_rrf": 0.015151515151515152,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.031544957774465976,
+            "source_depth": 100
+          },
+          "file": "seaborn/_core/scales.py",
+          "rank": 1,
+          "score": 0.031544957774465976,
+          "start_line": 138,
+          "symbol": "Nominal"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 1450,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": 12,
+            "dense_rrf": 0.013888888888888888,
+            "rrf_k": 60,
+            "rrf_score": 0.03028233151183971,
+            "source_depth": 100
+          },
+          "file": "seaborn/_oldcore.py",
+          "rank": 2,
+          "score": 0.03028233151183971,
+          "start_line": 1359,
+          "symbol": "VectorPlotter.scale_categorical"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 228,
+          "explanation": {
+            "bm25_rank": 13,
+            "bm25_rrf": 0.0136986301369863,
+            "dense_rank": 8,
+            "dense_rrf": 0.014705882352941176,
+            "rrf_k": 60,
+            "rrf_score": 0.028404512489927477,
+            "source_depth": 100
+          },
+          "file": "seaborn/_core/scales.py",
+          "rank": 3,
+          "score": 0.028404512489927477,
+          "start_line": 149,
+          "symbol": "Nominal._setup"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 879,
+          "explanation": {
+            "bm25_rank": 5,
+            "bm25_rrf": 0.015384615384615385,
+            "dense_rank": 31,
+            "dense_rrf": 0.01098901098901099,
+            "rrf_k": 60,
+            "rrf_score": 0.026373626373626377,
+            "source_depth": 100
+          },
+          "file": "seaborn/_core/scales.py",
+          "rank": 4,
+          "score": 0.026373626373626377,
+          "start_line": 776,
+          "symbol": "PseudoAxis"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 224,
+          "explanation": {
+            "bm25_rank": 2,
+            "bm25_rrf": 0.016129032258064516,
+            "dense_rank": 47,
+            "dense_rrf": 0.009345794392523364,
+            "rrf_k": 60,
+            "rrf_score": 0.02547482665058788,
+            "source_depth": 100
+          },
+          "file": "seaborn/categorical.py",
+          "rank": 5,
+          "score": 0.02547482665058788,
+          "start_line": 195,
+          "symbol": "_CategoricalPlotterNew._adjust_cat_axis"
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "candidate_count": 967,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "7f4eae88879ca93f3e7b69f093b00bc4595820d737b263ad9448585724182388",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\27c96a95570458494d68254d86eda6e694788d9deec5946cfcac5bacf98e12da",
+        "cache_size_bytes": 3081271,
+        "candidate_count": 967,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 20773,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.07563790027052164,
+        "query_token_count": 63,
+        "query_truncated": false,
+        "truncated_candidate_count": 1,
+        "truncated_candidate_ratio": 0.001034126163391934
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.3333333333333333,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "src/flask/blueprints.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 206,
+          "file": "src/flask/blueprints.py",
+          "start_line": 172,
+          "symbol": "Blueprint.__init__",
+          "symbol_type": "method"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\27c96a95570458494d68254d86eda6e694788d9deec5946cfcac5bacf98e12da",
+          "cache_size_bytes": 3081271,
+          "candidate_count": 967,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 20773,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.07563790027052164,
+          "query_token_count": 63,
+          "query_truncated": false,
+          "truncated_candidate_count": 1,
+          "truncated_candidate_ratio": 0.001034126163391934
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "pallets__flask-5014",
+      "repo": "pallets/flask",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 678,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": 4,
+            "dense_rrf": 0.015625,
+            "rrf_k": 60,
+            "rrf_score": 0.032018442622950824,
+            "source_depth": 100
+          },
+          "file": "tests/test_cli.py",
+          "rank": 1,
+          "score": 0.032018442622950824,
+          "start_line": 672,
+          "symbol": "test_cli_empty"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 109,
+          "explanation": {
+            "bm25_rank": 4,
+            "bm25_rrf": 0.015625,
+            "dense_rank": 17,
+            "dense_rrf": 0.012987012987012988,
+            "rrf_k": 60,
+            "rrf_score": 0.028612012987012988,
+            "source_depth": 100
+          },
+          "file": "src/flask/wrappers.py",
+          "rank": 2,
+          "score": 0.028612012987012988,
+          "start_line": 95,
+          "symbol": "Request.blueprints"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 83,
+          "explanation": {
+            "bm25_rank": 21,
+            "bm25_rrf": 0.012345679012345678,
+            "dense_rank": 20,
+            "dense_rrf": 0.0125,
+            "rrf_k": 60,
+            "rrf_score": 0.02484567901234568,
+            "source_depth": 100
+          },
+          "file": "src/flask/blueprints.py",
+          "rank": 3,
+          "score": 0.02484567901234568,
+          "start_line": 39,
+          "symbol": "BlueprintSetupState.__init__"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 92,
+          "explanation": {
+            "bm25_rank": 57,
+            "bm25_rrf": 0.008547008547008548,
+            "dense_rank": 5,
+            "dense_rrf": 0.015384615384615385,
+            "rrf_k": 60,
+            "rrf_score": 0.023931623931623933,
+            "source_depth": 100
+          },
+          "file": "src/flask/wrappers.py",
+          "rank": 4,
+          "score": 0.023931623931623933,
+          "start_line": 76,
+          "symbol": "Request.blueprint"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 256,
+          "explanation": {
+            "bm25_rank": 75,
+            "bm25_rrf": 0.007407407407407408,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.023800850030358228,
+            "source_depth": 100
+          },
+          "file": "tests/test_blueprints.py",
+          "rank": 5,
+          "score": 0.023800850030358228,
+          "start_line": 254,
+          "symbol": "test_dotted_name_not_allowed"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "22623bd8c265b78b161542663ee980738441c307",
+      "candidate_count": 554,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "0697e305d24c4d7bb318d29a70ac2e35bc8cf7c93de5583f6bf62c151709f097",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\1e4d38ab268939072fa0793d2cf22268d7605c1ea23ae322d83f66cfe7aa8831",
+        "cache_size_bytes": 1769866,
+        "candidate_count": 554,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 47824,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.09313920000568032,
+        "query_token_count": 93,
+        "query_truncated": false,
+        "truncated_candidate_count": 7,
+        "truncated_candidate_ratio": 0.01263537906137184
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "requests/models.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 395,
+          "file": "requests/models.py",
+          "start_line": 388,
+          "symbol": "PreparedRequest.prepare_content_length",
+          "symbol_type": "method"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\1e4d38ab268939072fa0793d2cf22268d7605c1ea23ae322d83f66cfe7aa8831",
+          "cache_size_bytes": 1769866,
+          "candidate_count": 554,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 47824,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.09313920000568032,
+          "query_token_count": 93,
+          "query_truncated": false,
+          "truncated_candidate_count": 7,
+          "truncated_candidate_ratio": 0.01263537906137184
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "psf__requests-1142",
+      "repo": "psf/requests",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 429,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": 17,
+            "dense_rrf": 0.012987012987012988,
+            "rrf_k": 60,
+            "rrf_score": 0.02938045560996381,
+            "source_depth": 100
+          },
+          "file": "requests/models.py",
+          "rank": 1,
+          "score": 0.02938045560996381,
+          "start_line": 234,
+          "symbol": "PreparedRequest"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 221,
+          "explanation": {
+            "bm25_rank": 6,
+            "bm25_rrf": 0.015151515151515152,
+            "dense_rank": 12,
+            "dense_rrf": 0.013888888888888888,
+            "rrf_k": 60,
+            "rrf_score": 0.02904040404040404,
+            "source_depth": 100
+          },
+          "file": "requests/adapters.py",
+          "rank": 2,
+          "score": 0.02904040404040404,
+          "start_line": 149,
+          "symbol": "HTTPAdapter.send"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 70,
+          "explanation": {
+            "bm25_rank": 4,
+            "bm25_rrf": 0.015625,
+            "dense_rank": 16,
+            "dense_rrf": 0.013157894736842105,
+            "rrf_k": 60,
+            "rrf_score": 0.028782894736842105,
+            "source_depth": 100
+          },
+          "file": "requests/cookies.py",
+          "rank": 3,
+          "score": 0.028782894736842105,
+          "start_line": 20,
+          "symbol": "MockRequest"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 165,
+          "explanation": {
+            "bm25_rank": 16,
+            "bm25_rrf": 0.013157894736842105,
+            "dense_rank": 5,
+            "dense_rrf": 0.015384615384615385,
+            "rrf_k": 60,
+            "rrf_score": 0.02854251012145749,
+            "source_depth": 100
+          },
+          "file": "requests/auth.py",
+          "rank": 4,
+          "score": 0.02854251012145749,
+          "start_line": 144,
+          "symbol": "HTTPDigestAuth.handle_401"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 395,
+          "explanation": {
+            "bm25_rank": 31,
+            "bm25_rrf": 0.01098901098901099,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.02738245361196181,
+            "source_depth": 100
+          },
+          "file": "requests/models.py",
+          "rank": 5,
+          "score": 0.02738245361196181,
+          "start_line": 388,
+          "symbol": "PreparedRequest.prepare_content_length"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 0.2,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 1.0
+      }
+    },
+    {
+      "base_commit": "7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614",
+      "candidate_count": 4915,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "96a25e17f159efb6bdce5e6c4d5ebae1228f3aa76fac2113265994a2a195e504",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\32afffe573199a88ef0ac214f7d5f945159d72ce2e5bcd48bb43211896299e51",
+        "cache_size_bytes": 15709408,
+        "candidate_count": 4915,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 72816,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.6021624999120831,
+        "query_token_count": 760,
+        "query_truncated": false,
+        "truncated_candidate_count": 10,
+        "truncated_candidate_ratio": 0.002034587995930824
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "xarray/core/variable.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 256,
+          "file": "xarray/core/variable.py",
+          "start_line": 189,
+          "symbol": "as_compatible_data",
+          "symbol_type": "function"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\32afffe573199a88ef0ac214f7d5f945159d72ce2e5bcd48bb43211896299e51",
+          "cache_size_bytes": 15709408,
+          "candidate_count": 4915,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 72816,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.6021624999120831,
+          "query_token_count": 760,
+          "query_truncated": false,
+          "truncated_candidate_count": 10,
+          "truncated_candidate_ratio": 0.002034587995930824
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 2697,
+          "explanation": {
+            "bm25_rank": 29,
+            "bm25_rrf": 0.011235955056179775,
+            "dense_rank": 6,
+            "dense_rrf": 0.015151515151515152,
+            "rrf_k": 60,
+            "rrf_score": 0.026387470207694927,
+            "source_depth": 100
+          },
+          "file": "xarray/core/variable.py",
+          "rank": 1,
+          "score": 0.026387470207694927,
+          "start_line": 2487,
+          "symbol": "IndexVariable"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 241,
+          "explanation": {
+            "bm25_rank": 5,
+            "bm25_rrf": 0.015384615384615385,
+            "dense_rank": 96,
+            "dense_rrf": 0.00641025641025641,
+            "rrf_k": 60,
+            "rrf_score": 0.021794871794871794,
+            "source_depth": 100
+          },
+          "file": "xarray/core/concat.py",
+          "rank": 2,
+          "score": 0.021794871794871794,
+          "start_line": 58,
+          "symbol": "concat"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 302,
+          "explanation": {
+            "bm25_rank": 60,
+            "bm25_rrf": 0.008333333333333333,
+            "dense_rank": 15,
+            "dense_rrf": 0.013333333333333334,
+            "rrf_k": 60,
+            "rrf_score": 0.021666666666666667,
+            "source_depth": 100
+          },
+          "file": "xarray/core/common.py",
+          "rank": 3,
+          "score": 0.021666666666666667,
+          "start_line": 197,
+          "symbol": "AttrAccessMixin"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 233,
+          "explanation": {
+            "bm25_rank": 34,
+            "bm25_rrf": 0.010638297872340425,
+            "dense_rank": 53,
+            "dense_rrf": 0.008849557522123894,
+            "rrf_k": 60,
+            "rrf_score": 0.01948785539446432,
+            "source_depth": 100
+          },
+          "file": "xarray/core/weighted.py",
+          "rank": 4,
+          "score": 0.01948785539446432,
+          "start_line": 62,
+          "symbol": "Weighted"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 328,
+          "explanation": {
+            "bm25_rank": 30,
+            "bm25_rrf": 0.011111111111111112,
+            "dense_rank": 91,
+            "dense_rrf": 0.006622516556291391,
+            "rrf_k": 60,
+            "rrf_score": 0.017733627667402503,
+            "source_depth": 100
+          },
+          "file": "xarray/plot/plot.py",
+          "rank": 5,
+          "score": 0.017733627667402503,
+          "start_line": 202,
+          "symbol": "line"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    },
+    {
+      "base_commit": "99589b08de8c5a2c6cc61e13a37420a868c80599",
+      "candidate_count": 6300,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 4,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 4,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "5e8b97e7970602c68cb5affeca56324c578e8eb6a5c17b536bca1e750ba09660",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 4,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 4,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\2eb67c3c4cffa30558b8f15a019c7ed7e0de88000d7f1cac63a5f5fbc4b1834c",
+        "cache_size_bytes": 20176533,
+        "candidate_count": 6300,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 16942,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.2060853000730276,
+        "query_token_count": 292,
+        "query_truncated": false,
+        "truncated_candidate_count": 9,
+        "truncated_candidate_ratio": 0.0014285714285714286
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 0.0,
+        "FileHit@5": 0.0,
+        "FileMRR@5": 0.0,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 0.0,
+        "FileRecall@5": 0.0
+      },
+      "gold_edit_files": [
+        "pylint/pyreverse/diagrams.py",
+        "pylint/pyreverse/inspector.py",
+        "pylint/pyreverse/utils.py",
+        "pylint/pyreverse/writer.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 132,
+          "file": "pylint/pyreverse/diagrams.py",
+          "start_line": 118,
+          "symbol": "ClassDiagram.class_names",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 224,
+          "file": "pylint/pyreverse/inspector.py",
+          "start_line": 192,
+          "symbol": "Linker.visit_assignname",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 237,
+          "file": "pylint/pyreverse/inspector.py",
+          "start_line": 227,
+          "symbol": "Linker.handle_assignattr_type",
+          "symbol_type": "method"
+        },
+        {
+          "end_line": 145,
+          "file": "pylint/pyreverse/writer.py",
+          "start_line": 126,
+          "symbol": "DotWriter.get_values",
+          "symbol_type": "method"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\2eb67c3c4cffa30558b8f15a019c7ed7e0de88000d7f1cac63a5f5fbc4b1834c",
+          "cache_size_bytes": 20176533,
+          "candidate_count": 6300,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 16942,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.2060853000730276,
+          "query_token_count": 292,
+          "query_truncated": false,
+          "truncated_candidate_count": 9,
+          "truncated_candidate_ratio": 0.0014285714285714286
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "pylint-dev__pylint-4551",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "pylint-dev/pylint",
+      "retrieved": [
+        {
+          "chunk_type": "file",
+          "end_line": 8,
+          "explanation": {
+            "bm25_rank": 16,
+            "bm25_rrf": 0.013157894736842105,
+            "dense_rank": 46,
+            "dense_rrf": 0.009433962264150943,
+            "rrf_k": 60,
+            "rrf_score": 0.022591857000993046,
+            "source_depth": 100
+          },
+          "file": "pylint/pyreverse/__init__.py",
+          "rank": 1,
+          "score": 0.022591857000993046,
+          "start_line": 1,
+          "symbol": ""
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 466,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": null,
+            "dense_rrf": 0.0,
+            "rrf_k": 60,
+            "rrf_score": 0.01639344262295082,
+            "source_depth": 100
+          },
+          "file": "pylint/lint/pylinter.py",
+          "rank": 2,
+          "score": 0.01639344262295082,
+          "start_line": 170,
+          "symbol": "PyLinter.make_options"
+        },
+        {
+          "chunk_type": "file",
+          "end_line": 2,
+          "explanation": {
+            "bm25_rank": null,
+            "bm25_rrf": 0.0,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.01639344262295082,
+            "source_depth": 100
+          },
+          "file": "tests/functional/u/unused/unused_global_variable2.py",
+          "rank": 3,
+          "score": 0.01639344262295082,
+          "start_line": 1,
+          "symbol": ""
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 15,
+          "explanation": {
+            "bm25_rank": 2,
+            "bm25_rrf": 0.016129032258064516,
+            "dense_rank": null,
+            "dense_rrf": 0.0,
+            "rrf_k": 60,
+            "rrf_score": 0.016129032258064516,
+            "source_depth": 100
+          },
+          "file": "tests/functional/n/no/no_self_argument_py37.py",
+          "rank": 4,
+          "score": 0.016129032258064516,
+          "start_line": 6,
+          "symbol": "Toto"
+        },
+        {
+          "chunk_type": "file",
+          "end_line": 2,
+          "explanation": {
+            "bm25_rank": null,
+            "bm25_rrf": 0.0,
+            "dense_rank": 2,
+            "dense_rrf": 0.016129032258064516,
+            "rrf_k": 60,
+            "rrf_score": 0.016129032258064516,
+            "source_depth": 100
+          },
+          "file": "tests/functional/u/unused/unused_global_variable1.py",
+          "rank": 5,
+          "score": 0.016129032258064516,
+          "start_line": 1,
+          "symbol": ""
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "candidate_count": 4928,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "79c5e8bea81b5aa841d2391ec7a9eae02b0e2545626bf58bb4c8e1b3b2fedb9f",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\926e83c88b78728b653ce7948286f9945bc90460806f71de45a95c316e39f539",
+        "cache_size_bytes": 15762074,
+        "candidate_count": 4928,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 10802,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.35104979993775487,
+        "query_token_count": 511,
+        "query_truncated": false,
+        "truncated_candidate_count": 8,
+        "truncated_candidate_ratio": 0.0016233766233766235
+      },
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.3333333333333333,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "src/_pytest/logging.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 443,
+          "file": "src/_pytest/logging.py",
+          "start_line": 441,
+          "symbol": "LogCaptureFixture.clear",
+          "symbol_type": "method"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\926e83c88b78728b653ce7948286f9945bc90460806f71de45a95c316e39f539",
+          "cache_size_bytes": 15762074,
+          "candidate_count": 4928,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 10802,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.35104979993775487,
+          "query_token_count": 511,
+          "query_truncated": false,
+          "truncated_candidate_count": 8,
+          "truncated_candidate_ratio": 0.0016233766233766235
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "pytest-dev__pytest-10051",
+      "partial_symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      },
+      "repo": "pytest-dev/pytest",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 172,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.03278688524590164,
+            "source_depth": 100
+          },
+          "file": "testing/logging/test_fixture.py",
+          "rank": 1,
+          "score": 0.03278688524590164,
+          "start_line": 163,
+          "symbol": "test_caplog_captures_for_all_stages"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 151,
+          "explanation": {
+            "bm25_rank": 3,
+            "bm25_rrf": 0.015873015873015872,
+            "dense_rank": 2,
+            "dense_rrf": 0.016129032258064516,
+            "rrf_k": 60,
+            "rrf_score": 0.03200204813108039,
+            "source_depth": 100
+          },
+          "file": "testing/logging/test_fixture.py",
+          "rank": 2,
+          "score": 0.03200204813108039,
+          "start_line": 144,
+          "symbol": "test_clear"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 399,
+          "explanation": {
+            "bm25_rank": 2,
+            "bm25_rrf": 0.016129032258064516,
+            "dense_rank": 5,
+            "dense_rrf": 0.015384615384615385,
+            "rrf_k": 60,
+            "rrf_score": 0.0315136476426799,
+            "source_depth": 100
+          },
+          "file": "src/_pytest/logging.py",
+          "rank": 3,
+          "score": 0.0315136476426799,
+          "start_line": 388,
+          "symbol": "LogCaptureFixture.get_records"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 500,
+          "explanation": {
+            "bm25_rank": 4,
+            "bm25_rrf": 0.015625,
+            "dense_rank": 8,
+            "dense_rrf": 0.014705882352941176,
+            "rrf_k": 60,
+            "rrf_score": 0.030330882352941176,
+            "source_depth": 100
+          },
+          "file": "src/_pytest/logging.py",
+          "rank": 4,
+          "score": 0.030330882352941176,
+          "start_line": 487,
+          "symbol": "caplog"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 105,
+          "explanation": {
+            "bm25_rank": 6,
+            "bm25_rrf": 0.015151515151515152,
+            "dense_rank": 7,
+            "dense_rrf": 0.014925373134328358,
+            "rrf_k": 60,
+            "rrf_score": 0.03007688828584351,
+            "source_depth": 100
+          },
+          "file": "testing/logging/test_fixture.py",
+          "rank": 5,
+          "score": 0.03007688828584351,
+          "start_line": 100,
+          "symbol": "test_log_access"
+        }
+      ],
+      "symbol_gold_status": "partial",
+      "symbol_metrics": {}
+    },
+    {
+      "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+      "candidate_count": 7413,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "f174320d7abc4fb1c7c2c22145866b88a11861ba853aa61ca95376a8ec7be0ee",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 3,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 3,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\1dc91527f8cf6724e70dab0cebca60de17cf39b4a99f75fa7121c76989fe82cd",
+        "cache_size_bytes": 23735347,
+        "candidate_count": 7413,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 13049,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.35554510029032826,
+        "query_token_count": 466,
+        "query_truncated": false,
+        "truncated_candidate_count": 1,
+        "truncated_candidate_ratio": 0.00013489815189531904
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 0.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 0.5,
+        "FileRecall@1": 0.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "sklearn/linear_model/ridge.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 1244,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1147,
+          "symbol": "RidgeCV",
+          "symbol_type": "class"
+        },
+        {
+          "end_line": 1381,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1247,
+          "symbol": "RidgeClassifierCV",
+          "symbol_type": "class"
+        },
+        {
+          "end_line": 1340,
+          "file": "sklearn/linear_model/ridge.py",
+          "start_line": 1335,
+          "symbol": "RidgeClassifierCV.__init__",
+          "symbol_type": "method"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\1dc91527f8cf6724e70dab0cebca60de17cf39b4a99f75fa7121c76989fe82cd",
+          "cache_size_bytes": 23735347,
+          "candidate_count": 7413,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 13049,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.35554510029032826,
+          "query_token_count": 466,
+          "query_truncated": false,
+          "truncated_candidate_count": 1,
+          "truncated_candidate_ratio": 0.00013489815189531904
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "repo": "scikit-learn/scikit-learn",
+      "retrieved": [
+        {
+          "chunk_type": "function",
+          "end_line": 598,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.03278688524590164,
+            "source_depth": 100
+          },
+          "file": "sklearn/linear_model/tests/test_ridge.py",
+          "rank": 1,
+          "score": 0.03278688524590164,
+          "start_line": 577,
+          "symbol": "test_ridgecv_store_cv_values"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1144,
+          "explanation": {
+            "bm25_rank": 2,
+            "bm25_rrf": 0.016129032258064516,
+            "dense_rank": 2,
+            "dense_rrf": 0.016129032258064516,
+            "rrf_k": 60,
+            "rrf_score": 0.03225806451612903,
+            "source_depth": 100
+          },
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 2,
+          "score": 0.03225806451612903,
+          "start_line": 1087,
+          "symbol": "_BaseRidgeCV"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1244,
+          "explanation": {
+            "bm25_rank": 3,
+            "bm25_rrf": 0.015873015873015872,
+            "dense_rank": 5,
+            "dense_rrf": 0.015384615384615385,
+            "rrf_k": 60,
+            "rrf_score": 0.03125763125763126,
+            "source_depth": 100
+          },
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 3,
+          "score": 0.03125763125763126,
+          "start_line": 1147,
+          "symbol": "RidgeCV"
+        },
+        {
+          "chunk_type": "class",
+          "end_line": 1381,
+          "explanation": {
+            "bm25_rank": 7,
+            "bm25_rrf": 0.014925373134328358,
+            "dense_rank": 4,
+            "dense_rrf": 0.015625,
+            "rrf_k": 60,
+            "rrf_score": 0.03055037313432836,
+            "source_depth": 100
+          },
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 4,
+          "score": 0.03055037313432836,
+          "start_line": 1247,
+          "symbol": "RidgeClassifierCV"
+        },
+        {
+          "chunk_type": "method",
+          "end_line": 1340,
+          "explanation": {
+            "bm25_rank": 9,
+            "bm25_rrf": 0.014492753623188406,
+            "dense_rank": 3,
+            "dense_rrf": 0.015873015873015872,
+            "rrf_k": 60,
+            "rrf_score": 0.03036576949620428,
+            "source_depth": 100
+          },
+          "file": "sklearn/linear_model/ridge.py",
+          "rank": 5,
+          "score": 0.03036576949620428,
+          "start_line": 1335,
+          "symbol": "RidgeClassifierCV.__init__"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 1.0,
+        "SymbolHit@5": 1.0,
+        "SymbolMRR@5": 0.3333333333333333,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.3333333333333333,
+        "SymbolRecall@5": 1.0
+      }
+    },
+    {
+      "base_commit": "31eba1a76dd485dc633cae48227b46879eda5df4",
+      "candidate_count": 7297,
+      "candidate_file_coverage": {
+        "candidate_covered_gold_file_count": 1,
+        "candidate_file_coverage": 1.0,
+        "file_candidate_coverage_complete": true,
+        "gold_file_count": 1,
+        "missing_gold_files": []
+      },
+      "candidate_fingerprint": "86ea17cd39e3291f405d27410d393f957027cca47a6188df4d631f017608ac94",
+      "candidate_symbol_coverage": {
+        "candidate_covered_gold_symbol_count": 1,
+        "candidate_symbol_coverage": 1.0,
+        "gold_symbol_count": 1,
+        "missing_gold_symbols": [],
+        "symbol_candidate_coverage_complete": true
+      },
+      "dense_diagnostics": {
+        "batch_size": 32,
+        "cache_hit": true,
+        "cache_path": "data\\cache\\embeddings\\35797e77804518c1a40e974391dd9ca5c8d7f2557adaff30feb762262c41e24e",
+        "cache_size_bytes": 23290829,
+        "candidate_count": 7297,
+        "candidate_encoding_seconds": 0.0,
+        "device": "cpu",
+        "max_candidate_token_count_observed": 29852,
+        "max_seq_length": 8192,
+        "query_encoding_seconds": 0.8085823999717832,
+        "query_token_count": 950,
+        "query_truncated": false,
+        "truncated_candidate_count": 15,
+        "truncated_candidate_ratio": 0.002055639303823489
+      },
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "file_metrics": {
+        "FileHit@1": 1.0,
+        "FileHit@3": 1.0,
+        "FileHit@5": 1.0,
+        "FileMRR@5": 1.0,
+        "FileRecall@1": 1.0,
+        "FileRecall@3": 1.0,
+        "FileRecall@5": 1.0
+      },
+      "gold_edit_files": [
+        "sphinx/directives/code.py"
+      ],
+      "gold_edit_symbols": [
+        {
+          "end_line": 234,
+          "file": "sphinx/directives/code.py",
+          "start_line": 219,
+          "symbol": "LiteralIncludeReader.read",
+          "symbol_type": "method"
+        }
+      ],
+      "hybrid_diagnostics": {
+        "bm25_source_count": 100,
+        "dense_diagnostics": {
+          "batch_size": 32,
+          "cache_hit": true,
+          "cache_path": "data\\cache\\embeddings\\35797e77804518c1a40e974391dd9ca5c8d7f2557adaff30feb762262c41e24e",
+          "cache_size_bytes": 23290829,
+          "candidate_count": 7297,
+          "candidate_encoding_seconds": 0.0,
+          "device": "cpu",
+          "max_candidate_token_count_observed": 29852,
+          "max_seq_length": 8192,
+          "query_encoding_seconds": 0.8085823999717832,
+          "query_token_count": 950,
+          "query_truncated": false,
+          "truncated_candidate_count": 15,
+          "truncated_candidate_ratio": 0.002055639303823489
+        },
+        "dense_source_count": 100,
+        "rrf_k": 60,
+        "source_depth": 100
+      },
+      "instance_id": "sphinx-doc__sphinx-10323",
+      "repo": "sphinx-doc/sphinx",
+      "retrieved": [
+        {
+          "chunk_type": "class",
+          "end_line": 448,
+          "explanation": {
+            "bm25_rank": 58,
+            "bm25_rrf": 0.00847457627118644,
+            "dense_rank": 3,
+            "dense_rrf": 0.015873015873015872,
+            "rrf_k": 60,
+            "rrf_score": 0.02434759214420231,
+            "source_depth": 100
+          },
+          "file": "sphinx/directives/code.py",
+          "rank": 1,
+          "score": 0.02434759214420231,
+          "start_line": 364,
+          "symbol": "LiteralInclude"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 862,
+          "explanation": {
+            "bm25_rank": 13,
+            "bm25_rrf": 0.0136986301369863,
+            "dense_rank": 45,
+            "dense_rrf": 0.009523809523809525,
+            "rrf_k": 60,
+            "rrf_score": 0.023222439660795825,
+            "source_depth": 100
+          },
+          "file": "tests/test_build_latex.py",
+          "rank": 2,
+          "score": 0.023222439660795825,
+          "start_line": 813,
+          "symbol": "test_latex_show_urls_is_inline"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 187,
+          "explanation": {
+            "bm25_rank": 1,
+            "bm25_rrf": 0.01639344262295082,
+            "dense_rank": null,
+            "dense_rrf": 0.0,
+            "rrf_k": 60,
+            "rrf_score": 0.01639344262295082,
+            "source_depth": 100
+          },
+          "file": "sphinx/cmd/build.py",
+          "rank": 3,
+          "score": 0.01639344262295082,
+          "start_line": 95,
+          "symbol": "get_parser"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 216,
+          "explanation": {
+            "bm25_rank": null,
+            "bm25_rrf": 0.0,
+            "dense_rank": 1,
+            "dense_rrf": 0.01639344262295082,
+            "rrf_k": 60,
+            "rrf_score": 0.01639344262295082,
+            "source_depth": 100
+          },
+          "file": "tests/test_directive_code.py",
+          "rank": 4,
+          "score": 0.01639344262295082,
+          "start_line": 210,
+          "symbol": "test_LiteralIncludeReader_prepend"
+        },
+        {
+          "chunk_type": "function",
+          "end_line": 128,
+          "explanation": {
+            "bm25_rank": 2,
+            "bm25_rrf": 0.016129032258064516,
+            "dense_rank": null,
+            "dense_rrf": 0.0,
+            "rrf_k": 60,
+            "rrf_score": 0.016129032258064516,
+            "source_depth": 100
+          },
+          "file": "tests/test_build_texinfo.py",
+          "rank": 5,
+          "score": 0.016129032258064516,
+          "start_line": 118,
+          "symbol": "test_texinfo_xrefs"
+        }
+      ],
+      "symbol_gold_status": "complete",
+      "symbol_metrics": {
+        "SymbolHit@1": 0.0,
+        "SymbolHit@3": 0.0,
+        "SymbolHit@5": 0.0,
+        "SymbolMRR@5": 0.0,
+        "SymbolRecall@1": 0.0,
+        "SymbolRecall@3": 0.0,
+        "SymbolRecall@5": 0.0
+      }
+    }
+  ],
+  "top_k": 5
+}

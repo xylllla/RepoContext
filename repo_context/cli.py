@@ -103,7 +103,11 @@ def build_parser() -> argparse.ArgumentParser:
     retrieve = sub.add_parser("retrieve", help="retrieve repository context for a query")
     retrieve.add_argument("--repo", required=True)
     retrieve.add_argument("--query", required=True)
-    retrieve.add_argument("--method", default="structure", choices=["random", "path", "bm25", "structure", "repocontext", "dense", "dense_coderank"])
+    retrieve.add_argument(
+        "--method",
+        default="structure",
+        choices=["random", "path", "bm25", "structure", "repocontext", "dense", "dense_coderank", "hybrid", "hybrid_rrf"],
+    )
     retrieve.add_argument("--top-k", type=int, default=5)
     retrieve.add_argument("--seed", type=int, default=42)
     _add_dense_args(retrieve)
@@ -112,7 +116,11 @@ def build_parser() -> argparse.ArgumentParser:
     evaluate = sub.add_parser("eval", help="evaluate retrieval against jsonl gold labels")
     evaluate.add_argument("--repo", required=True)
     evaluate.add_argument("--dataset", required=True)
-    evaluate.add_argument("--method", default="structure", choices=["random", "path", "bm25", "structure", "repocontext", "dense", "dense_coderank"])
+    evaluate.add_argument(
+        "--method",
+        default="structure",
+        choices=["random", "path", "bm25", "structure", "repocontext", "dense", "dense_coderank", "hybrid", "hybrid_rrf"],
+    )
     evaluate.add_argument("--top-k", type=int, default=5)
     evaluate.add_argument("--seed", type=int, default=42)
     _add_dense_args(evaluate)
