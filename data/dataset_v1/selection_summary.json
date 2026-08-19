@@ -1,0 +1,2490 @@
+{
+  "acceptable_range": [
+    100,
+    150
+  ],
+  "blockers": [],
+  "difficulty_distribution": {
+    "explicit_file": {
+      "false": 75,
+      "true": 45
+    },
+    "explicit_symbol": {
+      "false": 66,
+      "true": 54
+    },
+    "multi_file": {
+      "false": 100,
+      "true": 20
+    },
+    "symbol_gold_status": {
+      "complete": 88,
+      "partial": 27,
+      "unavailable": 5
+    }
+  },
+  "max_achievable_under_cap": 141,
+  "max_tasks_per_repository": 15,
+  "repository_order": [
+    "astropy/astropy",
+    "django/django",
+    "matplotlib/matplotlib",
+    "mwaskom/seaborn",
+    "pallets/flask",
+    "psf/requests",
+    "pydata/xarray",
+    "pylint-dev/pylint",
+    "pytest-dev/pytest",
+    "scikit-learn/scikit-learn",
+    "sphinx-doc/sphinx",
+    "sympy/sympy"
+  ],
+  "selected": 120,
+  "selected_repositories": [
+    "astropy/astropy",
+    "django/django",
+    "matplotlib/matplotlib",
+    "mwaskom/seaborn",
+    "pallets/flask",
+    "psf/requests",
+    "pydata/xarray",
+    "pylint-dev/pylint",
+    "pytest-dev/pytest",
+    "scikit-learn/scikit-learn",
+    "sphinx-doc/sphinx",
+    "sympy/sympy"
+  ],
+  "selected_repository_count": 12,
+  "selected_tasks": [
+    {
+      "base_commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 1,
+      "selection_index": 1,
+      "source_index": 1,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "b9cf764be62e77b4777b3a75ec256f6209a57671",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "django__django-10097",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 1,
+      "selection_index": 2,
+      "source_index": 23,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "a3e2897bfaf9eaac1d6649da535c4e721c89fa69",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-13989",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 1,
+      "selection_index": 3,
+      "source_index": 254,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "54cab15bdacfaa05a88fbc5502a5b322d99f148e",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "mwaskom__seaborn-3069",
+      "repo": "mwaskom/seaborn",
+      "repository_rank": 4,
+      "round_robin_round": 1,
+      "selection_index": 4,
+      "source_index": 288,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "7ee9ceb71e868944a46e1ff00b506772a53a4f1d",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pallets__flask-5014",
+      "repo": "pallets/flask",
+      "repository_rank": 5,
+      "round_robin_round": 1,
+      "selection_index": 5,
+      "source_index": 290,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "22623bd8c265b78b161542663ee980738441c307",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "psf__requests-1142",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 1,
+      "selection_index": 6,
+      "source_index": 291,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 1,
+      "selection_index": 7,
+      "source_index": 299,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "99589b08de8c5a2c6cc61e13a37420a868c80599",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 4,
+      "gold_symbol_count": 4,
+      "instance_id": "pylint-dev__pylint-4551",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 1,
+      "selection_index": 8,
+      "source_index": 321,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pytest-dev__pytest-10051",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 1,
+      "selection_index": 9,
+      "source_index": 331,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 3,
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 1,
+      "selection_index": 10,
+      "source_index": 350,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "31eba1a76dd485dc633cae48227b46879eda5df4",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sphinx-doc__sphinx-10323",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 1,
+      "selection_index": 11,
+      "source_index": 382,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "360290c4c401e386db60723ddb0109ed499c9f6e",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-11618",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 1,
+      "selection_index": 12,
+      "source_index": 426,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 1
+    },
+    {
+      "base_commit": "298ccb478e6bf092953bca67a3d29dc6c35f6752",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-13033",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 2,
+      "selection_index": 13,
+      "source_index": 2,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "14d026cccb144c6877294ba4cd4e03ebf0842498",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 1,
+      "instance_id": "django__django-10554",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 2,
+      "selection_index": 14,
+      "source_index": 24,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "d65c9ca20ddf81ef91199e6d819f9d3506ef477c",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 3,
+      "gold_symbol_count": 6,
+      "instance_id": "matplotlib__matplotlib-14623",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 2,
+      "selection_index": 15,
+      "source_index": 255,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "22cdfb0c93f8ec78492d87edb810f10cb7f57a31",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 2,
+      "instance_id": "mwaskom__seaborn-3187",
+      "repo": "mwaskom/seaborn",
+      "repository_rank": 4,
+      "round_robin_round": 2,
+      "selection_index": 16,
+      "source_index": 289,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "1ba83c47ce7b177efe90d5f51f7760680f72eda0",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "psf__requests-1724",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 2,
+      "selection_index": 17,
+      "source_index": 292,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "1757dffac2fa493d7b9a074b84cf8c830a706688",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 9,
+      "instance_id": "pydata__xarray-3095",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 2,
+      "selection_index": 18,
+      "source_index": 300,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "1e55ae64624d28c5fe8b63ad7979880ee2e6ef3f",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 1,
+      "instance_id": "pylint-dev__pylint-4604",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 2,
+      "selection_index": 19,
+      "source_index": 322,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "da9a2b584eb7a6c7e924b2621ed0ddaeca0a7bea",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pytest-dev__pytest-10081",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 2,
+      "selection_index": 20,
+      "source_index": 332,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "97523985b39ecde369d83352d7c3baf403b60a22",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-10844",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 2,
+      "selection_index": 21,
+      "source_index": 351,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "f1061c012e214f16fd8790dec3c283d787e3daa8",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sphinx-doc__sphinx-10435",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 2,
+      "selection_index": 22,
+      "source_index": 383,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "d7c3045115693e887bcd03599b7ca4650ac5f2cb",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-12096",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 2,
+      "selection_index": 23,
+      "source_index": 427,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 2
+    },
+    {
+      "base_commit": "6ed769d58d89380ebaa1ef52b300691eefda8928",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-13236",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 3,
+      "selection_index": 24,
+      "source_index": 3,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "838e432e3e5519c5383d12018e6c78f8ec7833c1",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "django__django-10880",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 3,
+      "selection_index": 25,
+      "source_index": 25,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "b7ce415c15eb39b026a097a2865da73fbcf15c9c",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-20488",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 3,
+      "selection_index": 26,
+      "source_index": 256,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "847735553aeda6e6633f2b32e14ba14ba86887a4",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "psf__requests-1766",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 3,
+      "selection_index": 27,
+      "source_index": 293,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "118f4d996e7711c9aced916e6049af9f28d5ec66",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-3151",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 3,
+      "selection_index": 28,
+      "source_index": 301,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "1d1619ef913b99b06647d2030bddff4800abdf63",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 0,
+      "instance_id": "pylint-dev__pylint-4661",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 3,
+      "selection_index": 29,
+      "source_index": 323,
+      "symbol_gold_status": "unavailable",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "3c1534944cbd34e8a41bc9e76818018fadefc9a1",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "pytest-dev__pytest-10356",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 3,
+      "selection_index": 30,
+      "source_index": 333,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "67d06b18c68ee4452768f8a1e868565dd4354abf",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-10908",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 3,
+      "selection_index": 31,
+      "source_index": 352,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "36367765fe780f962bba861bf368a765380bbc68",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "sphinx-doc__sphinx-10449",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 3,
+      "selection_index": 32,
+      "source_index": 384,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "479939f8c65c8c2908bbedc959549a257a7c0b0b",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "sympy__sympy-12419",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 3,
+      "selection_index": 33,
+      "source_index": 428,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 3
+    },
+    {
+      "base_commit": "6500928dc0e57be8f06d1162eacc3ba5e2eff692",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 3,
+      "gold_symbol_count": 6,
+      "instance_id": "astropy__astropy-13398",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 4,
+      "selection_index": 34,
+      "source_index": 4,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "e7fd69d051eaa67cb17f172a39b57253e9cb831a",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 0,
+      "instance_id": "django__django-10914",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 4,
+      "selection_index": 35,
+      "source_index": 26,
+      "symbol_gold_status": "unavailable",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "6786f437df54ca7780a047203cbcfaa1db8dc542",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-20676",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 4,
+      "selection_index": 36,
+      "source_index": 257,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "3c88e520da24ae6f736929a750876e7654accc3d",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "psf__requests-1921",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 4,
+      "selection_index": 37,
+      "source_index": 294,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "69c7e01e5167a3137c285cb50d1978252bb8bcbf",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 2,
+      "instance_id": "pydata__xarray-3305",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 4,
+      "selection_index": 38,
+      "source_index": 302,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "40cc2ffd7887959157aaf469e09585ec2be7f528",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pylint-dev__pylint-4970",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 4,
+      "selection_index": 39,
+      "source_index": 324,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "58e6a09db49f34886ff13f3b7520dd0bcd7063cd",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 0,
+      "instance_id": "pytest-dev__pytest-5262",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 4,
+      "selection_index": 40,
+      "source_index": 334,
+      "symbol_gold_status": "unavailable",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "553b5fb8f84ba05c8397f26dd079deece2b05029",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 3,
+      "instance_id": "scikit-learn__scikit-learn-11310",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 4,
+      "selection_index": 41,
+      "source_index": 353,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "cab2d93076d0cca7c53fac885f927dde3e2a5fec",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sphinx-doc__sphinx-10466",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 4,
+      "selection_index": 42,
+      "source_index": 385,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 4,
+      "selection_index": 43,
+      "source_index": 429,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 4
+    },
+    {
+      "base_commit": "19cc80471739bcb67b7e8099246b391c355023ee",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-13453",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 5,
+      "selection_index": 44,
+      "source_index": 5,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "ddb293685235fd09e932805771ae97f72e817181",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "django__django-10973",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 5,
+      "selection_index": 45,
+      "source_index": 27,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "a0d2e399729d36499a1924e5ca5bc067c8396810",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-20826",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 5,
+      "selection_index": 46,
+      "source_index": 258,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "091991be0da19de9108dbe5e3752917fea3d7fdc",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 5,
+      "selection_index": 47,
+      "source_index": 295,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "ef6e6a7b86f8479b9a1fecf15ad5b88a2326b31e",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-3677",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 5,
+      "selection_index": 48,
+      "source_index": 303,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "754b487f4d892e3d4872b6fc7468a71db4e31c13",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 4,
+      "gold_symbol_count": 5,
+      "instance_id": "pylint-dev__pylint-6386",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 5,
+      "selection_index": 49,
+      "source_index": 325,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "cb828ebe70b4fa35cd5f9a7ee024272237eab351",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pytest-dev__pytest-5631",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 5,
+      "selection_index": 50,
+      "source_index": 335,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "dd69361a0d9c6ccde0d2353b00b86e0e7541a3e3",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-11578",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 5,
+      "selection_index": 51,
+      "source_index": 354,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "ac2b7599d212af7d04649959ce6926c63c3133fa",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sphinx-doc__sphinx-10614",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 5,
+      "selection_index": 52,
+      "source_index": 386,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "aa9780761ad8c3c0f68beeef3a0ce5caac9e100b",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 24,
+      "instance_id": "sympy__sympy-12489",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 5,
+      "selection_index": 53,
+      "source_index": 430,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 5
+    },
+    {
+      "base_commit": "0df94ff7097961e92fd7812036a24b145bc13ca8",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-13579",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 6,
+      "selection_index": 54,
+      "source_index": 6,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "36300ef336e3f130a0dadc1143163ff3d23dc843",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 0,
+      "instance_id": "django__django-10999",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 6,
+      "selection_index": 55,
+      "source_index": 28,
+      "symbol_gold_status": "unavailable",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "64619e53e9d0ed417daba287ac0d3a06943a54d5",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-20859",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 6,
+      "selection_index": 56,
+      "source_index": 259,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "5f7a3a74aab1625c2bb65f643197ee885e3da576",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "psf__requests-2931",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 6,
+      "selection_index": 57,
+      "source_index": 296,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "8cc34cb412ba89ebca12fc84f76a9e452628f1bc",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 2,
+      "instance_id": "pydata__xarray-3993",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 6,
+      "selection_index": 58,
+      "source_index": 304,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "273a8b25620467c1e5686aa8d2a1dbb8c02c78d0",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 3,
+      "instance_id": "pylint-dev__pylint-6528",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 6,
+      "selection_index": 59,
+      "source_index": 326,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "955e54221008aba577ecbaefa15679f6777d3bf8",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "pytest-dev__pytest-5787",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 6,
+      "selection_index": 60,
+      "source_index": 336,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "bfc4a566423e036fbdc9fb02765fd893e4860c85",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-12585",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 6,
+      "selection_index": 61,
+      "source_index": 355,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "f35d2a6cc726f97d0e859ca7a0e1729f7da8a6c8",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 3,
+      "gold_symbol_count": 3,
+      "instance_id": "sphinx-doc__sphinx-10673",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 6,
+      "selection_index": 62,
+      "source_index": 387,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "2dfa7457f20ee187fbb09b5b6a1631da4458388c",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "sympy__sympy-13031",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 6,
+      "selection_index": 63,
+      "source_index": 431,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 6
+    },
+    {
+      "base_commit": "5250b2442501e6c671c6b380536f1edb352602d1",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-13977",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 7,
+      "selection_index": 64,
+      "source_index": 7,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "4b45b6c8e4d7c9701a332e80d3b1c84209dc36e2",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "django__django-11066",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 7,
+      "selection_index": 65,
+      "source_index": 29,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "f0632c0fc7339f68e992ed63ae4cfac76cd41aad",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-21568",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 7,
+      "selection_index": 66,
+      "source_index": 260,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "39d0fdd9096f7dceccbc8f82e1eda7dd64717a8e",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "psf__requests-5414",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 7,
+      "selection_index": 67,
+      "source_index": 297,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-4075",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 7,
+      "selection_index": 68,
+      "source_index": 305,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "ca80f03a43bc39e4cc2c67dc99817b3c9f13b8a6",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pylint-dev__pylint-6903",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 7,
+      "selection_index": 69,
+      "source_index": 327,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "8aba863a634f40560e25055d179220f0eefabe9a",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pytest-dev__pytest-5809",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 7,
+      "selection_index": 70,
+      "source_index": 337,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "d360ffa7c5896a91ae498b3fb9cf464464ce8f34",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 16,
+      "instance_id": "scikit-learn__scikit-learn-12682",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 7,
+      "selection_index": 71,
+      "source_index": 356,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "71db08c05197545944949d5aa76cd340e7143627",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sphinx-doc__sphinx-11445",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 7,
+      "selection_index": 72,
+      "source_index": 388,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "d1320814eda6549996190618a21eaf212cfd4d1e",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 21,
+      "gold_symbol_count": 56,
+      "instance_id": "sympy__sympy-13091",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 7,
+      "selection_index": 73,
+      "source_index": 432,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 7
+    },
+    {
+      "base_commit": "1a4462d72eb03f30dc83a879b1dd57aac8b2c18b",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-14096",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 8,
+      "selection_index": 74,
+      "source_index": 8,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "8180ffba21bf10f4be905cb0d4890dc2bcff2788",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "django__django-11087",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 8,
+      "selection_index": 75,
+      "source_index": 30,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "a2a1b0a11b993fe5f8fab64b6161e99243a6393c",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "matplotlib__matplotlib-22719",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 8,
+      "selection_index": 76,
+      "source_index": 261,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "0192aac24123735b3eaf9b08df46429bb770c283",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "psf__requests-6028",
+      "repo": "psf/requests",
+      "repository_rank": 6,
+      "round_robin_round": 8,
+      "selection_index": 77,
+      "source_index": 298,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 8,
+      "selection_index": 78,
+      "source_index": 306,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "3c5eca2ded3dd2b59ebaf23eb289453b5d2930f0",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pylint-dev__pylint-7080",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 8,
+      "selection_index": 79,
+      "source_index": 328,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "73c5b7f4b11a81e971f7d1bb18072e06a87060f4",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 4,
+      "instance_id": "pytest-dev__pytest-5840",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 8,
+      "selection_index": 80,
+      "source_index": 338,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "a7b8b9e9e16d4e15fabda5ae615086c2e1c47d8a",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-12973",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 8,
+      "selection_index": 81,
+      "source_index": 357,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "6cb783c0024a873722952a67ebb9f41771c8eb6d",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 0,
+      "instance_id": "sphinx-doc__sphinx-11510",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 8,
+      "selection_index": 82,
+      "source_index": 389,
+      "symbol_gold_status": "unavailable",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "30379ea6e225e37833a764ac2da7b7fadf5fe374",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-13372",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 8,
+      "selection_index": 83,
+      "source_index": 433,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 8
+    },
+    {
+      "base_commit": "a5917978be39d13cd90b517e1de4e7a539ffaa48",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 4,
+      "instance_id": "astropy__astropy-14182",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 9,
+      "selection_index": 84,
+      "source_index": 9,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "7d49ad76562e8c0597a0eb66046ab423b12888d8",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "django__django-11095",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 9,
+      "selection_index": 85,
+      "source_index": 31,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "c6c7ec1978c22ae2c704555a873d0ec6e1e2eaa8",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-22865",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 9,
+      "selection_index": 86,
+      "source_index": 262,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "e05fddea852d08fc0845f954b79deb9e9f9ff883",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-4356",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 9,
+      "selection_index": 87,
+      "source_index": 307,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "684a1d6aa0a6791e20078bc524f97c8906332390",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pylint-dev__pylint-7277",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 9,
+      "selection_index": 88,
+      "source_index": 329,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "e856638ba086fcf5bebf1bebea32d5cf78de87b4",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 7,
+      "instance_id": "pytest-dev__pytest-6197",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 9,
+      "selection_index": 89,
+      "source_index": 339,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "9f0b959a8c9195d1b6e203f08b698e052b426ca9",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "scikit-learn__scikit-learn-13124",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 9,
+      "selection_index": 90,
+      "source_index": 358,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "9bb204dcabe6ba0fc422bf4a45ad0c79c680d90b",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "sphinx-doc__sphinx-7440",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 9,
+      "selection_index": 91,
+      "source_index": 390,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "f57fe3f4b3f2cab225749e1b3b38ae1bf80b62f0",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-13480",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 9,
+      "selection_index": 92,
+      "source_index": 434,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 9
+    },
+    {
+      "base_commit": "cdb66059a2feb44ee49021874605ba90801f9986",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-14309",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 10,
+      "selection_index": 93,
+      "source_index": 10,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "d26b2424437dabeeca94d7900b37d2df4410da0c",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "django__django-11099",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 10,
+      "selection_index": 94,
+      "source_index": 32,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "a7b7260bf06c20d408215d95ce20a1a01c12e5b1",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-22871",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 10,
+      "selection_index": 95,
+      "source_index": 263,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "a41edc7bf5302f2ea327943c0c48c532b12009bc",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-4629",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 10,
+      "selection_index": 96,
+      "source_index": 308,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "1f8c4d9eb185c16a2c1d881c054f015e1c2eb334",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 3,
+      "gold_symbol_count": 1,
+      "instance_id": "pylint-dev__pylint-8898",
+      "repo": "pylint-dev/pylint",
+      "repository_rank": 8,
+      "round_robin_round": 10,
+      "selection_index": 97,
+      "source_index": 330,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "3a668ea6ff24b0c8f00498c3144c63bac561d925",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pytest-dev__pytest-6202",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 10,
+      "selection_index": 98,
+      "source_index": 340,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "a061ada48efccf0845acae17009553e01764452b",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-13135",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 10,
+      "selection_index": 99,
+      "source_index": 359,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "aca3f825f2e4a8817190f3c885a242a285aa0dba",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sphinx-doc__sphinx-7454",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 10,
+      "selection_index": 100,
+      "source_index": 391,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "9476425b9e34363c2d9ac38e9f04aa75ae54a775",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-13551",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 10,
+      "selection_index": 101,
+      "source_index": 435,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 10
+    },
+    {
+      "base_commit": "7269fa3e33e8d02485a647da91a5a2a60a06af61",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 2,
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 11,
+      "selection_index": 102,
+      "source_index": 11,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "d4df5e1b0b1c643fe0fc521add0236764ec8e92a",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "django__django-11119",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 11,
+      "selection_index": 103,
+      "source_index": 33,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "3eadeacc06c9f2ddcdac6ae39819faa9fbee9e39",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-23299",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 11,
+      "selection_index": 104,
+      "source_index": 264,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "d3b6aa6d8b997df115a53c001d00222a0f92f63a",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 11,
+      "selection_index": 105,
+      "source_index": 309,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "5e7f1ab4bf58e473e5d7f878eb2b499d7deabd29",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pytest-dev__pytest-7205",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 11,
+      "selection_index": 106,
+      "source_index": 341,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "1c8668b0a021832386470ddf740d834e02c66f69",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-13142",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 11,
+      "selection_index": 107,
+      "source_index": 360,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "b3e26a6c851133b82b50f4b68b53692076574d13",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 2,
+      "instance_id": "sphinx-doc__sphinx-7462",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 11,
+      "selection_index": 108,
+      "source_index": 392,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "50d8a102f0735da8e165a0369bbb994c7d0592a6",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-13615",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 11,
+      "selection_index": 109,
+      "source_index": 436,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 11
+    },
+    {
+      "base_commit": "fa4e8d1cd279acf9b24560813c8652494ccd5922",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 2,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-14369",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 12,
+      "selection_index": 110,
+      "source_index": 12,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "879cc3da6249e920b8d54518a0ae06de835d7373",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "django__django-11133",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 12,
+      "selection_index": 111,
+      "source_index": 34,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "97fc1154992f64cfb2f86321155a7404efeb2d8a",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-23314",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 12,
+      "selection_index": 112,
+      "source_index": 265,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "51ef2a66c4e0896eab7d2b03e3dfb3963e338e3c",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "pydata__xarray-4695",
+      "repo": "pydata/xarray",
+      "repository_rank": 7,
+      "round_robin_round": 12,
+      "selection_index": 113,
+      "source_index": 310,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "c98bc4cd3d687fe9b392d8eecd905627191d4f06",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 3,
+      "instance_id": "pytest-dev__pytest-7236",
+      "repo": "pytest-dev/pytest",
+      "repository_rank": 9,
+      "round_robin_round": 12,
+      "selection_index": 114,
+      "source_index": 342,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "37b0e66c871e8fb032a9c7086b2a1d5419838154",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "scikit-learn__scikit-learn-13328",
+      "repo": "scikit-learn/scikit-learn",
+      "repository_rank": 10,
+      "round_robin_round": 12,
+      "selection_index": 115,
+      "source_index": 361,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "2e506c5ab457cba743bb47eb5b8c8eb9dd51d23d",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 3,
+      "gold_symbol_count": 6,
+      "instance_id": "sphinx-doc__sphinx-7590",
+      "repo": "sphinx-doc/sphinx",
+      "repository_rank": 11,
+      "round_robin_round": 12,
+      "selection_index": 116,
+      "source_index": 393,
+      "symbol_gold_status": "partial",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "67e3c956083d0128a621f65ee86a7dacd4f9f19f",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "sympy__sympy-13647",
+      "repo": "sympy/sympy",
+      "repository_rank": 12,
+      "round_robin_round": 12,
+      "selection_index": 117,
+      "source_index": 437,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 12
+    },
+    {
+      "base_commit": "a3f4ae6cd24d5ecdf49f213d77b3513dd509a06c",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": true,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "astropy__astropy-14508",
+      "repo": "astropy/astropy",
+      "repository_rank": 1,
+      "round_robin_round": 13,
+      "selection_index": 118,
+      "source_index": 13,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 13
+    },
+    {
+      "base_commit": "c84b91b7603e488f7171fdff8f08368ef3d6b856",
+      "difficulty": {
+        "explicit_file": true,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": true
+      },
+      "eligible": true,
+      "gold_file_count": 4,
+      "gold_symbol_count": 13,
+      "instance_id": "django__django-11138",
+      "repo": "django/django",
+      "repository_rank": 2,
+      "round_robin_round": 13,
+      "selection_index": 119,
+      "source_index": 35,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 13
+    },
+    {
+      "base_commit": "f06c2c3abdaf4b90285ce5ca7fedbb8ace715911",
+      "difficulty": {
+        "explicit_file": false,
+        "explicit_symbol": false,
+        "level": null,
+        "multi_file": false
+      },
+      "eligible": true,
+      "gold_file_count": 1,
+      "gold_symbol_count": 1,
+      "instance_id": "matplotlib__matplotlib-23412",
+      "repo": "matplotlib/matplotlib",
+      "repository_rank": 3,
+      "round_robin_round": 13,
+      "selection_index": 120,
+      "source_index": 266,
+      "symbol_gold_status": "complete",
+      "within_repo_order": 13
+    }
+  ],
+  "selection_algorithm": {
+    "name": "deterministic_repository_round_robin",
+    "retrieval_independence": "Uses only source metadata, dataset eligibility, repository identity, and frozen difficulty metadata.",
+    "steps": [
+      "Group eligible candidate tasks by normalized repository name.",
+      "Sort repositories by stable repository name.",
+      "Sort tasks within each repository by instance_id.",
+      "Traverse repositories in round-robin order.",
+      "Select at most one next task per repository per round.",
+      "Obey max selected tasks per repository.",
+      "Stop at target selected count or when no repository can contribute more tasks."
+    ]
+  },
+  "status": "ok",
+  "target": 120,
+  "tasks_per_repository": {
+    "astropy/astropy": 13,
+    "django/django": 13,
+    "matplotlib/matplotlib": 13,
+    "mwaskom/seaborn": 2,
+    "pallets/flask": 1,
+    "psf/requests": 8,
+    "pydata/xarray": 12,
+    "pylint-dev/pylint": 10,
+    "pytest-dev/pytest": 12,
+    "scikit-learn/scikit-learn": 12,
+    "sphinx-doc/sphinx": 12,
+    "sympy/sympy": 12
+  },
+  "warnings": []
+}

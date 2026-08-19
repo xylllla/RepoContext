@@ -1,0 +1,48 @@
+{
+  "files": {
+    "all.jsonl": {
+      "bytes": 769001,
+      "path": "data/dataset_v1/final/all.jsonl",
+      "rows": 120,
+      "sha256": "8e37ce6a46760feb58a0bd9189edec2cf20672c49fd76ac3bd073368cbbc52ef"
+    },
+    "dataset_manifest.json": {
+      "bytes": 3995,
+      "path": "data/dataset_v1/final/dataset_manifest.json",
+      "rows": null,
+      "sha256": "c25992f9435d13f51c768619383874043920d027b349f706db00467a56066397"
+    },
+    "dataset_statistics.json": {
+      "bytes": 4442,
+      "path": "data/dataset_v1/final/dataset_statistics.json",
+      "rows": null,
+      "sha256": "56a5f68d1b7e7bb08a790d15cd64083aec438aefeae78a90da923c2603a440c8"
+    },
+    "dev.jsonl": {
+      "bytes": 200103,
+      "path": "data/dataset_v1/final/dev.jsonl",
+      "rows": 30,
+      "sha256": "b03275ae1f877991998bf5f9811f3af8e8611633f36714f095321d5f0f7590d1"
+    },
+    "split_manifest.json": {
+      "bytes": 9724,
+      "path": "data/dataset_v1/final/split_manifest.json",
+      "rows": null,
+      "sha256": "a043213c07c9748a69a10d64154c75b55142568b4a32115bb9fc4aa4f0857fab"
+    },
+    "task_provenance.jsonl": {
+      "bytes": 46436,
+      "path": "data/dataset_v1/final/task_provenance.jsonl",
+      "rows": 120,
+      "sha256": "cc9843dc162fad3dc3669ca505ba33584c95403edada343ffa34f33e359030b6"
+    },
+    "test.jsonl": {
+      "bytes": 568898,
+      "path": "data/dataset_v1/final/test.jsonl",
+      "rows": 90,
+      "sha256": "b86ea9f844545f13dd4d216a28c87cdc691bb7c720ccd5f8b828808670b8e2c7"
+    }
+  },
+  "hash_algorithm": "sha256",
+  "self_hash_included": false
+}

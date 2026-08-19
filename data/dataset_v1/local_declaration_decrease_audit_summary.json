@@ -1,0 +1,56 @@
+{
+  "allowed_human_decisions": [
+    "ACCEPT_DECREASE",
+    "FALSE_NEGATIVE_FORMAL_SYMBOL",
+    "NEEDS_REVIEW",
+    "PIPELINE_BUG"
+  ],
+  "counts_by_repository": {
+    "astropy/astropy": 1,
+    "django/django": 2,
+    "sphinx-doc/sphinx": 2,
+    "sympy/sympy": 2
+  },
+  "declaration_role_counts": {
+    "local": 16
+  },
+  "decreased_task_count": 7,
+  "decreased_task_count_matches_impact": true,
+  "dev30_count": 0,
+  "dev30_tasks": [],
+  "expected_decreased_task_count": 7,
+  "human_decision_fields": [
+    "local_declaration_correctness",
+    "enclosing_owner_correctness",
+    "formal_symbol_suppression_check",
+    "status_transition_correctness",
+    "decision",
+    "notes"
+  ],
+  "impact_no_base_decreased_task_count": 7,
+  "insertion_type_counts": {
+    "pure insertion": 15
+  },
+  "records_requiring_human_review": [],
+  "retrieval_used": false,
+  "selected_120_count": 3,
+  "selected_120_tasks": [
+    "astropy__astropy-13033",
+    "sphinx-doc__sphinx-11510",
+    "sphinx-doc__sphinx-7590"
+  ],
+  "status_changed_task_count": 5,
+  "status_changed_tasks": [
+    "astropy__astropy-13033",
+    "django__django-13794",
+    "django__django-16256",
+    "sphinx-doc__sphinx-11510",
+    "sympy__sympy-16792"
+  ],
+  "status_transitions": {
+    "partial->complete": 2,
+    "partial->partial": 2,
+    "unavailable->complete": 1,
+    "unavailable->partial": 2
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "audit_scope_transparency": {
+    "dev30": "fully human-audited",
+    "not_claimed": "120 tasks human audited",
+    "test90": "not fully human-audited at task-by-task semantic level",
+    "test_construction": "frozen mechanical pipeline plus automated consistency validation"
+  },
+  "dataset_name": "RepoContext-Eval",
+  "dataset_pipeline_version": "0.1",
+  "dataset_schema_version": "0.2",
+  "dataset_version": 1,
+  "dev_human_audit": {
+    "artifacts": {
+      "audit_precheck.jsonl": {
+        "path": "data/dataset_v1/dev30/audit_precheck.jsonl",
+        "sha256": "6609c46b702e545ac15c3b70bc8d2ebd1153502b52c154f7ade613aea3d54996"
+      },
+      "dataset.jsonl": {
+        "path": "data/dataset_v1/dev30/dataset.jsonl",
+        "sha256": "b03275ae1f877991998bf5f9811f3af8e8611633f36714f095321d5f0f7590d1"
+      },
+      "phase6b_dev30_human_gold_audit.md": {
+        "path": "data/dataset_v1/dev30/phase6b_dev30_human_gold_audit.md",
+        "sha256": "2f1154d9de745e508d376ac6668f9e88bff7cb9fb38c3e49603ae36be663d1e7"
+      },
+      "review.md": {
+        "path": "data/dataset_v1/dev30/review.md",
+        "sha256": "532af2b0c8549227cf43e2e58e5e0b355c48be863898ea97ed54df41f478612c"
+      }
+    },
+    "decision_counts": {
+      "ACCEPT": 30,
+      "NEEDS_REVIEW": 0,
+      "PIPELINE_BUG": 0,
+      "TASK_EXCLUDE": 0
+    },
+    "scope": "Dev30 fully human-audited",
+    "status": "passed"
+  },
+  "dev_task_count": 30,
+  "evaluation_protocol_version": "0.1",
+  "final_statistics_summary": {
+    "difficulty": {
+      "explicit_file": {
+        "false": 75,
+        "true": 45
+      },
+      "explicit_symbol": {
+        "false": 66,
+        "true": 54
+      },
+      "level": {
+        "None": 120
+      },
+      "multi_file": {
+        "false": 100,
+        "true": 20
+      }
+    },
+    "symbol_gold_status": {
+      "complete": 87,
+      "partial": 29,
+      "unavailable": 4
+    }
+  },
+  "leakage_policy": "no patch/test_patch/gold/post-fix information appended",
+  "local_declaration_policy": "local/nested declarations are not independent formal Symbol Gold",
+  "max_tasks_per_repo": 15,
+  "policy_freeze": {
+    "formal_vs_local_policy_frozen": true,
+    "mixed_hunk_correctness_fix_frozen": true,
+    "pure_insertion_correctness_fix_frozen": true
+  },
+  "query_policy": "frozen normalized problem_statement only",
+  "repository_count": 12,
+  "retrieval_metrics_included": false,
+  "selected_repository_distribution": {
+    "astropy/astropy": 13,
+    "django/django": 13,
+    "matplotlib/matplotlib": 13,
+    "mwaskom/seaborn": 2,
+    "pallets/flask": 1,
+    "psf/requests": 8,
+    "pydata/xarray": 12,
+    "pylint-dev/pylint": 10,
+    "pytest-dev/pytest": 12,
+    "scikit-learn/scikit-learn": 12,
+    "sphinx-doc/sphinx": 12,
+    "sympy/sympy": 12
+  },
+  "selected_task_count": 120,
+  "selected_task_order_source": "selection_summary.selected_tasks.selection_index",
+  "selection_protocol": "deterministic repo-balanced round-robin",
+  "selection_summary_path": "data/dataset_v1/selection_summary.json",
+  "source": "SWE-bench Verified test",
+  "source_row_count": 500,
+  "split": {
+    "dev_repositories": [
+      "psf/requests",
+      "pydata/xarray",
+      "pylint-dev/pylint"
+    ],
+    "dev_test_repository_intersection": [],
+    "test_repositories": [
+      "astropy/astropy",
+      "django/django",
+      "matplotlib/matplotlib",
+      "mwaskom/seaborn",
+      "pallets/flask",
+      "pytest-dev/pytest",
+      "scikit-learn/scikit-learn",
+      "sphinx-doc/sphinx",
+      "sympy/sympy"
+    ]
+  },
+  "split_policy": "repository-disjoint",
+  "split_status": "frozen_v1",
+  "symbol_gold_policy": "formal base-side function/class/method only",
+  "test_locked_for_method_development": true,
+  "test_task_count": 90,
+  "test_usage_policy": "Do not inspect retrieval performance or tune method/hyperparameters on Test before final Phase 8 evaluation."
+}

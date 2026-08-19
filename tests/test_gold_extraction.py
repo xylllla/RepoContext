@@ -323,6 +323,114 @@ def test_adversarial_existing_method_modification_only_is_complete():
     assert extraction.symbol_gold_status == "complete"
 
 
+def test_mixed_hunk_local_function_inside_method_is_not_no_base_symbol():
+    patch = """diff --git a/tail_cases.py b/tail_cases.py
+--- a/tail_cases.py
++++ b/tail_cases.py
+@@ -10,2 +10,5 @@
+     def method(self):
+-        value = 1
++        value = 2
++        def helper():
++            return value
++        helper()
+"""
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"TailUser.method"}
+    assert extraction.patch_metadata.no_base_symbol_edits == 0
+    assert extraction.symbol_gold_status == "complete"
+
+
+def test_mixed_hunk_local_async_function_inside_method_is_not_no_base_symbol():
+    patch = """diff --git a/tail_cases.py b/tail_cases.py
+--- a/tail_cases.py
++++ b/tail_cases.py
+@@ -10,2 +10,5 @@
+     def method(self):
+-        value = 1
++        value = 2
++        async def func():
++            return value
++        return value
+"""
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"TailUser.method"}
+    assert extraction.patch_metadata.no_base_symbol_edits == 0
+    assert extraction.symbol_gold_status == "complete"
+
+
+def test_pure_insertion_local_function_inside_method_maps_enclosing_method():
+    patch = (
+        "diff --git a/tail_cases.py b/tail_cases.py\n"
+        "--- a/tail_cases.py\n"
+        "+++ b/tail_cases.py\n"
+        "@@ -10,4 +10,7 @@\n"
+        "     def method(self):\n"
+        "         value = 1\n"
+        "+        def helper():\n"
+        "+            return value\n"
+        "+        helper()\n"
+        " \n"
+        "     def other(self):\n"
+    )
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"TailUser.method"}
+    assert extraction.patch_metadata.no_base_symbol_edits == 0
+    assert extraction.symbol_gold_status == "complete"
+
+
+def test_pure_insertion_local_function_inside_top_level_function_maps_enclosing_function():
+    patch = (
+        "diff --git a/tail_cases.py b/tail_cases.py\n"
+        "--- a/tail_cases.py\n"
+        "+++ b/tail_cases.py\n"
+        "@@ -1,5 +1,8 @@\n"
+        " def foo():\n"
+        "     a = 1\n"
+        "+    def helper():\n"
+        "+        return a\n"
+        "+    helper()\n"
+        " \n"
+        " \n"
+        " def bar():\n"
+    )
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"foo"}
+    assert extraction.patch_metadata.no_base_symbol_edits == 0
+    assert extraction.symbol_gold_status == "complete"
+
+
+def test_pure_insertion_local_class_inside_top_level_function_maps_enclosing_function():
+    patch = (
+        "diff --git a/tail_cases.py b/tail_cases.py\n"
+        "--- a/tail_cases.py\n"
+        "+++ b/tail_cases.py\n"
+        "@@ -1,5 +1,8 @@\n"
+        " def foo():\n"
+        "     a = 1\n"
+        "+    class Local:\n"
+        "+        pass\n"
+        "+    return Local()\n"
+        " \n"
+        " \n"
+        " def bar():\n"
+    )
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"foo"}
+    assert extraction.patch_metadata.no_base_symbol_edits == 0
+    assert extraction.symbol_gold_status == "complete"
+
+
 def test_tail_insertion_after_function_last_statement_before_next_symbol_maps_function():
     patch = """diff --git a/tail_cases.py b/tail_cases.py
 --- a/tail_cases.py
@@ -422,6 +530,126 @@ def test_tail_insertion_new_method_inside_class_is_no_base_symbol():
     assert extraction.patch_metadata.no_base_symbol_edits == 1
     assert extraction.patch_metadata.unresolved_hunks == 0
     assert extraction.symbol_gold_status == "unavailable"
+
+
+def test_tail_insertion_class_level_method_after_base_class_end_is_no_base_symbol():
+    patch = (
+        "diff --git a/tail_cases.py b/tail_cases.py\n"
+        "--- a/tail_cases.py\n"
+        "+++ b/tail_cases.py\n"
+        "@@ -13,5 +13,8 @@\n"
+        "     def other(self):\n"
+        "         pass\n"
+        " \n"
+        " \n"
+        "+    def copy(self):\n"
+        "+        return self\n"
+        "+\n"
+        " def eof_func():\n"
+    )
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert extraction.gold_edit_symbols == []
+    assert extraction.patch_metadata.no_base_symbol_edits == 1
+    assert extraction.patch_metadata.unresolved_hunks == 0
+    assert extraction.symbol_gold_status == "unavailable"
+
+
+def test_mixed_hunk_class_tail_new_method_still_adds_no_base_symbol_evidence():
+    patch = (
+        "diff --git a/tail_cases.py b/tail_cases.py\n"
+        "--- a/tail_cases.py\n"
+        "+++ b/tail_cases.py\n"
+        "@@ -10,8 +10,11 @@\n"
+        "     def method(self):\n"
+        "-        value = 1\n"
+        "+        value = 2\n"
+        " \n"
+        "     def other(self):\n"
+        "         pass\n"
+        " \n"
+        " \n"
+        "+    def copy(self):\n"
+        "+        return self\n"
+        "+\n"
+        " def eof_func():\n"
+    )
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"TailUser.method"}
+    assert extraction.patch_metadata.no_base_symbol_edits == 1
+    assert extraction.patch_metadata.unresolved_hunks == 0
+    assert extraction.symbol_gold_status == "partial"
+
+
+def test_mixed_hunk_existing_method_signature_change_and_new_copy_method():
+    patch = """diff --git a/tail_cases.py b/tail_cases.py
+--- a/tail_cases.py
++++ b/tail_cases.py
+@@ -13,2 +13,5 @@
+-    def other(self):
++    def other(self) -> str:
+         pass
++
++    def copy(self):
++        return self
+"""
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"TailUser.other"}
+    assert "TailUser.copy" not in {symbol.symbol for symbol in extraction.gold_edit_symbols}
+    assert extraction.patch_metadata.no_base_symbol_edits == 1
+    assert extraction.patch_metadata.symbol_unavailable_edits == 0
+    assert extraction.symbol_gold_status == "partial"
+
+
+def test_mixed_hunk_signature_only_change_is_not_no_base_symbol():
+    patch = """diff --git a/tail_cases.py b/tail_cases.py
+--- a/tail_cases.py
++++ b/tail_cases.py
+@@ -10,2 +10,2 @@
+-    def method(self):
++    def method(self) -> int:
+         value = 1
+"""
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {"TailUser.method"}
+    assert extraction.patch_metadata.no_base_symbol_edits == 0
+    assert extraction.symbol_gold_status == "complete"
+
+
+def test_mixed_hunk_multiple_signature_changes_plus_one_new_method():
+    patch = (
+        "diff --git a/tail_cases.py b/tail_cases.py\n"
+        "--- a/tail_cases.py\n"
+        "+++ b/tail_cases.py\n"
+        "@@ -10,5 +10,8 @@\n"
+        "-    def method(self):\n"
+        "+    def method(self) -> int:\n"
+        "         value = 1\n"
+        " \n"
+        "-    def other(self):\n"
+        "+    def other(self) -> None:\n"
+        "         pass\n"
+        "+\n"
+        "+    def baz(self):\n"
+        "+        return None\n"
+    )
+
+    extraction = extract_edit_gold(FIXTURE_REPO, patch)
+
+    assert {symbol.symbol for symbol in extraction.gold_edit_symbols} == {
+        "TailUser.method",
+        "TailUser.other",
+    }
+    assert extraction.patch_metadata.no_base_symbol_edits == 1
+    assert extraction.no_base_symbol_edits[0].reason == "inserted block declares symbol unavailable in base"
+    assert extraction.symbol_gold_status == "partial"
 
 
 def test_pure_insertion_without_reliable_anchor_is_unresolved_not_no_base_symbol():

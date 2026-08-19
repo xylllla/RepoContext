@@ -1,0 +1,41 @@
+{
+  "accounting_invariants": {
+    "inventory_total_equals_processed": true,
+    "processed_equals_eligible_plus_filtered": true
+  },
+  "eligible": 500,
+  "eligible_repositories": [
+    "astropy/astropy",
+    "django/django",
+    "matplotlib/matplotlib",
+    "mwaskom/seaborn",
+    "pallets/flask",
+    "psf/requests",
+    "pydata/xarray",
+    "pylint-dev/pylint",
+    "pytest-dev/pytest",
+    "scikit-learn/scikit-learn",
+    "sphinx-doc/sphinx",
+    "sympy/sympy"
+  ],
+  "eligible_repository_count": 12,
+  "filter_reason_counts": {},
+  "filtered": 0,
+  "processed": 500,
+  "source_fields": [
+    "FAIL_TO_PASS",
+    "PASS_TO_PASS",
+    "base_commit",
+    "created_at",
+    "difficulty",
+    "environment_setup_commit",
+    "hints_text",
+    "instance_id",
+    "patch",
+    "problem_statement",
+    "repo",
+    "test_patch",
+    "version"
+  ],
+  "total_rows": 500
+}

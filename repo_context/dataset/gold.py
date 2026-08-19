@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -17,6 +18,13 @@ from .schema import (
     infer_language,
     normalize_repo_path,
 )
+
+NEW_SYMBOL_DECLARATION_REASON = "inserted block declares symbol unavailable in base"
+MODULE_SCOPE = "<module>"
+DECLARATION_ROLE_FORMAL = "formal"
+DECLARATION_ROLE_LOCAL = "local"
+DECLARATION_ROLE_UNKNOWN = "unknown"
+DECLARATION_RE = re.compile(r"^(?P<indent>[ \t]*)(?P<kind>async\s+def|def|class)\s+(?P<name>[A-Za-z_]\w*)\b")
 
 
 @dataclass(frozen=True)
@@ -83,6 +91,21 @@ class HunkMapping:
     no_base_reasons: list[str] = field(default_factory=list)
     symbol_unavailable_edits: int = 0
     unresolved_reason: str | None = None
+
+
+@dataclass(frozen=True)
+class Declaration:
+    kind: str
+    name: str
+    indent: int
+    scope: str
+
+
+@dataclass(frozen=True)
+class ClassifiedAddedDeclaration:
+    declaration: Declaration
+    role: str
+    enclosing_base_symbol: str | None = None
 
 
 def extract_edit_gold(repo_root: str | Path, patch_text: str) -> PatchGoldExtraction:
@@ -180,7 +203,8 @@ def _load_base_chunks(base_file: Path, repo_root: Path) -> list[CodeChunk]:
 def _map_hunk_to_symbols(hunk: DiffHunk, chunks: list[CodeChunk]) -> HunkMapping:
     touched_lines = hunk.old_touched_lines()
     if touched_lines:
-        return _symbols_for_lines(touched_lines, chunks)
+        mapping = _symbols_for_lines(touched_lines, chunks)
+        return _with_mixed_hunk_new_declaration_evidence(mapping, hunk, chunks)
     if hunk.is_pure_insertion():
         return _symbols_for_insertion(hunk, chunks)
     return HunkMapping(unresolved_reason="no reliable base symbol mapping")
@@ -210,8 +234,8 @@ def _symbols_for_insertion(hunk: DiffHunk, chunks: list[CodeChunk]) -> HunkMappi
     unresolved_reason: str | None = None
 
     for block in _insertion_blocks(hunk):
-        if _added_block_declares_new_symbol(block.added_lines):
-            no_base_reasons.append("inserted block declares symbol unavailable in base")
+        if _added_block_declares_new_symbol(block, chunks):
+            no_base_reasons.append(NEW_SYMBOL_DECLARATION_REASON)
             continue
         tail_owner = _owner_for_tail_insertion(block, chunks)
         if tail_owner is not None:
@@ -233,6 +257,31 @@ def _symbols_for_insertion(hunk: DiffHunk, chunks: list[CodeChunk]) -> HunkMappi
         symbol_unavailable_edits=symbol_unavailable_edits,
         unresolved_reason=unresolved_reason,
     )
+
+
+def _with_mixed_hunk_new_declaration_evidence(
+    mapping: HunkMapping,
+    hunk: DiffHunk,
+    chunks: list[CodeChunk],
+) -> HunkMapping:
+    no_base_reasons = list(mapping.no_base_reasons)
+    no_base_reasons.extend(_mixed_hunk_new_declaration_reasons(hunk, chunks))
+    return HunkMapping(
+        symbols=list(mapping.symbols),
+        no_base_reasons=no_base_reasons,
+        symbol_unavailable_edits=mapping.symbol_unavailable_edits,
+        unresolved_reason=mapping.unresolved_reason,
+    )
+
+
+def _mixed_hunk_new_declaration_reasons(hunk: DiffHunk, chunks: list[CodeChunk]) -> list[str]:
+    deleted_declarations = set(_deleted_declarations(hunk, chunks))
+    reasons: list[str] = []
+    for block in _insertion_blocks(hunk):
+        for classified in _classified_added_declarations(block, chunks):
+            if classified.role == DECLARATION_ROLE_FORMAL and classified.declaration not in deleted_declarations:
+                reasons.append(NEW_SYMBOL_DECLARATION_REASON)
+    return reasons
 
 
 def _insertion_blocks(hunk: DiffHunk) -> list[InsertionBlock]:
@@ -269,12 +318,247 @@ def _nearest_old_line_after(hunk: DiffHunk, index: int) -> int | None:
     return None
 
 
-def _added_block_declares_new_symbol(added_lines: list[str]) -> bool:
-    for line in added_lines:
-        stripped = line.strip()
-        if stripped.startswith(("def ", "class ", "async def ")):
-            return True
-    return False
+def _added_block_declares_new_symbol(block: InsertionBlock, chunks: list[CodeChunk]) -> bool:
+    return any(
+        classified.role == DECLARATION_ROLE_FORMAL
+        for classified in _classified_added_declarations(block, chunks)
+    )
+
+
+def _added_declarations(block: InsertionBlock, chunks: list[CodeChunk]) -> list[Declaration]:
+    return [classified.declaration for classified in _classified_added_declarations(block, chunks)]
+
+
+def _classified_added_declarations(block: InsertionBlock, chunks: list[CodeChunk]) -> list[ClassifiedAddedDeclaration]:
+    declarations: list[ClassifiedAddedDeclaration] = []
+    for line in block.added_lines:
+        parsed = _parse_declaration(line)
+        if parsed is None:
+            continue
+        kind, name, indent = parsed
+        declaration = Declaration(
+            kind=kind,
+            name=name,
+            indent=indent,
+            scope=_scope_for_added_declaration(block, indent, chunks),
+        )
+        declarations.append(_classify_added_declaration(block, declaration, chunks))
+    return declarations
+
+
+def _classify_added_declaration(
+    block: InsertionBlock,
+    declaration: Declaration,
+    chunks: list[CodeChunk],
+) -> ClassifiedAddedDeclaration:
+    local_owner = _local_enclosing_symbol_for_added_declaration(block, declaration.indent, chunks)
+    if local_owner is not None:
+        return ClassifiedAddedDeclaration(
+            declaration=declaration,
+            role=DECLARATION_ROLE_LOCAL,
+            enclosing_base_symbol=local_owner.symbol,
+        )
+    if declaration.indent == 0:
+        return ClassifiedAddedDeclaration(declaration=declaration, role=DECLARATION_ROLE_FORMAL)
+    if _class_owner_for_added_declaration(block, declaration.indent, chunks) is not None:
+        return ClassifiedAddedDeclaration(declaration=declaration, role=DECLARATION_ROLE_FORMAL)
+    return ClassifiedAddedDeclaration(declaration=declaration, role=DECLARATION_ROLE_UNKNOWN)
+
+
+def _deleted_declarations(hunk: DiffHunk, chunks: list[CodeChunk]) -> list[Declaration]:
+    declarations: list[Declaration] = []
+    for line in hunk.lines:
+        if line.kind != "delete" or line.old_line is None:
+            continue
+        parsed = _parse_declaration(line.text)
+        if parsed is None:
+            continue
+        kind, name, indent = parsed
+        declarations.append(
+            Declaration(
+                kind=kind,
+                name=name,
+                indent=indent,
+                scope=_scope_for_deleted_declaration(line.old_line, indent, chunks),
+            )
+        )
+    return declarations
+
+
+def _parse_declaration(line: str) -> tuple[str, str, int] | None:
+    match = DECLARATION_RE.match(line)
+    if not match:
+        return None
+    raw_kind = match.group("kind")
+    if raw_kind == "class":
+        kind = "class"
+    elif raw_kind.startswith("async"):
+        kind = "async function"
+    else:
+        kind = "function"
+    return kind, match.group("name"), _indent_width(match.group("indent"))
+
+
+def _scope_for_deleted_declaration(old_line: int, indent: int, chunks: list[CodeChunk]) -> str:
+    if indent == 0:
+        return MODULE_SCOPE
+    owner = _owner_for_line(old_line, chunks)
+    if owner is not None:
+        if owner.chunk_type == "method":
+            if indent > _chunk_header_indent(owner):
+                return owner.symbol
+            parent = owner.metadata.get("parent")
+            return str(parent) if parent else _scope_from_qualified_symbol(owner.symbol)
+        if owner.chunk_type == "function" and indent > _chunk_header_indent(owner):
+            return owner.symbol
+        if owner.chunk_type == "class" and indent > _chunk_header_indent(owner):
+            return owner.symbol
+    class_owner = _class_scope_for_lines([old_line], indent, chunks)
+    if class_owner is not None:
+        return class_owner.symbol
+    return _indent_scope(indent)
+
+
+def _scope_for_added_declaration(block: InsertionBlock, indent: int, chunks: list[CodeChunk]) -> str:
+    local_owner = _local_enclosing_symbol_for_added_declaration(block, indent, chunks)
+    if local_owner is not None:
+        return local_owner.symbol
+    if indent == 0:
+        return MODULE_SCOPE
+    anchors = _block_anchor_lines(block)
+    class_owner = _class_owner_for_added_declaration(block, indent, chunks)
+    if class_owner is not None:
+        return class_owner.symbol
+    owner = _symbol_scope_for_lines(anchors, indent, chunks)
+    if owner is not None:
+        return owner.symbol
+    return _indent_scope(indent)
+
+
+def _class_scope_for_lines(lines: list[int], indent: int, chunks: list[CodeChunk]) -> CodeChunk | None:
+    candidates = [
+        chunk
+        for chunk in chunks
+        if chunk.chunk_type == "class"
+        and _chunk_header_indent(chunk) < indent
+        and any(chunk.start_line <= line <= chunk.end_line for line in lines)
+    ]
+    if not candidates:
+        return None
+    return _smallest(candidates)
+
+
+def _symbol_scope_for_lines(lines: list[int], indent: int, chunks: list[CodeChunk]) -> CodeChunk | None:
+    candidates = [
+        chunk
+        for chunk in chunks
+        if chunk.chunk_type in {"function", "method"}
+        and _chunk_header_indent(chunk) < indent
+        and any(chunk.start_line <= line <= chunk.end_line for line in lines)
+    ]
+    if not candidates:
+        return None
+    return _smallest(candidates)
+
+
+def _scope_from_qualified_symbol(symbol: str) -> str:
+    if "." not in symbol:
+        return MODULE_SCOPE
+    return symbol.rsplit(".", 1)[0]
+
+
+def _indent_scope(indent: int) -> str:
+    return f"<indent:{indent}>"
+
+
+def _block_anchor_lines(block: InsertionBlock) -> list[int]:
+    return [line for line in (block.previous_old_line, block.next_old_line) if line is not None]
+
+
+def _class_owner_for_added_declaration(
+    block: InsertionBlock,
+    indent: int,
+    chunks: list[CodeChunk],
+) -> CodeChunk | None:
+    class_owner = _class_scope_for_lines(_block_anchor_lines(block), indent, chunks)
+    if class_owner is not None:
+        return class_owner
+    return _class_tail_owner_for_added_declaration(block, indent, chunks)
+
+
+def _class_tail_owner_for_added_declaration(
+    block: InsertionBlock,
+    indent: int,
+    chunks: list[CodeChunk],
+) -> CodeChunk | None:
+    boundary = block.boundary
+    if boundary is None:
+        return None
+    previous_top_level = _previous_top_level_chunk(boundary, chunks)
+    if previous_top_level is None or previous_top_level.chunk_type != "class":
+        return None
+    if indent <= _chunk_header_indent(previous_top_level):
+        return None
+    next_top_level = _next_top_level_chunk(boundary, chunks)
+    if next_top_level is not None and boundary >= next_top_level.start_line:
+        return None
+    return previous_top_level
+
+
+def _previous_top_level_chunk(boundary: float, chunks: list[CodeChunk]) -> CodeChunk | None:
+    candidates = [
+        chunk
+        for chunk in chunks
+        if chunk.chunk_type in {"function", "class"} and _chunk_header_indent(chunk) == 0 and chunk.start_line < boundary
+    ]
+    if not candidates:
+        return None
+    return max(candidates, key=lambda chunk: (chunk.start_line, chunk.end_line))
+
+
+def _next_top_level_chunk(boundary: float, chunks: list[CodeChunk]) -> CodeChunk | None:
+    candidates = [
+        chunk
+        for chunk in chunks
+        if chunk.chunk_type in {"function", "class"} and _chunk_header_indent(chunk) == 0 and chunk.start_line > boundary
+    ]
+    if not candidates:
+        return None
+    return min(candidates, key=lambda chunk: chunk.start_line)
+
+
+def _local_enclosing_symbol_for_added_declaration(
+    block: InsertionBlock,
+    indent: int,
+    chunks: list[CodeChunk],
+) -> CodeChunk | None:
+    boundary_owner = _function_or_method_owner_for_boundary(block.boundary, chunks)
+    if boundary_owner is not None and indent > _chunk_header_indent(boundary_owner):
+        return boundary_owner
+
+    if block.previous_old_line is None:
+        return None
+    previous_owner = _owner_for_line(block.previous_old_line, chunks)
+    if previous_owner is None or previous_owner.chunk_type not in {"function", "method"}:
+        return None
+    if block.previous_old_line != previous_owner.end_line:
+        return None
+    if indent <= _chunk_header_indent(previous_owner):
+        return None
+    return previous_owner
+
+
+def _function_or_method_owner_for_boundary(boundary: float | None, chunks: list[CodeChunk]) -> CodeChunk | None:
+    if boundary is None:
+        return None
+    containing = [
+        chunk
+        for chunk in chunks
+        if chunk.chunk_type in {"function", "method"} and chunk.start_line < boundary < chunk.end_line
+    ]
+    if not containing:
+        return None
+    return _smallest(containing)
 
 
 def _owner_for_tail_insertion(block: InsertionBlock, chunks: list[CodeChunk]) -> CodeChunk | None:

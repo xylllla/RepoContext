@@ -1,0 +1,48 @@
+{
+  "accepted": 30,
+  "accounting_invariants": {
+    "processed_equals_accepted_plus_filtered": true,
+    "scanned_equals_processed_plus_skipped_repo_cap": true
+  },
+  "attempted": 30,
+  "attempted_definition": "deprecated alias for processed",
+  "filter_reason_counts": {},
+  "filter_reasons": {},
+  "filtered": 0,
+  "no_base_symbol": 4,
+  "processed": 30,
+  "repositories_represented": [
+    "psf/requests",
+    "pydata/xarray",
+    "pylint-dev/pylint"
+  ],
+  "scanned": 30,
+  "skipped_repo_cap": 0,
+  "source_fields": [
+    "FAIL_TO_PASS",
+    "PASS_TO_PASS",
+    "base_commit",
+    "created_at",
+    "difficulty",
+    "environment_setup_commit",
+    "hints_text",
+    "instance_id",
+    "patch",
+    "problem_statement",
+    "repo",
+    "test_patch",
+    "version"
+  ],
+  "symbol_status": {
+    "complete": 21,
+    "partial": 8,
+    "unavailable": 1
+  },
+  "symbol_unavailable": 14,
+  "tasks_per_repository": {
+    "psf/requests": 8,
+    "pydata/xarray": 12,
+    "pylint-dev/pylint": 10
+  },
+  "unresolved": 3
+}

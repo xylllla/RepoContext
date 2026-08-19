@@ -1,0 +1,418 @@
+{
+  "accepted_after": 500,
+  "accepted_before": 500,
+  "affected_instance_ids": {
+    "difficulty": [
+      "django__django-13794",
+      "django__django-16256"
+    ],
+    "gold_edit_files": [],
+    "gold_edit_symbols": [
+      "django__django-13794",
+      "django__django-16256",
+      "sphinx-doc__sphinx-11510"
+    ],
+    "patch_metadata.no_base_symbol_edits": [
+      "astropy__astropy-13033",
+      "astropy__astropy-14182",
+      "django__django-11138",
+      "django__django-11149",
+      "django__django-11333",
+      "django__django-11400",
+      "django__django-11964",
+      "django__django-13513",
+      "django__django-13794",
+      "django__django-14752",
+      "django__django-15268",
+      "django__django-16256",
+      "pydata__xarray-3095",
+      "scikit-learn__scikit-learn-25931",
+      "sphinx-doc__sphinx-11510",
+      "sphinx-doc__sphinx-7590",
+      "sphinx-doc__sphinx-8593",
+      "sphinx-doc__sphinx-9229",
+      "sphinx-doc__sphinx-9461",
+      "sympy__sympy-13974",
+      "sympy__sympy-16792",
+      "sympy__sympy-21596"
+    ],
+    "patch_metadata.symbol_unavailable_edits": [],
+    "patch_metadata.unresolved_hunks": [],
+    "status": [],
+    "symbol_gold_status": [
+      "astropy__astropy-13033",
+      "astropy__astropy-14182",
+      "django__django-11138",
+      "django__django-11149",
+      "django__django-11400",
+      "django__django-11964",
+      "django__django-13794",
+      "django__django-14752",
+      "django__django-16256",
+      "scikit-learn__scikit-learn-25931",
+      "sphinx-doc__sphinx-11510",
+      "sphinx-doc__sphinx-9229",
+      "sphinx-doc__sphinx-9461",
+      "sympy__sympy-16792"
+    ]
+  },
+  "affected_task_count": 22,
+  "changed_counts": {
+    "difficulty": 2,
+    "gold_edit_files": 0,
+    "gold_edit_symbols": 3,
+    "patch_metadata.no_base_symbol_edits": 22,
+    "patch_metadata.symbol_unavailable_edits": 0,
+    "patch_metadata.unresolved_hunks": 0,
+    "status": 0,
+    "symbol_gold_status": 14
+  },
+  "directional_changes": {
+    "patch_metadata.no_base_symbol_edits": {
+      "decreased": [
+        "astropy__astropy-13033",
+        "django__django-13794",
+        "django__django-16256",
+        "sphinx-doc__sphinx-11510",
+        "sphinx-doc__sphinx-7590",
+        "sympy__sympy-16792",
+        "sympy__sympy-21596"
+      ],
+      "increased": [
+        "astropy__astropy-14182",
+        "django__django-11138",
+        "django__django-11149",
+        "django__django-11333",
+        "django__django-11400",
+        "django__django-11964",
+        "django__django-13513",
+        "django__django-14752",
+        "django__django-15268",
+        "pydata__xarray-3095",
+        "scikit-learn__scikit-learn-25931",
+        "sphinx-doc__sphinx-8593",
+        "sphinx-doc__sphinx-9229",
+        "sphinx-doc__sphinx-9461",
+        "sympy__sympy-13974"
+      ]
+    }
+  },
+  "filtered_after": 0,
+  "filtered_before": 0,
+  "selected_120": {
+    "affected_instance_ids": {
+      "difficulty": [],
+      "gold_edit_files": [],
+      "gold_edit_symbols": [
+        "sphinx-doc__sphinx-11510"
+      ],
+      "patch_metadata.no_base_symbol_edits": [
+        "astropy__astropy-13033",
+        "astropy__astropy-14182",
+        "django__django-11138",
+        "pydata__xarray-3095",
+        "sphinx-doc__sphinx-11510",
+        "sphinx-doc__sphinx-7590"
+      ],
+      "patch_metadata.symbol_unavailable_edits": [],
+      "patch_metadata.unresolved_hunks": [],
+      "status": [],
+      "symbol_gold_status": [
+        "astropy__astropy-13033",
+        "astropy__astropy-14182",
+        "django__django-11138",
+        "sphinx-doc__sphinx-11510"
+      ]
+    },
+    "directional_changes": {
+      "patch_metadata.no_base_symbol_edits": {
+        "decreased": [
+          "astropy__astropy-13033",
+          "sphinx-doc__sphinx-11510",
+          "sphinx-doc__sphinx-7590"
+        ],
+        "increased": [
+          "astropy__astropy-14182",
+          "django__django-11138",
+          "pydata__xarray-3095"
+        ]
+      }
+    },
+    "symbol_gold_status_changed": [
+      "astropy__astropy-13033",
+      "astropy__astropy-14182",
+      "django__django-11138",
+      "sphinx-doc__sphinx-11510"
+    ],
+    "task_count": 120
+  },
+  "task_changes": {
+    "astropy__astropy-13033": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 0,
+        "before": 1
+      },
+      "symbol_gold_status": {
+        "after": "complete",
+        "before": "partial"
+      }
+    },
+    "astropy__astropy-14182": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "django__django-11138": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "django__django-11149": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "django__django-11333": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      }
+    },
+    "django__django-11400": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "django__django-11964": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "django__django-13513": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 2,
+        "before": 1
+      }
+    },
+    "django__django-13794": {
+      "difficulty": {
+        "after": {
+          "explicit_file": false,
+          "explicit_symbol": true,
+          "level": null,
+          "multi_file": false
+        },
+        "before": {
+          "explicit_file": false,
+          "explicit_symbol": false,
+          "level": null,
+          "multi_file": false
+        }
+      },
+      "gold_edit_symbols": {
+        "after": [
+          {
+            "end_line": 191,
+            "file": "django/utils/functional.py",
+            "start_line": 76,
+            "symbol": "lazy",
+            "symbol_type": "function"
+          }
+        ],
+        "before": []
+      },
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 0,
+        "before": 1
+      },
+      "symbol_gold_status": {
+        "after": "complete",
+        "before": "unavailable"
+      }
+    },
+    "django__django-14752": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "django__django-15268": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 2,
+        "before": 1
+      }
+    },
+    "django__django-16256": {
+      "difficulty": {
+        "after": {
+          "explicit_file": true,
+          "explicit_symbol": true,
+          "level": null,
+          "multi_file": true
+        },
+        "before": {
+          "explicit_file": true,
+          "explicit_symbol": false,
+          "level": null,
+          "multi_file": true
+        }
+      },
+      "gold_edit_symbols": {
+        "after": [
+          {
+            "end_line": 766,
+            "file": "django/contrib/contenttypes/fields.py",
+            "start_line": 557,
+            "symbol": "create_generic_related_manager",
+            "symbol_type": "function"
+          },
+          {
+            "end_line": 891,
+            "file": "django/db/models/fields/related_descriptors.py",
+            "start_line": 630,
+            "symbol": "create_reverse_many_to_one_manager",
+            "symbol_type": "function"
+          },
+          {
+            "end_line": 1424,
+            "file": "django/db/models/fields/related_descriptors.py",
+            "start_line": 941,
+            "symbol": "create_forward_many_to_many_manager",
+            "symbol_type": "function"
+          }
+        ],
+        "before": []
+      },
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 0,
+        "before": 9
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "unavailable"
+      }
+    },
+    "pydata__xarray-3095": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      }
+    },
+    "scikit-learn__scikit-learn-25931": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "sphinx-doc__sphinx-11510": {
+      "gold_edit_symbols": {
+        "after": [
+          {
+            "end_line": 379,
+            "file": "sphinx/directives/other.py",
+            "start_line": 371,
+            "symbol": "Include.run",
+            "symbol_type": "method"
+          }
+        ],
+        "before": []
+      },
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 0,
+        "before": 1
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "unavailable"
+      }
+    },
+    "sphinx-doc__sphinx-7590": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 2
+      }
+    },
+    "sphinx-doc__sphinx-8593": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      }
+    },
+    "sphinx-doc__sphinx-9229": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "sphinx-doc__sphinx-9461": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      },
+      "symbol_gold_status": {
+        "after": "partial",
+        "before": "complete"
+      }
+    },
+    "sympy__sympy-13974": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 1,
+        "before": 0
+      }
+    },
+    "sympy__sympy-16792": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 0,
+        "before": 1
+      },
+      "symbol_gold_status": {
+        "after": "complete",
+        "before": "partial"
+      }
+    },
+    "sympy__sympy-21596": {
+      "patch_metadata.no_base_symbol_edits": {
+        "after": 0,
+        "before": 1
+      }
+    }
+  },
+  "total_tasks": 500
+}

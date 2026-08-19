@@ -645,17 +645,20 @@ def _find_hunk_evidence(
 def _mapped_evidence_desc(evidence: HunkMappingEvidence | None) -> str:
     if evidence is None:
         return "no extraction evidence"
+    parts: list[str] = []
     if evidence.mapped_symbols:
-        return ", ".join(
-            f"{symbol.symbol} ({symbol.start_line}-{symbol.end_line})" for symbol in evidence.mapped_symbols
+        parts.append(
+            ", ".join(
+                f"{symbol.symbol} ({symbol.start_line}-{symbol.end_line})" for symbol in evidence.mapped_symbols
+            )
         )
     if evidence.no_base_reasons:
-        return "no_base_symbol: " + "; ".join(evidence.no_base_reasons)
+        parts.append("no_base_symbol: " + "; ".join(evidence.no_base_reasons))
     if evidence.unresolved_reason:
-        return f"unresolved: {evidence.unresolved_reason}"
+        parts.append(f"unresolved: {evidence.unresolved_reason}")
     if evidence.symbol_unavailable_edits:
-        return "no symbol gold"
-    return "no symbol gold"
+        parts.append("no symbol gold")
+    return " | ".join(parts) if parts else "no symbol gold"
 
 
 def _render_hunk_snippet(hunk: Any, context: int = 4, max_body_lines: int = 40) -> list[str]:

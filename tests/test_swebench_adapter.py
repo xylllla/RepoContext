@@ -328,6 +328,40 @@ def test_review_evidence_for_new_method_insertion_reports_no_base_symbol(monkeyp
     assert "Mapped base symbol: Existing.method" in modification_block
 
 
+def test_review_evidence_for_mixed_hunk_reports_symbols_and_no_base(monkeypatch):
+    row = {
+        "instance_id": "local__repo-review-mixed-declaration",
+        "repo": "local/repo",
+        "base_commit": "abc123",
+        "problem_statement": "Change method signatures and add copy",
+        "patch": (
+            "diff --git a/tail_cases.py b/tail_cases.py\n"
+            "--- a/tail_cases.py\n"
+            "+++ b/tail_cases.py\n"
+            "@@ -10,5 +10,8 @@\n"
+            "-    def method(self):\n"
+            "+    def method(self) -> int:\n"
+            "         value = 1\n"
+            " \n"
+            "-    def other(self):\n"
+            "+    def other(self) -> None:\n"
+            "         pass\n"
+            "+\n"
+            "+    def baz(self):\n"
+            "+        return None\n"
+        ),
+    }
+    monkeypatch.setattr("repo_context.dataset.swebench.prepare_repository", _fake_prepare_fixture_repo)
+
+    result = build_pilot([row], limit=1, cache_dir="unused")
+    review = render_review_report(result)
+    block = _review_block_before_hunk(review, "@@ -10,5 +10,8 @@")
+
+    assert "TailUser.method" in block
+    assert "TailUser.other" in block
+    assert "no_base_symbol: inserted block declares symbol unavailable in base" in block
+
+
 def test_review_evidence_for_normal_modification_stays_mapped(monkeypatch):
     row = {
         "instance_id": "local__repo-review-modification",

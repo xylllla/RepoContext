@@ -1,0 +1,221 @@
+{
+  "blockers": [],
+  "dev": {
+    "difficulty_distribution": {
+      "explicit_file": {
+        "false": 20,
+        "true": 10
+      },
+      "explicit_symbol": {
+        "false": 20,
+        "true": 10
+      },
+      "multi_file": {
+        "false": 22,
+        "true": 8
+      },
+      "symbol_gold_status": {
+        "complete": 21,
+        "partial": 8,
+        "unavailable": 1
+      }
+    },
+    "instance_ids": [
+      "psf__requests-1142",
+      "pydata__xarray-2905",
+      "pylint-dev__pylint-4551",
+      "psf__requests-1724",
+      "pydata__xarray-3095",
+      "pylint-dev__pylint-4604",
+      "psf__requests-1766",
+      "pydata__xarray-3151",
+      "pylint-dev__pylint-4661",
+      "psf__requests-1921",
+      "pydata__xarray-3305",
+      "pylint-dev__pylint-4970",
+      "psf__requests-2317",
+      "pydata__xarray-3677",
+      "pylint-dev__pylint-6386",
+      "psf__requests-2931",
+      "pydata__xarray-3993",
+      "pylint-dev__pylint-6528",
+      "psf__requests-5414",
+      "pydata__xarray-4075",
+      "pylint-dev__pylint-6903",
+      "psf__requests-6028",
+      "pydata__xarray-4094",
+      "pylint-dev__pylint-7080",
+      "pydata__xarray-4356",
+      "pylint-dev__pylint-7277",
+      "pydata__xarray-4629",
+      "pylint-dev__pylint-8898",
+      "pydata__xarray-4687",
+      "pydata__xarray-4695"
+    ],
+    "repositories": [
+      "psf/requests",
+      "pydata/xarray",
+      "pylint-dev/pylint"
+    ],
+    "task_count": 30,
+    "tasks_per_repository": {
+      "psf/requests": 8,
+      "pydata/xarray": 12,
+      "pylint-dev/pylint": 10
+    }
+  },
+  "dev_test_repository_intersection": [],
+  "freeze_status": "proposed_not_final",
+  "policy": {
+    "name": "deterministic_repo_disjoint_subset_search",
+    "status": "proposed_not_final",
+    "steps": [
+      "Treat repository as the indivisible split unit.",
+      "Enumerate deterministic repository subsets for Dev.",
+      "Minimize absolute deviation from Dev task target.",
+      "Break ties by covering more non-retrieval difficulty metadata values.",
+      "Break remaining ties by Test target deviation, repository count, then lexicographic repository tuple.",
+      "Assign all non-Dev selected repositories to proposed Test."
+    ]
+  },
+  "status": "proposed",
+  "target_dev_tasks": 30,
+  "target_test_tasks": 90,
+  "test": {
+    "difficulty_distribution": {
+      "explicit_file": {
+        "false": 55,
+        "true": 35
+      },
+      "explicit_symbol": {
+        "false": 46,
+        "true": 44
+      },
+      "multi_file": {
+        "false": 78,
+        "true": 12
+      },
+      "symbol_gold_status": {
+        "complete": 67,
+        "partial": 19,
+        "unavailable": 4
+      }
+    },
+    "instance_ids": [
+      "astropy__astropy-12907",
+      "django__django-10097",
+      "matplotlib__matplotlib-13989",
+      "mwaskom__seaborn-3069",
+      "pallets__flask-5014",
+      "pytest-dev__pytest-10051",
+      "scikit-learn__scikit-learn-10297",
+      "sphinx-doc__sphinx-10323",
+      "sympy__sympy-11618",
+      "astropy__astropy-13033",
+      "django__django-10554",
+      "matplotlib__matplotlib-14623",
+      "mwaskom__seaborn-3187",
+      "pytest-dev__pytest-10081",
+      "scikit-learn__scikit-learn-10844",
+      "sphinx-doc__sphinx-10435",
+      "sympy__sympy-12096",
+      "astropy__astropy-13236",
+      "django__django-10880",
+      "matplotlib__matplotlib-20488",
+      "pytest-dev__pytest-10356",
+      "scikit-learn__scikit-learn-10908",
+      "sphinx-doc__sphinx-10449",
+      "sympy__sympy-12419",
+      "astropy__astropy-13398",
+      "django__django-10914",
+      "matplotlib__matplotlib-20676",
+      "pytest-dev__pytest-5262",
+      "scikit-learn__scikit-learn-11310",
+      "sphinx-doc__sphinx-10466",
+      "sympy__sympy-12481",
+      "astropy__astropy-13453",
+      "django__django-10973",
+      "matplotlib__matplotlib-20826",
+      "pytest-dev__pytest-5631",
+      "scikit-learn__scikit-learn-11578",
+      "sphinx-doc__sphinx-10614",
+      "sympy__sympy-12489",
+      "astropy__astropy-13579",
+      "django__django-10999",
+      "matplotlib__matplotlib-20859",
+      "pytest-dev__pytest-5787",
+      "scikit-learn__scikit-learn-12585",
+      "sphinx-doc__sphinx-10673",
+      "sympy__sympy-13031",
+      "astropy__astropy-13977",
+      "django__django-11066",
+      "matplotlib__matplotlib-21568",
+      "pytest-dev__pytest-5809",
+      "scikit-learn__scikit-learn-12682",
+      "sphinx-doc__sphinx-11445",
+      "sympy__sympy-13091",
+      "astropy__astropy-14096",
+      "django__django-11087",
+      "matplotlib__matplotlib-22719",
+      "pytest-dev__pytest-5840",
+      "scikit-learn__scikit-learn-12973",
+      "sphinx-doc__sphinx-11510",
+      "sympy__sympy-13372",
+      "astropy__astropy-14182",
+      "django__django-11095",
+      "matplotlib__matplotlib-22865",
+      "pytest-dev__pytest-6197",
+      "scikit-learn__scikit-learn-13124",
+      "sphinx-doc__sphinx-7440",
+      "sympy__sympy-13480",
+      "astropy__astropy-14309",
+      "django__django-11099",
+      "matplotlib__matplotlib-22871",
+      "pytest-dev__pytest-6202",
+      "scikit-learn__scikit-learn-13135",
+      "sphinx-doc__sphinx-7454",
+      "sympy__sympy-13551",
+      "astropy__astropy-14365",
+      "django__django-11119",
+      "matplotlib__matplotlib-23299",
+      "pytest-dev__pytest-7205",
+      "scikit-learn__scikit-learn-13142",
+      "sphinx-doc__sphinx-7462",
+      "sympy__sympy-13615",
+      "astropy__astropy-14369",
+      "django__django-11133",
+      "matplotlib__matplotlib-23314",
+      "pytest-dev__pytest-7236",
+      "scikit-learn__scikit-learn-13328",
+      "sphinx-doc__sphinx-7590",
+      "sympy__sympy-13647",
+      "astropy__astropy-14508",
+      "django__django-11138",
+      "matplotlib__matplotlib-23412"
+    ],
+    "repositories": [
+      "astropy/astropy",
+      "django/django",
+      "matplotlib/matplotlib",
+      "mwaskom/seaborn",
+      "pallets/flask",
+      "pytest-dev/pytest",
+      "scikit-learn/scikit-learn",
+      "sphinx-doc/sphinx",
+      "sympy/sympy"
+    ],
+    "task_count": 90,
+    "tasks_per_repository": {
+      "astropy/astropy": 13,
+      "django/django": 13,
+      "matplotlib/matplotlib": 13,
+      "mwaskom/seaborn": 2,
+      "pallets/flask": 1,
+      "pytest-dev/pytest": 12,
+      "scikit-learn/scikit-learn": 12,
+      "sphinx-doc/sphinx": 12,
+      "sympy/sympy": 12
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,62 @@
+{
+  "affected_task_count": 15,
+  "affected_task_count_matches_impact": true,
+  "allowed_human_decisions": [
+    "ACCEPT_FIX_EFFECT",
+    "FALSE_POSITIVE",
+    "NEEDS_REVIEW",
+    "PIPELINE_BUG"
+  ],
+  "counts_by_repository": {
+    "astropy/astropy": 1,
+    "django/django": 8,
+    "pydata/xarray": 1,
+    "scikit-learn/scikit-learn": 1,
+    "sphinx-doc/sphinx": 3,
+    "sympy/sympy": 1
+  },
+  "expected_affected_task_count": 15,
+  "high_impact_tasks": [
+    "astropy__astropy-14182",
+    "django__django-11138",
+    "django__django-11149",
+    "django__django-11400",
+    "django__django-11964",
+    "django__django-14752",
+    "scikit-learn__scikit-learn-25931",
+    "sphinx-doc__sphinx-9229",
+    "sphinx-doc__sphinx-9461"
+  ],
+  "human_decision_fields": [
+    "new_declaration_correctness",
+    "scope_match_correctness",
+    "signature_false_positive_check",
+    "status_transition_correctness",
+    "decision",
+    "notes"
+  ],
+  "impact_no_base_changed_task_count": 22,
+  "impact_no_base_decreased_task_count": 7,
+  "impact_total_affected_task_count": 22,
+  "newly_detected_declaration_count_distribution": {
+    "1": 15
+  },
+  "retrieval_used": false,
+  "selected_120_affected": 3,
+  "selected_120_affected_tasks": [
+    "astropy__astropy-14182",
+    "django__django-11138",
+    "pydata__xarray-3095"
+  ],
+  "selected_120_status_changed": 2,
+  "selected_120_status_changed_tasks": [
+    "astropy__astropy-14182",
+    "django__django-11138"
+  ],
+  "status_changed_task_count": 9,
+  "status_transitions": {
+    "complete->partial": 9,
+    "partial->partial": 6
+  },
+  "total_newly_detected_declarations": 15
+}

@@ -1,0 +1,55 @@
+{
+  "repositories": [
+    {
+      "repo": "astropy/astropy",
+      "total_source_rows": 22
+    },
+    {
+      "repo": "django/django",
+      "total_source_rows": 231
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "total_source_rows": 34
+    },
+    {
+      "repo": "mwaskom/seaborn",
+      "total_source_rows": 2
+    },
+    {
+      "repo": "pallets/flask",
+      "total_source_rows": 1
+    },
+    {
+      "repo": "psf/requests",
+      "total_source_rows": 8
+    },
+    {
+      "repo": "pydata/xarray",
+      "total_source_rows": 22
+    },
+    {
+      "repo": "pylint-dev/pylint",
+      "total_source_rows": 10
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "total_source_rows": 19
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "total_source_rows": 32
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "total_source_rows": 44
+    },
+    {
+      "repo": "sympy/sympy",
+      "total_source_rows": 75
+    }
+  ],
+  "source": "swe-bench-verified",
+  "total_rows": 500,
+  "unique_repositories": 12
+}

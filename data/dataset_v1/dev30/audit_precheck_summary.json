@@ -1,0 +1,108 @@
+{
+  "audit_input": {
+    "dataset_path": "data\\dataset_v1\\dev30\\dataset.jsonl",
+    "dataset_sha256": "b03275ae1f877991998bf5f9811f3af8e8611633f36714f095321d5f0f7590d1",
+    "expected_repository_counts": {
+      "psf/requests": 8,
+      "pydata/xarray": 12,
+      "pylint-dev/pylint": 10
+    },
+    "expected_task_count": 30,
+    "repository_counts": {
+      "psf/requests": 8,
+      "pydata/xarray": 12,
+      "pylint-dev/pylint": 10
+    },
+    "repository_counts_ok": true,
+    "review_path": "data\\dataset_v1\\dev30\\review.md",
+    "review_sha256": "ecf1a419872bd7318d89f46797f220faf726e3d75eae1e15c80f3cca10143db0",
+    "review_task_order_matches_dataset": true,
+    "task_count_ok": true
+  },
+  "automated_precheck_counts": {
+    "difficulty_precheck_ok": {
+      "fail": 0,
+      "pass": 30
+    },
+    "file_gold_consistency_ok": {
+      "fail": 0,
+      "pass": 30
+    },
+    "query_provenance_ok": {
+      "fail": 0,
+      "pass": 30
+    },
+    "symbol_status_consistency_ok": {
+      "fail": 0,
+      "pass": 30
+    }
+  },
+  "automated_precheck_failures": {
+    "difficulty_precheck_ok": [],
+    "file_gold_consistency_ok": [],
+    "query_provenance_ok": [],
+    "symbol_status_consistency_ok": []
+  },
+  "decision_vocabulary": [
+    "ACCEPT",
+    "TASK_EXCLUDE",
+    "PIPELINE_BUG",
+    "NEEDS_REVIEW"
+  ],
+  "edge_case_counts": {
+    "complete": 21,
+    "multi_file": 8,
+    "no_base_symbol": 4,
+    "non_python_changed_file": 1,
+    "partial": 8,
+    "partial_symbol_gold": 8,
+    "symbol_unavailable": 9,
+    "unavailable": 1,
+    "unavailable_symbol_gold": 1,
+    "unresolved": 1
+  },
+  "high_priority_review_task_count": 11,
+  "high_priority_review_tasks": [
+    "pylint-dev__pylint-4551",
+    "psf__requests-1724",
+    "pydata__xarray-3095",
+    "pylint-dev__pylint-4604",
+    "pylint-dev__pylint-4661",
+    "pydata__xarray-3305",
+    "psf__requests-2317",
+    "pylint-dev__pylint-6386",
+    "pydata__xarray-3993",
+    "pylint-dev__pylint-6528",
+    "pylint-dev__pylint-8898"
+  ],
+  "human_fields": [
+    "query",
+    "base_commit",
+    "edit_files",
+    "edit_symbols",
+    "difficulty",
+    "status",
+    "leakage",
+    "task_suitability",
+    "decision",
+    "notes"
+  ],
+  "human_initial_value": "pending",
+  "pylint_4661_check": {
+    "gold_edit_symbols_empty_ok": true,
+    "not_python_ast_mapping_failure": true,
+    "ok": true,
+    "possible_python_mapping_unresolved": 0,
+    "present": true,
+    "python_gold_file_ok": true,
+    "review_setup_cfg_hunk_count": 3,
+    "review_setup_cfg_unresolved_count": 3,
+    "review_setup_cfg_unresolved_ok": true,
+    "setup_cfg_changed_ok": true,
+    "symbol_gold_status_ok": true,
+    "unresolved_hunks_ok": true,
+    "unresolved_reasons_ok": true,
+    "unsupported_symbol_language_unresolved": 3
+  },
+  "task_count": 30
+}
