@@ -141,6 +141,45 @@ class StructureAwareRetriever:
             )
         return _sort_results(results)[:top_k]
 
+    def score_decomposition(self, query: str, chunk: CodeChunk) -> dict[str, Any]:
+        target_identity = candidate_identity(chunk)
+        for i, candidate in enumerate(self.index.chunks):
+            if candidate_identity(candidate) == target_identity:
+                return self._score_decomposition(query, i, candidate)
+        raise ValueError(f"Chunk is not part of this index: {target_identity}")
+
+    def _score_decomposition(self, query: str, index: int, chunk: CodeChunk) -> dict[str, Any]:
+        q = set(tokenize(query))
+        bm25 = self.bm25.score(query, index)
+        path_tokens = set(tokenize(chunk.file_path))
+        symbol_tokens = set(tokenize(chunk.symbol))
+        call_tokens = set(tokenize(" ".join(chunk.metadata.get("calls", []))))
+        import_tokens = set(tokenize(" ".join(chunk.metadata.get("imports", []))))
+
+        path_score = self.PATH_WEIGHT * len(q & path_tokens)
+        symbol_score = self.SYMBOL_WEIGHT * len(q & symbol_tokens)
+        call_score = self.CALL_WEIGHT * len(q & call_tokens)
+        import_score = self.IMPORT_WEIGHT * len(q & import_tokens)
+        dependency_score = call_score + import_score
+        type_prior = self.TYPE_PRIOR.get(chunk.chunk_type, 1.0)
+        line_count = max(1, chunk.end_line - chunk.start_line + 1)
+        compact_bonus = self.COMPACT_BONUS if line_count <= self.COMPACT_MAX_LINES else 0.0
+        pre_prior_score = bm25 + path_score + symbol_score + dependency_score + compact_bonus
+        final_score = pre_prior_score * type_prior
+
+        return {
+            "bm25": bm25,
+            "path": path_score,
+            "symbol": symbol_score,
+            "call": call_score,
+            "import": import_score,
+            "dependency": dependency_score,
+            "compact_bonus": compact_bonus,
+            "type_prior": type_prior,
+            "pre_prior_score": pre_prior_score,
+            "final_score": final_score,
+        }
+
 
 def make_retriever(
     method: str,
