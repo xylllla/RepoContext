@@ -1,0 +1,340 @@
+{
+  "by_repo": {
+    "psf/requests": {
+      "forward_edge_count": 478661,
+      "out_degree": {
+        "max": 567,
+        "mean": 162.3348600508906,
+        "median": 124.0,
+        "p95": 449.0
+      },
+      "reverse_edge_count": 478661,
+      "task_count": 8,
+      "union_edge_count": 956964
+    },
+    "pydata/xarray": {
+      "forward_edge_count": 16260197,
+      "out_degree": {
+        "max": 4043,
+        "mean": 558.4951028843562,
+        "median": 410.0,
+        "p95": 1658.0
+      },
+      "reverse_edge_count": 16260197,
+      "task_count": 12,
+      "union_edge_count": 31077460
+    },
+    "pylint-dev/pylint": {
+      "forward_edge_count": 2118125,
+      "out_degree": {
+        "max": 1615,
+        "mean": 52.2504008053391,
+        "median": 0.0,
+        "p95": 175.0
+      },
+      "reverse_edge_count": 2118125,
+      "task_count": 10,
+      "union_edge_count": 4204224
+    }
+  },
+  "degree_cap_applied": false,
+  "forward_edge_count": 18856983,
+  "gate_status": "PASS",
+  "out_degree": {
+    "max": 4043,
+    "mean": 255.19635500658435,
+    "median": 67.0,
+    "p95": 1109.0
+  },
+  "phase": "7C.1 final pre-metric gate",
+  "relation_pruning_applied": false,
+  "reverse_edge_count": 18856983,
+  "scope": "descriptive import relation QA only; scoring unchanged",
+  "scoring_changed": false,
+  "semantic_mismatch_count": 0,
+  "semantic_mismatches": [],
+  "task_count": 30,
+  "top_20_import_sources": [
+    {
+      "import_module_out_degree": 4043,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        37
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3623,
+      "instance_id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        30
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3596,
+      "instance_id": "pydata__xarray-3993",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        30
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3570,
+      "instance_id": "pydata__xarray-4695",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        30
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3566,
+      "instance_id": "pydata__xarray-4629",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        30
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3503,
+      "instance_id": "pydata__xarray-4356",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        30
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3449,
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        30
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3408,
+      "instance_id": "pydata__xarray-4075",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 22,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        1,
+        29
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3380,
+      "instance_id": "pydata__xarray-3677",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 23,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        4,
+        44
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3136,
+      "instance_id": "pydata__xarray-3305",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 22,
+      "source_candidate": [
+        "xarray/__init__.py",
+        "imports",
+        "import_block",
+        4,
+        43
+      ],
+      "source_file": "xarray/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "CountingScheduler",
+        "class",
+        97,
+        113
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "CountingScheduler.__call__",
+        "method",
+        106,
+        113
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "CountingScheduler.__init__",
+        "method",
+        102,
+        104
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "InaccessibleArray",
+        "class",
+        137,
+        142
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "InaccessibleArray.__getitem__",
+        "method",
+        141,
+        142
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "InaccessibleArray.__init__",
+        "method",
+        138,
+        139
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "IndexerMaker",
+        "class",
+        150,
+        157
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "IndexerMaker.__getitem__",
+        "method",
+        154,
+        157
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "IndexerMaker.__init__",
+        "method",
+        151,
+        152
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    },
+    {
+      "import_module_out_degree": 3049,
+      "instance_id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "resolved_imported_module_count": 6,
+      "source_candidate": [
+        "xarray/tests/__init__.py",
+        "ReturnItem",
+        "class",
+        145,
+        147
+      ],
+      "source_file": "xarray/tests/__init__.py"
+    }
+  ],
+  "union_edge_count": 36238648
+}

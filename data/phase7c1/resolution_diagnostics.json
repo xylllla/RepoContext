@@ -1,0 +1,413 @@
+{
+  "call_ambiguous_count": 3122,
+  "call_extraction_count": 507281,
+  "call_resolution_reasons": {
+    "ambiguous": 3122,
+    "imported_module": 62658,
+    "same_file": 36501,
+    "same_owner": 20861,
+    "self_loop_rejected": 6803,
+    "unresolved": 377336
+  },
+  "call_resolved_count": 120020,
+  "call_unresolved_count": 384139,
+  "import_forward_edge_count": 18856983,
+  "import_resolved_count": 29230,
+  "import_reverse_edge_count": 18856983,
+  "import_unresolved_count": 37680,
+  "per_task": [
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 1,
+        "imported_module": 150,
+        "same_file": 103,
+        "same_owner": 94,
+        "self_loop_rejected": 103,
+        "unresolved": 763
+      },
+      "import_resolved_count": 275,
+      "import_unresolved_count": 156,
+      "instance_id": "psf__requests-1142"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 245,
+        "imported_module": 4804,
+        "same_file": 2513,
+        "same_owner": 864,
+        "self_loop_rejected": 246,
+        "unresolved": 23145
+      },
+      "import_resolved_count": 1406,
+      "import_unresolved_count": 1080,
+      "instance_id": "pydata__xarray-2905"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 19,
+        "imported_module": 555,
+        "same_file": 676,
+        "same_owner": 947,
+        "self_loop_rejected": 265,
+        "unresolved": 9700
+      },
+      "import_resolved_count": 728,
+      "import_unresolved_count": 1459,
+      "instance_id": "pylint-dev__pylint-4551"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 2,
+        "imported_module": 231,
+        "same_file": 145,
+        "same_owner": 134,
+        "self_loop_rejected": 125,
+        "unresolved": 1189
+      },
+      "import_resolved_count": 331,
+      "import_unresolved_count": 201,
+      "instance_id": "psf__requests-1724"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 205,
+        "imported_module": 3732,
+        "same_file": 1600,
+        "same_owner": 725,
+        "self_loop_rejected": 202,
+        "unresolved": 17769
+      },
+      "import_resolved_count": 1143,
+      "import_unresolved_count": 931,
+      "instance_id": "pydata__xarray-3095"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 19,
+        "imported_module": 563,
+        "same_file": 678,
+        "same_owner": 947,
+        "self_loop_rejected": 265,
+        "unresolved": 9727
+      },
+      "import_resolved_count": 732,
+      "import_unresolved_count": 1466,
+      "instance_id": "pylint-dev__pylint-4604"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 2,
+        "imported_module": 230,
+        "same_file": 148,
+        "same_owner": 134,
+        "self_loop_rejected": 125,
+        "unresolved": 1216
+      },
+      "import_resolved_count": 332,
+      "import_unresolved_count": 207,
+      "instance_id": "psf__requests-1766"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 204,
+        "imported_module": 3734,
+        "same_file": 1600,
+        "same_owner": 726,
+        "self_loop_rejected": 202,
+        "unresolved": 17738
+      },
+      "import_resolved_count": 1140,
+      "import_unresolved_count": 927,
+      "instance_id": "pydata__xarray-3151"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 19,
+        "imported_module": 580,
+        "same_file": 713,
+        "same_owner": 960,
+        "self_loop_rejected": 268,
+        "unresolved": 9887
+      },
+      "import_resolved_count": 745,
+      "import_unresolved_count": 1518,
+      "instance_id": "pylint-dev__pylint-4661"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 2,
+        "imported_module": 262,
+        "same_file": 165,
+        "same_owner": 140,
+        "self_loop_rejected": 128,
+        "unresolved": 1322
+      },
+      "import_resolved_count": 351,
+      "import_unresolved_count": 210,
+      "instance_id": "psf__requests-1921"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 206,
+        "imported_module": 3793,
+        "same_file": 1642,
+        "same_owner": 750,
+        "self_loop_rejected": 204,
+        "unresolved": 18375
+      },
+      "import_resolved_count": 1171,
+      "import_unresolved_count": 922,
+      "instance_id": "pydata__xarray-3305"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 18,
+        "imported_module": 611,
+        "same_file": 729,
+        "same_owner": 885,
+        "self_loop_rejected": 268,
+        "unresolved": 9790
+      },
+      "import_resolved_count": 826,
+      "import_unresolved_count": 1760,
+      "instance_id": "pylint-dev__pylint-4970"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 8,
+        "imported_module": 287,
+        "same_file": 194,
+        "same_owner": 154,
+        "self_loop_rejected": 130,
+        "unresolved": 1439
+      },
+      "import_resolved_count": 412,
+      "import_unresolved_count": 214,
+      "instance_id": "psf__requests-2317"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 213,
+        "imported_module": 3997,
+        "same_file": 2212,
+        "same_owner": 789,
+        "self_loop_rejected": 225,
+        "unresolved": 20442
+      },
+      "import_resolved_count": 1215,
+      "import_unresolved_count": 967,
+      "instance_id": "pydata__xarray-3677"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 15,
+        "imported_module": 818,
+        "same_file": 862,
+        "same_owner": 990,
+        "self_loop_rejected": 322,
+        "unresolved": 10797
+      },
+      "import_resolved_count": 1225,
+      "import_unresolved_count": 2643,
+      "instance_id": "pylint-dev__pylint-6386"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 12,
+        "imported_module": 333,
+        "same_file": 234,
+        "same_owner": 196,
+        "self_loop_rejected": 138,
+        "unresolved": 1630
+      },
+      "import_resolved_count": 466,
+      "import_unresolved_count": 269,
+      "instance_id": "psf__requests-2931"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 242,
+        "imported_module": 4775,
+        "same_file": 2512,
+        "same_owner": 857,
+        "self_loop_rejected": 246,
+        "unresolved": 22982
+      },
+      "import_resolved_count": 1396,
+      "import_unresolved_count": 1069,
+      "instance_id": "pydata__xarray-3993"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 20,
+        "imported_module": 886,
+        "same_file": 886,
+        "same_owner": 974,
+        "self_loop_rejected": 339,
+        "unresolved": 11041
+      },
+      "import_resolved_count": 1261,
+      "import_unresolved_count": 2770,
+      "instance_id": "pylint-dev__pylint-6528"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 20,
+        "imported_module": 279,
+        "same_file": 103,
+        "same_owner": 83,
+        "self_loop_rejected": 23,
+        "unresolved": 1733
+      },
+      "import_resolved_count": 264,
+      "import_unresolved_count": 221,
+      "instance_id": "psf__requests-5414"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 225,
+        "imported_module": 4324,
+        "same_file": 2399,
+        "same_owner": 821,
+        "self_loop_rejected": 234,
+        "unresolved": 21748
+      },
+      "import_resolved_count": 1271,
+      "import_unresolved_count": 978,
+      "instance_id": "pydata__xarray-4075"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 19,
+        "imported_module": 933,
+        "same_file": 919,
+        "same_owner": 989,
+        "self_loop_rejected": 352,
+        "unresolved": 11473
+      },
+      "import_resolved_count": 1314,
+      "import_unresolved_count": 2906,
+      "instance_id": "pylint-dev__pylint-6903"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 20,
+        "imported_module": 279,
+        "same_file": 103,
+        "same_owner": 83,
+        "self_loop_rejected": 23,
+        "unresolved": 1733
+      },
+      "import_resolved_count": 264,
+      "import_unresolved_count": 222,
+      "instance_id": "psf__requests-6028"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 225,
+        "imported_module": 4374,
+        "same_file": 2433,
+        "same_owner": 828,
+        "self_loop_rejected": 236,
+        "unresolved": 21761
+      },
+      "import_resolved_count": 1285,
+      "import_unresolved_count": 993,
+      "instance_id": "pydata__xarray-4094"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 19,
+        "imported_module": 939,
+        "same_file": 933,
+        "same_owner": 994,
+        "self_loop_rejected": 371,
+        "unresolved": 11612
+      },
+      "import_resolved_count": 1335,
+      "import_unresolved_count": 2972,
+      "instance_id": "pylint-dev__pylint-7080"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 239,
+        "imported_module": 4557,
+        "same_file": 2471,
+        "same_owner": 843,
+        "self_loop_rejected": 236,
+        "unresolved": 22224
+      },
+      "import_resolved_count": 1307,
+      "import_unresolved_count": 1018,
+      "instance_id": "pydata__xarray-4356"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 19,
+        "imported_module": 974,
+        "same_file": 924,
+        "same_owner": 995,
+        "self_loop_rejected": 372,
+        "unresolved": 11682
+      },
+      "import_resolved_count": 1354,
+      "import_unresolved_count": 3042,
+      "instance_id": "pylint-dev__pylint-7277"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 245,
+        "imported_module": 4691,
+        "same_file": 2486,
+        "same_owner": 851,
+        "self_loop_rejected": 237,
+        "unresolved": 22720
+      },
+      "import_resolved_count": 1355,
+      "import_unresolved_count": 1054,
+      "instance_id": "pydata__xarray-4629"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 9,
+        "imported_module": 1131,
+        "same_file": 1048,
+        "same_owner": 1067,
+        "self_loop_rejected": 381,
+        "unresolved": 12331
+      },
+      "import_resolved_count": 1364,
+      "import_unresolved_count": 3213,
+      "instance_id": "pylint-dev__pylint-8898"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 385,
+        "imported_module": 5140,
+        "same_file": 2577,
+        "same_owner": 1191,
+        "self_loop_rejected": 299,
+        "unresolved": 26600
+      },
+      "import_resolved_count": 1605,
+      "import_unresolved_count": 1236,
+      "instance_id": "pydata__xarray-4687"
+    },
+    {
+      "call_resolution_reasons": {
+        "ambiguous": 245,
+        "imported_module": 4696,
+        "same_file": 2493,
+        "same_owner": 850,
+        "self_loop_rejected": 238,
+        "unresolved": 22767
+      },
+      "import_resolved_count": 1357,
+      "import_unresolved_count": 1056,
+      "instance_id": "pydata__xarray-4695"
+    }
+  ],
+  "phase": "7C.1",
+  "scope": "Dev30 graph construction only",
+  "task_count": 30
+}

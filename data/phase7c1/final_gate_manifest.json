@@ -1,0 +1,14 @@
+{
+  "design_sha256": "5bd9aabeaf5afcf6085e6f2f84e5f7a3c9df3742d25ea4ec251929a74147ad21",
+  "graph_or_ranking_semantics_changed": false,
+  "graph_signature_gate_status": "PASS",
+  "import_gate_status": "PASS",
+  "parse_gate_status": "PASS",
+  "phase": "7C.1 final pre-metric gate",
+  "phase7a_evidence_manifest_sha256": "005c11d7493fbfdd2bd40049363d2d7c6a31ea5da3a4f34c2722ea33720dc483",
+  "phase7c_grid_executed": false,
+  "retrieval_metrics_computed": false,
+  "spec_sha256": "3b6f637cebf9778df43c5a9639af8699a317d86c65ca7daa553cbc4581f65aaf",
+  "status": "PASS",
+  "test90_accessed": false
+}

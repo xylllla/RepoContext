@@ -1,0 +1,252 @@
+{
+  "gate_status": "PASS",
+  "matching_signature_count": 30,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "phase": "7C.1 final pre-metric gate",
+  "records": [
+    {
+      "base_commit": "22623bd8c265b78b161542663ee980738441c307",
+      "expected_graph_signature_sha256": "2d11f2c19ed581a873c16f4219b2e59d24ba6d16be9ddf607661034711cebfae",
+      "instance_id": "psf__requests-1142",
+      "match": true,
+      "observed_graph_signature_sha256": "2d11f2c19ed581a873c16f4219b2e59d24ba6d16be9ddf607661034711cebfae",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614",
+      "expected_graph_signature_sha256": "d9e9e87631c777f60522374460583fe3d5899590162571d19fc25dea520f7f58",
+      "instance_id": "pydata__xarray-2905",
+      "match": true,
+      "observed_graph_signature_sha256": "d9e9e87631c777f60522374460583fe3d5899590162571d19fc25dea520f7f58",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "99589b08de8c5a2c6cc61e13a37420a868c80599",
+      "expected_graph_signature_sha256": "4b84e1b9e116d0f5d1d80b138130e9d71fc13839460a77cdef14910e3efcb258",
+      "instance_id": "pylint-dev__pylint-4551",
+      "match": true,
+      "observed_graph_signature_sha256": "4b84e1b9e116d0f5d1d80b138130e9d71fc13839460a77cdef14910e3efcb258",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "1ba83c47ce7b177efe90d5f51f7760680f72eda0",
+      "expected_graph_signature_sha256": "32c9f444f02805cbafa135df9e73ce59c5723d1c26ff6d6db91a4604e422f0c2",
+      "instance_id": "psf__requests-1724",
+      "match": true,
+      "observed_graph_signature_sha256": "32c9f444f02805cbafa135df9e73ce59c5723d1c26ff6d6db91a4604e422f0c2",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "1757dffac2fa493d7b9a074b84cf8c830a706688",
+      "expected_graph_signature_sha256": "4b4a1adad9322fbc05d30282af84e9617b4beaecc7a1010cec214fbc640e5668",
+      "instance_id": "pydata__xarray-3095",
+      "match": true,
+      "observed_graph_signature_sha256": "4b4a1adad9322fbc05d30282af84e9617b4beaecc7a1010cec214fbc640e5668",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "1e55ae64624d28c5fe8b63ad7979880ee2e6ef3f",
+      "expected_graph_signature_sha256": "9bea3e52b9b5b117e0c98aff2988e591fbd9875551dc7d173ae79496bd252aba",
+      "instance_id": "pylint-dev__pylint-4604",
+      "match": true,
+      "observed_graph_signature_sha256": "9bea3e52b9b5b117e0c98aff2988e591fbd9875551dc7d173ae79496bd252aba",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "847735553aeda6e6633f2b32e14ba14ba86887a4",
+      "expected_graph_signature_sha256": "724b22ff9af6cb0a87eb90c2814e9de191b8c9d2320905fa4ad51a8ef566489c",
+      "instance_id": "psf__requests-1766",
+      "match": true,
+      "observed_graph_signature_sha256": "724b22ff9af6cb0a87eb90c2814e9de191b8c9d2320905fa4ad51a8ef566489c",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "118f4d996e7711c9aced916e6049af9f28d5ec66",
+      "expected_graph_signature_sha256": "a7faadb05d172fe1661a9eb781ff62eab011259228656d6d59ad471b7faa1dd3",
+      "instance_id": "pydata__xarray-3151",
+      "match": true,
+      "observed_graph_signature_sha256": "a7faadb05d172fe1661a9eb781ff62eab011259228656d6d59ad471b7faa1dd3",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "1d1619ef913b99b06647d2030bddff4800abdf63",
+      "expected_graph_signature_sha256": "70babcaba69718cf2e6776400877e79a77dfc25973585451556424bc8625c28b",
+      "instance_id": "pylint-dev__pylint-4661",
+      "match": true,
+      "observed_graph_signature_sha256": "70babcaba69718cf2e6776400877e79a77dfc25973585451556424bc8625c28b",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "3c88e520da24ae6f736929a750876e7654accc3d",
+      "expected_graph_signature_sha256": "e5191844fba090cbd9a5cc9e7de9e10c241b281c8ba6f7cc1377c8a49fdec344",
+      "instance_id": "psf__requests-1921",
+      "match": true,
+      "observed_graph_signature_sha256": "e5191844fba090cbd9a5cc9e7de9e10c241b281c8ba6f7cc1377c8a49fdec344",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "69c7e01e5167a3137c285cb50d1978252bb8bcbf",
+      "expected_graph_signature_sha256": "159fd9edba46d0a01cef618e02e7a7852e4d8aac77b49189a1c6dd0d54ca396c",
+      "instance_id": "pydata__xarray-3305",
+      "match": true,
+      "observed_graph_signature_sha256": "159fd9edba46d0a01cef618e02e7a7852e4d8aac77b49189a1c6dd0d54ca396c",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "40cc2ffd7887959157aaf469e09585ec2be7f528",
+      "expected_graph_signature_sha256": "5d62a6d4aa578e538be7407caa64e9e33a9d046735ded176255efe0c3f5ca815",
+      "instance_id": "pylint-dev__pylint-4970",
+      "match": true,
+      "observed_graph_signature_sha256": "5d62a6d4aa578e538be7407caa64e9e33a9d046735ded176255efe0c3f5ca815",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "091991be0da19de9108dbe5e3752917fea3d7fdc",
+      "expected_graph_signature_sha256": "095cf49cc9b29f0d02652b07575c3b19ef3c9801e595c08f69996299932851cc",
+      "instance_id": "psf__requests-2317",
+      "match": true,
+      "observed_graph_signature_sha256": "095cf49cc9b29f0d02652b07575c3b19ef3c9801e595c08f69996299932851cc",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "ef6e6a7b86f8479b9a1fecf15ad5b88a2326b31e",
+      "expected_graph_signature_sha256": "92a0315a9e2e2aeefcd448fab9fd025ed3bac7b095f73f4c0ca4ed22d4dd4bb5",
+      "instance_id": "pydata__xarray-3677",
+      "match": true,
+      "observed_graph_signature_sha256": "92a0315a9e2e2aeefcd448fab9fd025ed3bac7b095f73f4c0ca4ed22d4dd4bb5",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "754b487f4d892e3d4872b6fc7468a71db4e31c13",
+      "expected_graph_signature_sha256": "e60c1154193a0186958ed453cae9e3fea1c7084fda597a199aebe1395ac58321",
+      "instance_id": "pylint-dev__pylint-6386",
+      "match": true,
+      "observed_graph_signature_sha256": "e60c1154193a0186958ed453cae9e3fea1c7084fda597a199aebe1395ac58321",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "5f7a3a74aab1625c2bb65f643197ee885e3da576",
+      "expected_graph_signature_sha256": "690d92ae823d746fdd7d05702061595be8db3d532e5e513fa0564d96059927ba",
+      "instance_id": "psf__requests-2931",
+      "match": true,
+      "observed_graph_signature_sha256": "690d92ae823d746fdd7d05702061595be8db3d532e5e513fa0564d96059927ba",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "8cc34cb412ba89ebca12fc84f76a9e452628f1bc",
+      "expected_graph_signature_sha256": "1e2640f5a154b6b15ff04fda7f540975c5231f5471ce61b17948c645a4ae4883",
+      "instance_id": "pydata__xarray-3993",
+      "match": true,
+      "observed_graph_signature_sha256": "1e2640f5a154b6b15ff04fda7f540975c5231f5471ce61b17948c645a4ae4883",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "273a8b25620467c1e5686aa8d2a1dbb8c02c78d0",
+      "expected_graph_signature_sha256": "2689a67a90c384793d5373b50a141a0c5dc89688b135e68b7671ebc56ca5a0c7",
+      "instance_id": "pylint-dev__pylint-6528",
+      "match": true,
+      "observed_graph_signature_sha256": "2689a67a90c384793d5373b50a141a0c5dc89688b135e68b7671ebc56ca5a0c7",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "39d0fdd9096f7dceccbc8f82e1eda7dd64717a8e",
+      "expected_graph_signature_sha256": "6a4e365c59f5ae542a63eeb78e78de46bcd53de77c3d3940f79763da9001e1ae",
+      "instance_id": "psf__requests-5414",
+      "match": true,
+      "observed_graph_signature_sha256": "6a4e365c59f5ae542a63eeb78e78de46bcd53de77c3d3940f79763da9001e1ae",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+      "expected_graph_signature_sha256": "ac3f5ca7c7ef7a9184a92d2fedbaa5ac56768a8f37ec5a208875c84610b18717",
+      "instance_id": "pydata__xarray-4075",
+      "match": true,
+      "observed_graph_signature_sha256": "ac3f5ca7c7ef7a9184a92d2fedbaa5ac56768a8f37ec5a208875c84610b18717",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "ca80f03a43bc39e4cc2c67dc99817b3c9f13b8a6",
+      "expected_graph_signature_sha256": "9b04d9e34ecdba38d2881f669931d75620ee9618b9a486d24ad8d0d8b57ee30f",
+      "instance_id": "pylint-dev__pylint-6903",
+      "match": true,
+      "observed_graph_signature_sha256": "9b04d9e34ecdba38d2881f669931d75620ee9618b9a486d24ad8d0d8b57ee30f",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "0192aac24123735b3eaf9b08df46429bb770c283",
+      "expected_graph_signature_sha256": "ee0eaf82839cec49dd48aeaa1236593fecd7fda46ec273f48842c4fbe6fe5b2d",
+      "instance_id": "psf__requests-6028",
+      "match": true,
+      "observed_graph_signature_sha256": "ee0eaf82839cec49dd48aeaa1236593fecd7fda46ec273f48842c4fbe6fe5b2d",
+      "repo": "psf/requests"
+    },
+    {
+      "base_commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a",
+      "expected_graph_signature_sha256": "b0d1371bb55a4ff619d770b04f51ff4b672829738bb5cbf1dfc062db3b05ee1b",
+      "instance_id": "pydata__xarray-4094",
+      "match": true,
+      "observed_graph_signature_sha256": "b0d1371bb55a4ff619d770b04f51ff4b672829738bb5cbf1dfc062db3b05ee1b",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "3c5eca2ded3dd2b59ebaf23eb289453b5d2930f0",
+      "expected_graph_signature_sha256": "b135ee49e6d1390432a75aa08faa1feb52bd9aa5c631ecda21e7d5c7b3999125",
+      "instance_id": "pylint-dev__pylint-7080",
+      "match": true,
+      "observed_graph_signature_sha256": "b135ee49e6d1390432a75aa08faa1feb52bd9aa5c631ecda21e7d5c7b3999125",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "e05fddea852d08fc0845f954b79deb9e9f9ff883",
+      "expected_graph_signature_sha256": "14c3edd465a7926a64788c941448d0dcc12f380e5effe76ee86560e4901749ca",
+      "instance_id": "pydata__xarray-4356",
+      "match": true,
+      "observed_graph_signature_sha256": "14c3edd465a7926a64788c941448d0dcc12f380e5effe76ee86560e4901749ca",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "684a1d6aa0a6791e20078bc524f97c8906332390",
+      "expected_graph_signature_sha256": "be3434e2d6d5f8b244e4520fa8008dcc825ea0467e0ee71086b9a3287f2856bf",
+      "instance_id": "pylint-dev__pylint-7277",
+      "match": true,
+      "observed_graph_signature_sha256": "be3434e2d6d5f8b244e4520fa8008dcc825ea0467e0ee71086b9a3287f2856bf",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "a41edc7bf5302f2ea327943c0c48c532b12009bc",
+      "expected_graph_signature_sha256": "2dcba6b1fbb55b358827c532b85680b6bac7e18a095803e9e55f4cd46012835a",
+      "instance_id": "pydata__xarray-4629",
+      "match": true,
+      "observed_graph_signature_sha256": "2dcba6b1fbb55b358827c532b85680b6bac7e18a095803e9e55f4cd46012835a",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "1f8c4d9eb185c16a2c1d881c054f015e1c2eb334",
+      "expected_graph_signature_sha256": "39d5f247f7c88c85983391a7800de7c7dc932939d71572d691575a821446ae48",
+      "instance_id": "pylint-dev__pylint-8898",
+      "match": true,
+      "observed_graph_signature_sha256": "39d5f247f7c88c85983391a7800de7c7dc932939d71572d691575a821446ae48",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "base_commit": "d3b6aa6d8b997df115a53c001d00222a0f92f63a",
+      "expected_graph_signature_sha256": "cb06507f7944142233ee8cba05fdf190015b8bd0799033ca9bae71b8e1042823",
+      "instance_id": "pydata__xarray-4687",
+      "match": true,
+      "observed_graph_signature_sha256": "cb06507f7944142233ee8cba05fdf190015b8bd0799033ca9bae71b8e1042823",
+      "repo": "pydata/xarray"
+    },
+    {
+      "base_commit": "51ef2a66c4e0896eab7d2b03e3dfb3963e338e3c",
+      "expected_graph_signature_sha256": "ea36c469c666e191482cb79a433dfd1e619795eea0b194b5463c24f564300259",
+      "instance_id": "pydata__xarray-4695",
+      "match": true,
+      "observed_graph_signature_sha256": "ea36c469c666e191482cb79a433dfd1e619795eea0b194b5463c24f564300259",
+      "repo": "pydata/xarray"
+    }
+  ],
+  "reference_graph_stats": "data/phase7c1/graph_stats.jsonl",
+  "reference_graph_stats_sha256": "952e78fdbf4890a8f6410a5ff85c0838460251bfe29123ebbea18ab5ba9da7a8",
+  "task_count": 30
+}

@@ -1,0 +1,82 @@
+{
+  "call_resolution_policy": [
+    "unique same-owner direct formal method",
+    "unique same-file formal symbol",
+    "unique formal symbol in a deterministically resolved imported repository-local module",
+    "otherwise no edge; ambiguity and self loops rejected; no repository-global fallback"
+  ],
+  "candidate_identity": [
+    "file_path",
+    "symbol",
+    "chunk_type",
+    "start_line",
+    "end_line"
+  ],
+  "design_sha256": "5bd9aabeaf5afcf6085e6f2f84e5f7a3c9df3742d25ea4ec251929a74147ad21",
+  "fixed_structural_denominator": 5,
+  "frozen_grid": [
+    {
+      "K_seed": 10,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.25
+    },
+    {
+      "K_seed": 10,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.25
+    },
+    {
+      "K_seed": 10,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.5
+    },
+    {
+      "K_seed": 10,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.5
+    },
+    {
+      "K_seed": 20,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.25
+    },
+    {
+      "K_seed": 20,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.25
+    },
+    {
+      "K_seed": 20,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.5
+    },
+    {
+      "K_seed": 20,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.5
+    }
+  ],
+  "implemented_relations": [
+    "call",
+    "reverse_call",
+    "import_module",
+    "same_owner",
+    "same_file"
+  ],
+  "import_resolution_policy": "AST bindings and deterministic repository-local Python module map only",
+  "method_id": "repocontext_v1",
+  "phase": "7C.1",
+  "phase7a_evidence_manifest_sha256": "005c11d7493fbfdd2bd40049363d2d7c6a31ea5da3a4f34c2722ea33720dc483",
+  "phase7c_grid_executed": false,
+  "retrieval_metrics_computed": false,
+  "role_gating_policy": "role contribution applies only when seed_norm > 0 or structural_support > 0",
+  "spec_sha256": "3b6f637cebf9778df43c5a9639af8699a317d86c65ca7daa553cbc4581f65aaf",
+  "status": "implementation_verified_before_dev_tuning",
+  "test90_accessed": false,
+  "tie_break": [
+    "final v1 score descending",
+    "frozen Hybrid Stage-1 rank ascending with missing rank infinity",
+    "candidate identity ascending"
+  ],
+  "true_call_policy": "ast.Call.func only; direct lexical body; nested formal declarations excluded"
+}

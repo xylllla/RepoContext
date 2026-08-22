@@ -1,0 +1,156 @@
+{
+  "affected_instance_ids": [
+    "psf__requests-1142",
+    "pylint-dev__pylint-4551",
+    "pylint-dev__pylint-4604",
+    "pylint-dev__pylint-4661",
+    "pylint-dev__pylint-4970",
+    "pylint-dev__pylint-6386",
+    "pylint-dev__pylint-6528",
+    "pylint-dev__pylint-6903",
+    "pylint-dev__pylint-7080",
+    "pylint-dev__pylint-7277",
+    "pylint-dev__pylint-8898"
+  ],
+  "affected_task_count": 11,
+  "blocker_count": 0,
+  "blockers": [],
+  "by_chunk_shape": {
+    "NO_FORMAL_STRUCTURE_LOSS": 128
+  },
+  "by_reason_category": {
+    "syntax_incompatible": 128
+  },
+  "by_repo": {
+    "psf/requests": 1,
+    "pylint-dev/pylint": 127
+  },
+  "by_role": {
+    "implementation": 1,
+    "other-support": 4,
+    "test": 123
+  },
+  "candidate_weighted_structural_parse_coverage": {
+    "coverage": 0.999098610592734,
+    "failed_file_candidates": 128,
+    "total_candidates": 142003
+  },
+  "complete_formal_gold_intersection_count": 0,
+  "formal_candidate_structural_parse_coverage": {
+    "coverage": 1.0,
+    "failed_file_formal_candidates": 0,
+    "total_formal_candidates": 129546
+  },
+  "gate_status": "PASS",
+  "gold_edit_file_intersection_count": 0,
+  "gold_edit_symbol_intersection_count": 0,
+  "phase": "7C.1 final pre-metric gate",
+  "total_failure_occurrences": 128,
+  "unique_failed_file_count": 26,
+  "unique_failed_files": [
+    {
+      "file_path": "requests/packages/urllib3/contrib/ntlmpool.py",
+      "repo": "psf/requests"
+    },
+    {
+      "file_path": "doc/data/messages/a/arguments-differ/good.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "doc/data/messages/a/assert-on-string-literal/good.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "doc/data/messages/r/redundant-unittest-assert/good.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "doc/data/messages/s/syntax-error/bad.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/a/assign_to_new_keyword.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/star/star_needs_assignment_target_py35.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/star/star_needs_assignment_target_py37.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/star/star_needs_assignment_target_py38.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/symlink/_binding/__init__.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/symlink/_binding/symlink_module.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/syntax/syntax_error.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/syntax/syntax_error_jython.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/syntax_error.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/s/syntax_error_jython.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/t/tokenize_error.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/t/tokenize_error_jython.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/t/tokenize_error_py312.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/functional/u/unknown_encoding_jython.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/input/func_w0122_py_30.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/input/func_w0332_py_30.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/regrtest_data/bad_package/__init__.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/regrtest_data/descriptor_crash.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/regrtest_data/py3k_error_flag.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/regrtest_data/py3k_errors_and_warnings.py",
+      "repo": "pylint-dev/pylint"
+    },
+    {
+      "file_path": "tests/regrtest_data/syntax_error.py",
+      "repo": "pylint-dev/pylint"
+    }
+  ]
+}

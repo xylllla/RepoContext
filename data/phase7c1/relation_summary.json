@@ -1,0 +1,26 @@
+{
+  "candidate_count": 142003,
+  "edge_counts": {
+    "call": 84185,
+    "import_module": 36238648,
+    "reverse_call": 84185,
+    "same_file": 8715222,
+    "same_owner": 2888668
+  },
+  "fixed_structural_denominator": 5,
+  "phase": "7C.1",
+  "relations": [
+    "call",
+    "reverse_call",
+    "import_module",
+    "same_owner",
+    "same_file"
+  ],
+  "role_counts": {
+    "implementation": 48268,
+    "other/support": 6932,
+    "test": 86803
+  },
+  "scope": "Dev30 structural graph only; no retrieval or Gold metrics",
+  "task_count": 30
+}
