@@ -1,0 +1,60 @@
+{
+  "phase": "7B",
+  "relations": [
+    {
+      "evidence": "CodeChunk.file_path",
+      "limitations": "none for membership; file chunks are only emitted when no other AST chunks exist",
+      "relation": "file_membership",
+      "status": "available_directly"
+    },
+    {
+      "evidence": "method symbol Class.method and metadata.parent; class metadata.methods",
+      "limitations": "class metadata.methods records synchronous immediate methods only",
+      "relation": "class_method_ownership",
+      "status": "available_directly"
+    },
+    {
+      "evidence": "group method chunks by file_path and metadata.parent",
+      "limitations": "nested classes and inherited ownership are not modeled",
+      "relation": "same_class",
+      "status": "derivable"
+    },
+    {
+      "evidence": "group chunks by CodeChunk.file_path",
+      "limitations": "large files create high-degree noisy neighborhoods",
+      "relation": "same_file",
+      "status": "derivable"
+    },
+    {
+      "evidence": "CodeChunk.metadata.calls",
+      "limitations": "contains non-call identifiers and unqualified attribute names; targets are unresolved",
+      "relation": "call_name_mentions",
+      "status": "available_directly"
+    },
+    {
+      "evidence": "match call-name mentions to candidate symbol suffixes with file/module/owner context",
+      "limitations": "ambiguous names, dynamic dispatch, aliases, inheritance, and external calls",
+      "relation": "resolved_call",
+      "status": "derivable_heuristically"
+    },
+    {
+      "evidence": "invert bounded resolved-call adjacency",
+      "limitations": "inherits every ambiguity of call resolution",
+      "relation": "reverse_call",
+      "status": "derivable_after_call_resolution"
+    },
+    {
+      "evidence": "map metadata.imports module strings to repository Python paths",
+      "limitations": "relative imports, re-exports, aliases, packages, and external modules require conservative resolution",
+      "relation": "import_module",
+      "status": "derivable_heuristically"
+    },
+    {
+      "evidence": "RepoIndex stores no resolved edges or reverse adjacency",
+      "limitations": "requires a new graph-building layer in Phase 7C implementation",
+      "relation": "callee_caller_graph",
+      "status": "not_currently_available"
+    }
+  ],
+  "repo_index_shape": "flat list of CodeChunk objects; no graph adjacency is stored"
+}

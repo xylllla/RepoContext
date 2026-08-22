@@ -1,0 +1,38 @@
+{
+  "confirmed_entanglement": [
+    "calls and imports are serialized into the internal BM25 document and are also scored by explicit query-token overlap bonuses",
+    "methods metadata is serialized into internal BM25 for class chunks without a separately exposed methods contribution",
+    "the internal BM25 score is therefore not a text-only lexical control and cannot isolate the marginal effect of structure metadata"
+  ],
+  "frozen_bm25": {
+    "code_reference": "repo_context/retrievers.py:BM25Retriever._document",
+    "indexed_fields": [
+      "file_path",
+      "chunk_type",
+      "symbol",
+      "text"
+    ],
+    "manifest_reference": "experiments/baselines_v1_manifest.json:methods.bm25.algorithm_config.indexed_fields"
+  },
+  "metadata_semantics": {
+    "calls": "_called_names includes ast.Call targets plus every ast.Name and ast.Attribute below the node; it is an identifier inventory, not a resolved call graph",
+    "imports": "file-level imports are copied into class/function/method metadata; aliases and resolved target files are not retained",
+    "methods": "class chunks list immediate ast.FunctionDef child names; async methods are not included in this list"
+  },
+  "phase": "7B",
+  "repocontext_v0_internal_bm25": {
+    "code_reference": "repo_context/retrievers.py:StructureAwareRetriever._document",
+    "indexed_fields": [
+      "file_path",
+      "chunk_type",
+      "symbol",
+      "calls",
+      "imports",
+      "methods",
+      "text"
+    ],
+    "manifest_reference": "experiments/baselines_v1_manifest.json:methods.structure.algorithm_config.indexed_fields"
+  },
+  "repocontext_v0_modified": false,
+  "status": "confirmed_from_code_and_frozen_config"
+}

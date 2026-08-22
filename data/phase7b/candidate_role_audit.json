@@ -1,0 +1,1443 @@
+{
+  "classifier_scope": "diagnostic only; path-based; candidate universe and ranking unchanged",
+  "counts": {
+    "implementation": 98,
+    "other/support": 20,
+    "test": 32
+  },
+  "focus_instance_ids": [
+    "psf__requests-1724",
+    "pylint-dev__pylint-4604",
+    "pylint-dev__pylint-7080"
+  ],
+  "per_task": [
+    {
+      "candidates": [
+        {
+          "chunk_type": "class",
+          "file": "requests/packages/urllib3/request.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "RequestMethods"
+        },
+        {
+          "chunk_type": "method",
+          "file": "requests/packages/urllib3/request.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "RequestMethods.request_encode_body"
+        },
+        {
+          "chunk_type": "method",
+          "file": "requests/adapters.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "HTTPAdapter.send"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/cookies.py",
+          "rank": 10,
+          "role": "implementation",
+          "symbol": "MockRequest"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/adapters.py",
+          "rank": 11,
+          "role": "implementation",
+          "symbol": "HTTPAdapter"
+        }
+      ],
+      "counts": {
+        "implementation": 5,
+        "other/support": 0,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "psf__requests-1142"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "get_sys_info"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/dataset.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "Dataset"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/dataarray.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "DataArray"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/backends/api.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "open_dataarray"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/common.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "DataWithCoords"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 1,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-2905"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "method",
+          "file": "pylint/lint/pylinter.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "PyLinter.make_options"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/functional/n/no/no_self_argument_py37.py",
+          "rank": 2,
+          "role": "test",
+          "symbol": "Toto.__class_getitem__"
+        },
+        {
+          "chunk_type": "class",
+          "file": "tests/functional/n/no/no_self_argument_py37.py",
+          "rank": 3,
+          "role": "test",
+          "symbol": "Toto"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/lint/run.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "Run.__init__"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/__init__.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "modify_sys_path"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 0,
+        "test": 2
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-4551"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "class",
+          "file": "test_requests.py",
+          "rank": 1,
+          "role": "test",
+          "symbol": "RequestsTestCase"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/api.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "request"
+        },
+        {
+          "chunk_type": "method",
+          "file": "requests/packages/urllib3/connectionpool.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "HTTPConnectionPool._make_request"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/packages/urllib3/connectionpool.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "HTTPConnectionPool"
+        },
+        {
+          "chunk_type": "method",
+          "file": "test_requests.py",
+          "rank": 5,
+          "role": "test",
+          "symbol": "RequestsTestCase.test_unicode_multipart_post_fieldnames"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 0,
+        "test": 2
+      },
+      "focus_task": true,
+      "instance_id": "psf__requests-1724"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/dataset.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "Dataset.copy"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/tests/test_dataset.py",
+          "rank": 2,
+          "role": "test",
+          "symbol": "TestDataset.test_binary_op_join_setting"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/dataarray.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "DataArray.copy"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/tests/test_dataset.py",
+          "rank": 4,
+          "role": "test",
+          "symbol": "TestDataset.test_dataset_array_math"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/dataset.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "Dataset.apply"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 0,
+        "test": 2
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-3095"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "class",
+          "file": "tests/test_self.py",
+          "rank": 1,
+          "role": "test",
+          "symbol": "TestRunTC"
+        },
+        {
+          "chunk_type": "function",
+          "file": "tests/functional/u/unused/unused_variable.py",
+          "rank": 2,
+          "role": "test",
+          "symbol": "unused_import_from"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/test_self.py",
+          "rank": 3,
+          "role": "test",
+          "symbol": "TestRunTC.test_stdin"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/testutils/lint_module_test.py",
+          "rank": 4,
+          "role": "test",
+          "symbol": "LintModuleTest.setUp"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/functional/u/unused/unused_import_py30.py",
+          "rank": 5,
+          "role": "test",
+          "symbol": "Meta.__init__"
+        }
+      ],
+      "counts": {
+        "implementation": 0,
+        "other/support": 0,
+        "test": 5
+      },
+      "focus_task": true,
+      "instance_id": "pylint-dev__pylint-4604"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "requests/utils.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "unquote_header_value"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/packages/urllib3/connectionpool.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "HTTPConnectionPool"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/packages/urllib3/util.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "parse_url"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/utils.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "parse_list_header"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/packages/urllib3/packages/ssl_match_hostname/_implementation.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "_dnsname_match"
+        }
+      ],
+      "counts": {
+        "implementation": 5,
+        "other/support": 0,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "psf__requests-1766"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/backends/api.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "open_mfdataset"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/dataset.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "Dataset"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/backends/api.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "save_mfdataset"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/backends/api.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "open_dataset"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/backends/api.py",
+          "rank": 7,
+          "role": "implementation",
+          "symbol": "open_dataarray"
+        }
+      ],
+      "counts": {
+        "implementation": 5,
+        "other/support": 0,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-3151"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "pylint/config/find_default_config_files.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "find_default_config_files"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/__init__.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "modify_sys_path"
+        },
+        {
+          "chunk_type": "class",
+          "file": "examples/custom.py",
+          "rank": 3,
+          "role": "other/support",
+          "symbol": "MyAstroidChecker"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/lint/parallel.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "check_parallel"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/lint/pylinter.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "PyLinter.make_options"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 1,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-4661"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "requests/packages/urllib3/util.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "make_headers"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/models.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "Response"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/adapters.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "HTTPAdapter"
+        },
+        {
+          "chunk_type": "class",
+          "file": "test_requests.py",
+          "rank": 6,
+          "role": "test",
+          "symbol": "RequestsTestCase"
+        },
+        {
+          "chunk_type": "method",
+          "file": "requests/models.py",
+          "rank": 7,
+          "role": "implementation",
+          "symbol": "Response.__init__"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 0,
+        "test": 1
+      },
+      "focus_task": false,
+      "instance_id": "psf__requests-1921"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "get_sys_info"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 2,
+          "role": "other/support",
+          "symbol": "show_versions"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/common.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "DataWithCoords.resample"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 4,
+          "role": "other/support",
+          "symbol": "netcdf_and_hdf5_versions"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/common.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "DataWithCoords"
+        }
+      ],
+      "counts": {
+        "implementation": 2,
+        "other/support": 3,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-3305"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "method",
+          "file": "pylint/checkers/format.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "FormatChecker.check_lines"
+        },
+        {
+          "chunk_type": "function",
+          "file": "tests/checkers/unittest_similar.py",
+          "rank": 7,
+          "role": "test",
+          "symbol": "test_lines_without_meaningful_content_do_not_trigger_similarity"
+        },
+        {
+          "chunk_type": "class",
+          "file": "pylint/checkers/format.py",
+          "rank": 8,
+          "role": "implementation",
+          "symbol": "FormatChecker"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/checkers/design_analysis.py",
+          "rank": 9,
+          "role": "implementation",
+          "symbol": "MisdesignChecker.leave_classdef"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/checkers/format.py",
+          "rank": 10,
+          "role": "implementation",
+          "symbol": "FormatChecker.process_tokens"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 0,
+        "test": 1
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-4970"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "method",
+          "file": "requests/packages/urllib3/response.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "HTTPResponse.read"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/cookies.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "RequestsCookieJar"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/packages/urllib3/response.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "HTTPResponse"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/packages/urllib3/connectionpool.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "HTTPConnectionPool"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/utils.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "unquote_header_value"
+        }
+      ],
+      "counts": {
+        "implementation": 5,
+        "other/support": 0,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "psf__requests-2317"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/merge.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "merge_core"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/merge.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "merge_coords"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/merge.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "dataset_merge_method"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/combine.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "combine_by_coords"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/combine.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "combine_nested"
+        }
+      ],
+      "counts": {
+        "implementation": 5,
+        "other/support": 0,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-3677"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "method",
+          "file": "pylint/config/option_manager_mixin.py",
+          "rank": 13,
+          "role": "implementation",
+          "symbol": "OptionsManagerMixIn.read_config_file"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/test_self.py",
+          "rank": 15,
+          "role": "test",
+          "symbol": "TestRunTC.test_pylintrc_plugin_duplicate_options"
+        },
+        {
+          "chunk_type": "function",
+          "file": "script/bump_changelog.py",
+          "rank": 16,
+          "role": "implementation",
+          "symbol": "main"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/config/config_initialization.py",
+          "rank": 20,
+          "role": "implementation",
+          "symbol": "_config_initialization"
+        },
+        {
+          "chunk_type": "class",
+          "file": "pylint/config/option_manager_mixin.py",
+          "rank": 21,
+          "role": "implementation",
+          "symbol": "OptionsManagerMixIn"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 0,
+        "test": 1
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-6386"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "class",
+          "file": "test_requests.py",
+          "rank": 1,
+          "role": "test",
+          "symbol": "TestRequests"
+        },
+        {
+          "chunk_type": "method",
+          "file": "requests/packages/urllib3/request.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "RequestMethods.request_encode_body"
+        },
+        {
+          "chunk_type": "class",
+          "file": "requests/packages/urllib3/request.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "RequestMethods"
+        },
+        {
+          "chunk_type": "method",
+          "file": "requests/packages/urllib3/response.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "HTTPResponse.read"
+        },
+        {
+          "chunk_type": "method",
+          "file": "test_requests.py",
+          "rank": 7,
+          "role": "test",
+          "symbol": "UtilsTestCase.test_requote_uri_with_unquoted_percents"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 0,
+        "test": 2
+      },
+      "focus_task": false,
+      "instance_id": "psf__requests-2931"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/common.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "DataWithCoords"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/groupby.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "DataArrayGroupBy"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/tests/test_dataset.py",
+          "rank": 6,
+          "role": "test",
+          "symbol": "test_integrate"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/common.py",
+          "rank": 8,
+          "role": "implementation",
+          "symbol": "DataWithCoords.groupby_bins"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/combine.py",
+          "rank": 10,
+          "role": "implementation",
+          "symbol": "_infer_concat_order_from_coords"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 0,
+        "test": 1
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-3993"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "pylint/lint/base_options.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "_make_linter_options"
+        },
+        {
+          "chunk_type": "class",
+          "file": "tests/lint/unittest_expand_modules.py",
+          "rank": 3,
+          "role": "test",
+          "symbol": "TestExpandModules"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/lint/unittest_expand_modules.py",
+          "rank": 4,
+          "role": "test",
+          "symbol": "TestExpandModules.test_expand_modules"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/checkers/typecheck.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "_is_owner_ignored"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/lint/unittest_expand_modules.py",
+          "rank": 6,
+          "role": "test",
+          "symbol": "TestExpandModules.test_expand_modules_with_ignore"
+        }
+      ],
+      "counts": {
+        "implementation": 2,
+        "other/support": 0,
+        "test": 3
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-6528"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "requests/help.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "info"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/help.py",
+          "rank": 2,
+          "role": "other/support",
+          "symbol": "_implementation"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/utils.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "get_unicode_from_response"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/utils.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "unquote_header_value"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/utils.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "get_netrc_auth"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 2,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "psf__requests-5414"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "get_sys_info"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/common.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "DataWithCoords"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 4,
+          "role": "other/support",
+          "symbol": "show_versions"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/dataset.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "Dataset.to_netcdf"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/dataset.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "Dataset"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 2,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-4075"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "pylint/__init__.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "modify_sys_path"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/test_check_parallel.py",
+          "rank": 3,
+          "role": "test",
+          "symbol": "TestCheckParallel.test_map_reduce"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/testutils/functional/lint_module_output_update.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "LintModuleOutputUpdate.__init__"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/epylint.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "lint"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/lint/parallel.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "check_parallel"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 0,
+        "test": 1
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-6903"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "requests/help.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "info"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/help.py",
+          "rank": 2,
+          "role": "other/support",
+          "symbol": "_implementation"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/help.py",
+          "rank": 3,
+          "role": "other/support",
+          "symbol": "main"
+        },
+        {
+          "chunk_type": "function",
+          "file": "requests/__init__.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "check_compatibility"
+        },
+        {
+          "chunk_type": "import_block",
+          "file": "requests/__init__.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "imports"
+        }
+      ],
+      "counts": {
+        "implementation": 2,
+        "other/support": 3,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "psf__requests-6028"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "get_sys_info"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 2,
+          "role": "other/support",
+          "symbol": "show_versions"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/dataset.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "Dataset.to_stacked_array"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/combine.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "combine_by_coords"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/dataset.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "Dataset.to_netcdf"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 2,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-4094"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "method",
+          "file": "tests/functional/m/mixin_class_rgx.py",
+          "rank": 1,
+          "role": "test",
+          "symbol": "OutsideInitMixedin.set_attribute"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/functional/a/attribute_defined_outside_init.py",
+          "rank": 2,
+          "role": "test",
+          "symbol": "B.test"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/functional/a/attribute_defined_outside_init.py",
+          "rank": 3,
+          "role": "test",
+          "symbol": "A.set_z"
+        },
+        {
+          "chunk_type": "method",
+          "file": "doc/data/messages/a/attribute-defined-outside-init/bad.py",
+          "rank": 4,
+          "role": "other/support",
+          "symbol": "Student.register"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/functional/a/attribute_defined_outside_init.py",
+          "rank": 5,
+          "role": "test",
+          "symbol": "Mixin.test_mixin"
+        }
+      ],
+      "counts": {
+        "implementation": 0,
+        "other/support": 1,
+        "test": 4
+      },
+      "focus_task": true,
+      "instance_id": "pylint-dev__pylint-7080"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/rolling.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "DataArrayRolling"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/tests/test_duck_array_ops.py",
+          "rank": 3,
+          "role": "test",
+          "symbol": "test_docs"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/rolling.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "DataArrayRolling._bottleneck_reduce"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/variable.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "Variable"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/dask_array_ops.py",
+          "rank": 7,
+          "role": "implementation",
+          "symbol": "rolling_window"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 0,
+        "test": 1
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-4356"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "pylint/epylint.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "lint"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/test_self.py",
+          "rank": 3,
+          "role": "test",
+          "symbol": "TestRunTC.test_wrong_import_position_when_others_disabled"
+        },
+        {
+          "chunk_type": "function",
+          "file": "tests/pyreverse/test_main.py",
+          "rank": 4,
+          "role": "test",
+          "symbol": "test_project_root_in_sys_path"
+        },
+        {
+          "chunk_type": "function",
+          "file": "pylint/config/config_initialization.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "_config_initialization"
+        },
+        {
+          "chunk_type": "method",
+          "file": "tests/test_self.py",
+          "rank": 6,
+          "role": "test",
+          "symbol": "TestRunTC.test_relative_imports"
+        }
+      ],
+      "counts": {
+        "implementation": 2,
+        "other/support": 0,
+        "test": 3
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-7277"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/combine.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "combine_by_coords"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/combine.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "combine_nested"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/backends/api.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "open_mfdataset"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/concat.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "concat"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 5,
+          "role": "other/support",
+          "symbol": "get_sys_info"
+        }
+      ],
+      "counts": {
+        "implementation": 4,
+        "other/support": 1,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-4629"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "pylint/config/config_initialization.py",
+          "rank": 1,
+          "role": "implementation",
+          "symbol": "_config_initialization"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/config/arguments_manager.py",
+          "rank": 2,
+          "role": "implementation",
+          "symbol": "_ArgumentsManager._parse_configuration_file"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/config/arguments_manager.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "_ArgumentsManager._parse_command_line_configuration"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/testutils/lint_module_test.py",
+          "rank": 4,
+          "role": "test",
+          "symbol": "LintModuleTest.__init__"
+        },
+        {
+          "chunk_type": "method",
+          "file": "pylint/testutils/lint_module_test.py",
+          "rank": 5,
+          "role": "test",
+          "symbol": "LintModuleTest.get_expected_messages"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 0,
+        "test": 2
+      },
+      "focus_task": false,
+      "instance_id": "pylint-dev__pylint-8898"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "get_sys_info"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 2,
+          "role": "other/support",
+          "symbol": "show_versions"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/common.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "DataWithCoords"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/core/combine.py",
+          "rank": 4,
+          "role": "implementation",
+          "symbol": "combine_by_coords"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/dataset.py",
+          "rank": 5,
+          "role": "implementation",
+          "symbol": "Dataset"
+        }
+      ],
+      "counts": {
+        "implementation": 3,
+        "other/support": 2,
+        "test": 0
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-4687"
+    },
+    {
+      "candidates": [
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 1,
+          "role": "other/support",
+          "symbol": "get_sys_info"
+        },
+        {
+          "chunk_type": "function",
+          "file": "xarray/util/print_versions.py",
+          "rank": 2,
+          "role": "other/support",
+          "symbol": "show_versions"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/core/dataset.py",
+          "rank": 3,
+          "role": "implementation",
+          "symbol": "Dataset"
+        },
+        {
+          "chunk_type": "class",
+          "file": "xarray/tests/test_dataset.py",
+          "rank": 5,
+          "role": "test",
+          "symbol": "TestDataset"
+        },
+        {
+          "chunk_type": "method",
+          "file": "xarray/core/common.py",
+          "rank": 6,
+          "role": "implementation",
+          "symbol": "DataWithCoords.resample"
+        }
+      ],
+      "counts": {
+        "implementation": 2,
+        "other/support": 2,
+        "test": 1
+      },
+      "focus_task": false,
+      "instance_id": "pydata__xarray-4695"
+    }
+  ],
+  "phase": "7B",
+  "rules": {
+    "implementation": "all remaining candidate paths",
+    "other/support": {
+      "directory_segments": [
+        "bench",
+        "benchmark",
+        "benchmarks",
+        "doc",
+        "docs",
+        "documentation",
+        "example",
+        "examples",
+        "scripts",
+        "tools"
+      ],
+      "file_names": [
+        "authors",
+        "changelog",
+        "code_of_conduct.md",
+        "contributing.md",
+        "help.py",
+        "license",
+        "license.md",
+        "manifest.in",
+        "print_versions.py",
+        "pyproject.toml",
+        "readme",
+        "readme.md",
+        "setup.cfg",
+        "setup.py",
+        "tox.ini"
+      ]
+    },
+    "test": {
+      "directory_segments": [
+        "test",
+        "testing",
+        "tests"
+      ],
+      "file_patterns": [
+        "test_*.py",
+        "*_test.py",
+        "conftest.py"
+      ]
+    }
+  },
+  "top_false_positive_count": 150
+}

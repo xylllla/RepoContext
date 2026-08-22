@@ -1,0 +1,69 @@
+{
+  "file_count": 15,
+  "files": {
+    "data/phase7a/candidate_fairness.json": {
+      "sha256": "81e257e5bad61210f22898d09cbdcfca809ad7e881d73e45600dd731ce8734c8",
+      "size_bytes": 101
+    },
+    "data/phase7a/dense_cache_audit.json": {
+      "sha256": "12266531148c81ca8dc54086a8b3fd419a1aadf367764384e61a43b1bf900b6c",
+      "size_bytes": 19965
+    },
+    "data/phase7a/dev30_eval/bm25.json": {
+      "sha256": "c37ef3deef56b42aa27eb1f0ecd0b4c7af1a921e94591b2b64fc0c14c81fc868",
+      "size_bytes": 115220
+    },
+    "data/phase7a/dev30_eval/comparison.json": {
+      "sha256": "688466eada9f776ee7c5e43eba25b158f9e0693ea1bf1a7fd599057a31059c70",
+      "size_bytes": 47691
+    },
+    "data/phase7a/dev30_eval/dense_coderank.json": {
+      "sha256": "520fc7bf15f464bdf86e92caa98d35333e4fecd6181004a0d6819b2ab0c2dd63",
+      "size_bytes": 141758
+    },
+    "data/phase7a/dev30_eval/hybrid_rrf.json": {
+      "sha256": "7f8bb302a6b9f5afc95de3c68cb4d3896b2b7230a1a61f5781b1f6e41642892b",
+      "size_bytes": 193791
+    },
+    "data/phase7a/dev30_eval/path.json": {
+      "sha256": "6ca79bc1c762d25c8889cb511ed8ce232d4d3c8fe74e967db7eb26b73d85d603",
+      "size_bytes": 121538
+    },
+    "data/phase7a/dev30_eval/random.json": {
+      "sha256": "2975a9f01f1feb6dbc7a0b4dbfc7868a0716a15f74621422dc55132d19b161cd",
+      "size_bytes": 116066
+    },
+    "data/phase7a/dev30_eval/structure.json": {
+      "sha256": "d36196f061da5a7040e4ec8a5feb1cafbd6d5e4a688aa55e3030c73c7d4d2f54",
+      "size_bytes": 136789
+    },
+    "data/phase7a/dev30_rank_matrix.jsonl": {
+      "sha256": "21643ec4937b43b1d2b98eea028ae5ce7bab90dddcd9f905547e589064d28bf9",
+      "size_bytes": 65504
+    },
+    "data/phase7a/diagnostic_categories.json": {
+      "sha256": "32cc2c29bc8aedccffdd4d6d99fda1debd4e95d0c814d93843348f7f1bb1dc13",
+      "size_bytes": 813
+    },
+    "data/phase7a/difficulty_slices.json": {
+      "sha256": "b56c67cc9d9e7388537f89670430d3ceb4a423210b13c089ac90d9df67f3ce04",
+      "size_bytes": 23899
+    },
+    "data/phase7a/failure_analysis.jsonl": {
+      "sha256": "8332494db22461cf259f82db0b02ec013d25e6333be7b7e8969166121995e025",
+      "size_bytes": 1515067
+    },
+    "data/phase7a/failure_analysis.md": {
+      "sha256": "37cc96a51e6e2bba44699fabd9ad93841ca83fe6cfffee28574872e950e64d44",
+      "size_bytes": 9174
+    },
+    "data/phase7a/summary.json": {
+      "sha256": "37c0cba5d03b5fd67a717eebb146001250e8dc6af96164c1f92dc26c29e733f9",
+      "size_bytes": 66001
+    }
+  },
+  "hash_algorithm": "sha256",
+  "phase": "7B",
+  "source_phase": "7A",
+  "status": "frozen"
+}

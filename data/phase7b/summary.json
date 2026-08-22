@@ -1,0 +1,18 @@
+{
+  "candidate_role_counts": {
+    "implementation": 98,
+    "other/support": 20,
+    "test": 32
+  },
+  "phase": "7B",
+  "phase7a_evidence_file_count": 15,
+  "phase7c_entered": false,
+  "ranking_behavior_modified": false,
+  "repocontext_v1_implemented": false,
+  "retrieval_rerun": false,
+  "signal_scale_false_positive_count": 150,
+  "signal_scale_gold_candidate_count": 284,
+  "status": "design_frozen_unimplemented",
+  "taxonomy_task_count": 14,
+  "test90_accessed": false
+}

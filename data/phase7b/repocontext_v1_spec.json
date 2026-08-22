@@ -1,0 +1,276 @@
+{
+  "ablation_semantics": {
+    "V1-A": "structural support is zero; selected K_seed and lambda_role are reused",
+    "V1-B": "role contribution is zero; selected K_seed and lambda_struct are reused",
+    "ablation_specific_retuning": false,
+    "relation_ablations": "set only the named relation support to zero with denominator fixed at 5",
+    "selected_parameters": "all variants reuse the final full-V1 K_seed, lambda_struct, and lambda_role"
+  },
+  "ablations": [
+    {
+      "definition": "frozen Hybrid RRF only",
+      "id": "B0"
+    },
+    {
+      "definition": "Hybrid seed relevance plus role signal; structural support disabled",
+      "id": "V1-A"
+    },
+    {
+      "definition": "Hybrid seed relevance plus all structural propagation; role signal disabled",
+      "id": "V1-B"
+    },
+    {
+      "definition": "Hybrid seed relevance plus role signal and all structural propagation",
+      "id": "V1"
+    },
+    {
+      "definition": "V1 with direct call propagation disabled",
+      "id": "V1-call"
+    },
+    {
+      "definition": "V1 with reverse-call propagation disabled",
+      "id": "V1-reverse-call"
+    },
+    {
+      "definition": "V1 with import-module propagation disabled",
+      "id": "V1-import"
+    },
+    {
+      "definition": "V1 with same-owner propagation disabled",
+      "id": "V1-owner"
+    },
+    {
+      "definition": "V1 with same-file propagation disabled",
+      "id": "V1-same-file"
+    }
+  ],
+  "call_resolution": {
+    "ambiguous": "no edge",
+    "priority": [
+      "same owner: exactly one direct formal method with matching basename",
+      "same file: exactly one formal candidate with matching basename",
+      "imported module: exactly one formal candidate in a deterministically resolved repository-local module",
+      "otherwise unresolved and no edge"
+    ],
+    "repository_global_basename_fallback": false,
+    "reverse_call": "exact inversion of accepted call edges; no separate resolver",
+    "self_loops": false
+  },
+  "candidate_universe": "the unchanged EvaluationCase RepoIndex; no candidate is removed by role or structure",
+  "clarification_provenance": "pre-implementation specification lock; no retrieval or result-driven tuning",
+  "complexity": {
+    "propagation": "O(K_seed + E_seed) for bounded one-hop seed edges",
+    "relation_build": "O(C + M) expected with symbol/module/file maps, where C is candidate count and M is metadata mentions",
+    "same_file": "computed by grouped aggregate rather than materializing all pairwise edges",
+    "stage_1": "unchanged frozen Hybrid cost"
+  },
+  "development_objective": {
+    "data": "Dev30 only",
+    "primary_lexicographic": [
+      "FileMRR@5",
+      "FileHit@5",
+      "FileRecall@5"
+    ],
+    "secondary_complete_only": [
+      "SymbolMRR@5",
+      "SymbolHit@5",
+      "SymbolRecall@5"
+    ],
+    "single_scalar": false
+  },
+  "implementation_semantics_status": "frozen_before_phase7c",
+  "import_module_resolution": {
+    "ablation_feature": "single import_module feature",
+    "accepted": "only deterministic repository-local Python module/package mappings",
+    "forward_reverse_diagnostics": "separately auditable",
+    "gold_dependent_resolution": false,
+    "rejected": [
+      "ambiguous",
+      "external",
+      "dynamic",
+      "unresolved"
+    ]
+  },
+  "method_id": "repocontext_v1",
+  "normalization": {
+    "per_relation_support": "sum degree-normalized seed_norm mass over one-hop incoming evidence, then clip to [0, 1]",
+    "prohibited": "direct addition of raw BM25, dense cosine, binary overlap, and graph scores",
+    "role_gating": "multiply role_signal by active(c); inactive candidates receive zero role contribution",
+    "role_signal": "deterministic value in [-1, 1] from candidate path only",
+    "seed_norm": "clip(hybrid_rrf_score / (2 / (60 + 1)), 0, 1)",
+    "structural_support": "sum of all five named relation supports divided by fixed denominator 5"
+  },
+  "phase": "7B",
+  "phase7c_tuning_protocol": {
+    "ablation_runs_after_selection": 9,
+    "fixed_grid_order": [
+      {
+        "K_seed": 10,
+        "lambda_role": 0.1,
+        "lambda_struct": 0.25
+      },
+      {
+        "K_seed": 10,
+        "lambda_role": 0.2,
+        "lambda_struct": 0.25
+      },
+      {
+        "K_seed": 10,
+        "lambda_role": 0.1,
+        "lambda_struct": 0.5
+      },
+      {
+        "K_seed": 10,
+        "lambda_role": 0.2,
+        "lambda_struct": 0.5
+      },
+      {
+        "K_seed": 20,
+        "lambda_role": 0.1,
+        "lambda_struct": 0.25
+      },
+      {
+        "K_seed": 20,
+        "lambda_role": 0.2,
+        "lambda_struct": 0.25
+      },
+      {
+        "K_seed": 20,
+        "lambda_role": 0.1,
+        "lambda_struct": 0.5
+      },
+      {
+        "K_seed": 20,
+        "lambda_role": 0.2,
+        "lambda_struct": 0.5
+      }
+    ],
+    "maximum_parameter_configurations": 8,
+    "maximum_total_dev_evaluations": 17,
+    "parameter_grid": {
+      "K_seed": [
+        10,
+        20
+      ],
+      "lambda_role": [
+        0.1,
+        0.2
+      ],
+      "lambda_struct": [
+        0.25,
+        0.5
+      ]
+    },
+    "prohibited": [
+      "task-by-task weight changes",
+      "new parameter values after observing Dev results",
+      "Test90 retrieval or performance inspection"
+    ],
+    "selection": "lexicographically maximize FileMRR@5, FileHit@5, FileRecall@5",
+    "selection_ties": "then complete-only SymbolMRR@5, SymbolHit@5, SymbolRecall@5, then fixed grid order",
+    "status": "frozen_before_results"
+  },
+  "problem_diagnosis": [
+    "RepoContext-v0 entangles structural metadata with its internal lexical BM25 document",
+    "raw BM25 and multiplicative type priors are not scale-compatible with small additive structure bonuses",
+    "v0 uses query-to-metadata overlap but no candidate-to-candidate structural relevance propagation",
+    "candidate roles are not represented even though Dataset v1 targets implementation localization"
+  ],
+  "risks_and_limitations": [
+    "calls metadata is an unresolved identifier inventory rather than a precise call graph",
+    "import resolution is conservative and incomplete for aliases, re-exports, and dynamic imports",
+    "same-file and same-owner relations may spread relevance too broadly without degree normalization",
+    "path roles can misclassify support-like runtime modules such as requests/help.py",
+    "Dev30 is small and repository-limited; Test90 remains locked until the method is frozen",
+    "the current AST chunker is Python-only and does not represent nested functions or a complete inheritance graph"
+  ],
+  "role_rules": {
+    "implementation": "all remaining paths",
+    "other/support": "path segment bench/benchmark/benchmarks/doc/docs/documentation/example/examples/scripts/tools or fixed project-metadata filenames",
+    "test": "path segment test/tests/testing, filename test_*.py or *_test.py, or conftest.py"
+  },
+  "same_file_semantics": {
+    "edge": "candidates sharing exact normalized file_path",
+    "implementation": "grouped aggregate preferred; all pairwise edges need not be materialized",
+    "out_degree": "number of other candidates in the same file",
+    "self_loops": false
+  },
+  "same_owner_semantics": {
+    "edges": [
+      "class to direct method candidates",
+      "method to owning class",
+      "method to sibling direct methods of the same owning class"
+    ],
+    "identity": "normalized file_path plus metadata.parent/formal symbol identity",
+    "inheritance": false,
+    "nested_ownership": false,
+    "self_loops": false
+  },
+  "stage_1": {
+    "candidate_absent_from_hybrid_union": "seed_norm(c) = 0",
+    "components": [
+      "frozen BM25",
+      "frozen Dense CodeRankEmbed"
+    ],
+    "name": "frozen_hybrid_seed_relevance",
+    "output": "bounded seed relevance and an ordered seed set",
+    "rrf_k": 60,
+    "seed_depth_parameter": "K_seed selected only by the frozen Phase 7C grid",
+    "seed_norm": "clip(hybrid_rrf_score(c) / (2 / (60 + 1)), 0, 1)",
+    "seed_set": "the first K_seed candidates in the frozen Hybrid ranking; no other propagation seeds",
+    "source": "Baseline Suite v1 hybrid_rrf",
+    "source_depth": 100
+  },
+  "stage_2": {
+    "disabled_relation_semantics": "support_r(c) = 0; denominator remains 5",
+    "name": "bounded_structure_role_reranking",
+    "per_relation_formula": "support_r(c) = clip(sum(seed_norm(s) / max(1, out_degree_r(s)) for s in S_K where edge_r(s, c)), 0, 1)",
+    "propagation_constraints": [
+      "one hop only",
+      "only S_K candidates originate propagation",
+      "no recursive propagation",
+      "no Gold",
+      "no query-token structure bonus"
+    ],
+    "propagation_direction": {
+      "call": "seed caller to conservatively resolved callee",
+      "import_module": "importer to imported module candidates; reverse direction retained as a separately auditable edge",
+      "reverse_call": "seed callee to conservatively resolved callers",
+      "same_file": "seed to candidates sharing file_path",
+      "same_owner": "class to methods and method to owning class/sibling methods"
+    },
+    "relations": [
+      "call",
+      "reverse_call",
+      "import_module",
+      "same_owner",
+      "same_file"
+    ],
+    "role_signal": {
+      "active": "1 if seed_norm(c) > 0 or structural_support(c) > 0; otherwise 0",
+      "implementation": 1.0,
+      "inactive_contribution": 0,
+      "other/support": 0.0,
+      "test": -1.0,
+      "use": "additive bounded feature only; never filtering"
+    },
+    "score": "seed_norm(c) + lambda_struct * structural_support(c) + lambda_role * role_signal(c) * active(c)",
+    "structural_denominator": 5,
+    "structural_formula": "(support_call(c) + support_reverse_call(c) + support_import_module(c) + support_same_owner(c) + support_same_file(c)) / 5",
+    "structural_neighborhood": "one hop from the top-K_seed Stage-1 seeds within the same RepoIndex",
+    "weights": "lambda_struct and lambda_role are intentionally unselected in Phase 7B"
+  },
+  "status": "design_frozen_unimplemented",
+  "tie_breaking": [
+    "final v1 score descending",
+    "frozen Hybrid Stage-1 rank ascending, with missing rank treated as infinity",
+    "candidate identity ascending"
+  ],
+  "true_call_semantics": {
+    "attribute_call": "self.foo() or module.foo() -> basename foo with optional qualifier",
+    "excluded": "arbitrary ast.Name and ast.Attribute occurrences outside ast.Call.func",
+    "metadata_policy": "v1-only sidecar relation data; frozen RepoContext-v0 metadata.calls is unchanged",
+    "name_call": "foo() -> basename foo",
+    "source": "ast.Call.func only"
+  }
+}
