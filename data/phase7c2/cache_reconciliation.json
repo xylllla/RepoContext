@@ -1,0 +1,308 @@
+{
+  "candidate_universe_changed": false,
+  "dense_or_hybrid_semantics_changed": false,
+  "final_dense_cache_audit": {
+    "fingerprint_mismatch_instance_ids": [],
+    "task_count": 30,
+    "valid_tasks": 30
+  },
+  "phase": "7C.2 pre-grid cache reconciliation",
+  "reconciled_task_count": 6,
+  "records": [
+    {
+      "candidate_count": 8300,
+      "candidate_universe_changed": false,
+      "dense_or_hybrid_semantics_changed": false,
+      "instance_id": "pylint-dev__pylint-6386",
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "newly_encoded_embedding_rows": 2,
+      "reason": "windows_git_symlink_fallback_candidate_identity",
+      "repo": "pylint-dev/pylint",
+      "reused_frozen_embedding_rows": 8298,
+      "source_cache_path": "data/cache/embeddings/91ea602846fe4b5692e9ab7fd91fa8ef0a3e3b7e66652c1697b47a26a8ef215d",
+      "source_candidate_fingerprint": "24d64fbf12519889a181823fcd487abd4ff217f3ec924c9f6c16b09ec37c0341",
+      "source_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "imports",
+          "import_block",
+          3,
+          3
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "func",
+          "function",
+          4,
+          6
+        ]
+      ],
+      "target_cache_path": "data/cache/embeddings/089a60cf28de2b903656d7ef912433a3155664fd7f55e9b93866bb37df384712",
+      "target_candidate_fingerprint": "d5d760254cb4e6a21baad40af7b447dc512126ca12d5f8bd227c84966c460578",
+      "target_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "",
+          "file",
+          1,
+          1
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "",
+          "file",
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "candidate_count": 8524,
+      "candidate_universe_changed": false,
+      "dense_or_hybrid_semantics_changed": false,
+      "instance_id": "pylint-dev__pylint-6528",
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "newly_encoded_embedding_rows": 2,
+      "reason": "windows_git_symlink_fallback_candidate_identity",
+      "repo": "pylint-dev/pylint",
+      "reused_frozen_embedding_rows": 8522,
+      "source_cache_path": "data/cache/embeddings/e6456434f510f3658340b8e25c83af8f05c180891c6cf5ffe4790d9a3adf519e",
+      "source_candidate_fingerprint": "6bc3b68b6b0cd77eb070900345c1c04be0207a522d62e9d57ef49575254945ea",
+      "source_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "imports",
+          "import_block",
+          3,
+          3
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "func",
+          "function",
+          4,
+          6
+        ]
+      ],
+      "target_cache_path": "data/cache/embeddings/75a6b4e3ff6750bfc49a941f0e070c09a1cf75ae12bd34ed812a13af20db0975",
+      "target_candidate_fingerprint": "3751d35f1e463f180f424ef871c24d11002a5db7874a2ac2045cd200161a8d05",
+      "target_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "",
+          "file",
+          1,
+          1
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "",
+          "file",
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "candidate_count": 9063,
+      "candidate_universe_changed": false,
+      "dense_or_hybrid_semantics_changed": false,
+      "instance_id": "pylint-dev__pylint-6903",
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "newly_encoded_embedding_rows": 2,
+      "reason": "windows_git_symlink_fallback_candidate_identity",
+      "repo": "pylint-dev/pylint",
+      "reused_frozen_embedding_rows": 9061,
+      "source_cache_path": "data/cache/embeddings/441739d3937ebb1b49a04858a6f10f0a8ab2a06312a396b211acc15e733c7661",
+      "source_candidate_fingerprint": "e17f8a706ea29b5ba2a03793a198bca82cdebc20f5a1df7e8966a0586b26efd0",
+      "source_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "imports",
+          "import_block",
+          3,
+          3
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "func",
+          "function",
+          4,
+          6
+        ]
+      ],
+      "target_cache_path": "data/cache/embeddings/a08a0fe1c1c949355f72754e500ff7e74c28f8c689a2a5cbf93526e6d3ffb168",
+      "target_candidate_fingerprint": "8568c0adaea90ada66c921a841541786ef48ab6b570512a64f29f40b25c5e794",
+      "target_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "",
+          "file",
+          1,
+          1
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "",
+          "file",
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "candidate_count": 9315,
+      "candidate_universe_changed": false,
+      "dense_or_hybrid_semantics_changed": false,
+      "instance_id": "pylint-dev__pylint-7080",
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "newly_encoded_embedding_rows": 2,
+      "reason": "windows_git_symlink_fallback_candidate_identity",
+      "repo": "pylint-dev/pylint",
+      "reused_frozen_embedding_rows": 9313,
+      "source_cache_path": "data/cache/embeddings/5463315a29db6b37e7db29e654633fe5b59282f56f578da1ace377b10be60638",
+      "source_candidate_fingerprint": "a2a737f4a2c76c4c48eede1e31d64ebd4fc3dd9ed19a409146178e48f3b28168",
+      "source_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "imports",
+          "import_block",
+          3,
+          3
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "func",
+          "function",
+          4,
+          6
+        ]
+      ],
+      "target_cache_path": "data/cache/embeddings/0bb90ed082bd62ff034b85972424522c48563991f97014ea48b223bd4f580111",
+      "target_candidate_fingerprint": "1a45801a88d42155f8d6c8e49629658ea74793f98dbf1bcb4142f9540494b877",
+      "target_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "",
+          "file",
+          1,
+          1
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "",
+          "file",
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "candidate_count": 9397,
+      "candidate_universe_changed": false,
+      "dense_or_hybrid_semantics_changed": false,
+      "instance_id": "pylint-dev__pylint-7277",
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "newly_encoded_embedding_rows": 2,
+      "reason": "windows_git_symlink_fallback_candidate_identity",
+      "repo": "pylint-dev/pylint",
+      "reused_frozen_embedding_rows": 9395,
+      "source_cache_path": "data/cache/embeddings/fde51e439356fdf5b169b49cc72209e68bc729cd9cb95ebffe80a12b990694c3",
+      "source_candidate_fingerprint": "ae0820eabf670ead7f6faa53430b098945773adf1f83257f153e44c6bbbfe6bd",
+      "source_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "imports",
+          "import_block",
+          3,
+          3
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "func",
+          "function",
+          4,
+          6
+        ]
+      ],
+      "target_cache_path": "data/cache/embeddings/045c917e3533c682c5ab6f54baa73acfb9c80b7148bc47e164023598230d1873",
+      "target_candidate_fingerprint": "eecec5309eacc1695add4ce3455cec8a70280c7c8176b6ca8b9882a92a17faf5",
+      "target_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "",
+          "file",
+          1,
+          1
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "",
+          "file",
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "candidate_count": 10238,
+      "candidate_universe_changed": false,
+      "dense_or_hybrid_semantics_changed": false,
+      "instance_id": "pylint-dev__pylint-8898",
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "newly_encoded_embedding_rows": 2,
+      "reason": "windows_git_symlink_fallback_candidate_identity",
+      "repo": "pylint-dev/pylint",
+      "reused_frozen_embedding_rows": 10236,
+      "source_cache_path": "data/cache/embeddings/c8739aa30330c939dc530e1dccc0fded969bc08bfdf3e5b590d4572166689ecc",
+      "source_candidate_fingerprint": "651552585584b16df82b6db30cd9e8c34273a105631b5492fe18b86faef0676a",
+      "source_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "imports",
+          "import_block",
+          3,
+          3
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "func",
+          "function",
+          4,
+          6
+        ]
+      ],
+      "target_cache_path": "data/cache/embeddings/5bb0f4a6453f7000bf83f0be3be2a3fdd77f3687b4cea7a9230102cc2d056275",
+      "target_candidate_fingerprint": "0d425b47bd13c29dde361cf55f96011dee3f6b01b3744943583014d60a432bf6",
+      "target_only_candidate_identities": [
+        [
+          "tests/functional/s/symlink/_binding/__init__.py",
+          "",
+          "file",
+          1,
+          1
+        ],
+        [
+          "tests/functional/s/symlink/_binding/symlink_module.py",
+          "",
+          "file",
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "retrieval_metrics_computed": false,
+  "source_phase7a_cache_audit": "data\\phase7a\\dense_cache_audit.json",
+  "source_phase7a_evidence_manifest_sha256": "005c11d7493fbfdd2bd40049363d2d7c6a31ea5da3a4f34c2722ea33720dc483",
+  "status": "PASS",
+  "test90_accessed": false,
+  "total_newly_encoded_embedding_rows": 12,
+  "total_reused_frozen_embedding_rows": 54825
+}

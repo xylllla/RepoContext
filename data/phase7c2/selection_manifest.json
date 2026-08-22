@@ -1,0 +1,379 @@
+{
+  "ablations_executed": false,
+  "configurations": [
+    {
+      "K_seed": 10,
+      "config_id": "G1",
+      "grid_order": 1,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.25,
+      "selection_key_values": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.6655555555555555,
+        "FileRecall@5": 0.7583333333333333,
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.4357142857142857,
+        "SymbolRecall@5": 0.6428571428571429
+      }
+    },
+    {
+      "K_seed": 10,
+      "config_id": "G2",
+      "grid_order": 2,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.25,
+      "selection_key_values": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.6799999999999999,
+        "FileRecall@5": 0.7833333333333333,
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.44206349206349205,
+        "SymbolRecall@5": 0.6666666666666666
+      }
+    },
+    {
+      "K_seed": 10,
+      "config_id": "G3",
+      "grid_order": 3,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.5,
+      "selection_key_values": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.6838888888888889,
+        "FileRecall@5": 0.7583333333333333,
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.43412698412698414,
+        "SymbolRecall@5": 0.6428571428571429
+      }
+    },
+    {
+      "K_seed": 10,
+      "config_id": "G4",
+      "grid_order": 4,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.5,
+      "selection_key_values": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.7022222222222222,
+        "FileRecall@5": 0.7833333333333333,
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.44603174603174606,
+        "SymbolRecall@5": 0.6666666666666666
+      }
+    },
+    {
+      "K_seed": 20,
+      "config_id": "G5",
+      "grid_order": 5,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.25,
+      "selection_key_values": {
+        "FileHit@5": 0.8,
+        "FileMRR@5": 0.6588888888888889,
+        "FileRecall@5": 0.725,
+        "SymbolHit@5": 0.6190476190476191,
+        "SymbolMRR@5": 0.4261904761904762,
+        "SymbolRecall@5": 0.5952380952380952
+      }
+    },
+    {
+      "K_seed": 20,
+      "config_id": "G6",
+      "grid_order": 6,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.25,
+      "selection_key_values": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.6799999999999999,
+        "FileRecall@5": 0.7833333333333333,
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.44206349206349205,
+        "SymbolRecall@5": 0.6666666666666666
+      }
+    },
+    {
+      "K_seed": 20,
+      "config_id": "G7",
+      "grid_order": 7,
+      "lambda_role": 0.1,
+      "lambda_struct": 0.5,
+      "selection_key_values": {
+        "FileHit@5": 0.8,
+        "FileMRR@5": 0.6977777777777778,
+        "FileRecall@5": 0.725,
+        "SymbolHit@5": 0.6190476190476191,
+        "SymbolMRR@5": 0.4603174603174603,
+        "SymbolRecall@5": 0.5952380952380952
+      }
+    },
+    {
+      "K_seed": 20,
+      "config_id": "G8",
+      "grid_order": 8,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.5,
+      "selection_key_values": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.7161111111111111,
+        "FileRecall@5": 0.7833333333333333,
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.4841269841269841,
+        "SymbolRecall@5": 0.6666666666666666
+      }
+    }
+  ],
+  "frozen_design_sha256": "5bd9aabeaf5afcf6085e6f2f84e5f7a3c9df3742d25ea4ec251929a74147ad21",
+  "frozen_spec_sha256": "3b6f637cebf9778df43c5a9639af8699a317d86c65ca7daa553cbc4581f65aaf",
+  "graph_audit": {
+    "matching_signature_count": 30,
+    "mismatches": [],
+    "records": [
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "2d11f2c19ed581a873c16f4219b2e59d24ba6d16be9ddf607661034711cebfae",
+        "instance_id": "psf__requests-1142",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "d9e9e87631c777f60522374460583fe3d5899590162571d19fc25dea520f7f58",
+        "instance_id": "pydata__xarray-2905",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "4b84e1b9e116d0f5d1d80b138130e9d71fc13839460a77cdef14910e3efcb258",
+        "instance_id": "pylint-dev__pylint-4551",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "32c9f444f02805cbafa135df9e73ce59c5723d1c26ff6d6db91a4604e422f0c2",
+        "instance_id": "psf__requests-1724",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "4b4a1adad9322fbc05d30282af84e9617b4beaecc7a1010cec214fbc640e5668",
+        "instance_id": "pydata__xarray-3095",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "9bea3e52b9b5b117e0c98aff2988e591fbd9875551dc7d173ae79496bd252aba",
+        "instance_id": "pylint-dev__pylint-4604",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "724b22ff9af6cb0a87eb90c2814e9de191b8c9d2320905fa4ad51a8ef566489c",
+        "instance_id": "psf__requests-1766",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "a7faadb05d172fe1661a9eb781ff62eab011259228656d6d59ad471b7faa1dd3",
+        "instance_id": "pydata__xarray-3151",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "70babcaba69718cf2e6776400877e79a77dfc25973585451556424bc8625c28b",
+        "instance_id": "pylint-dev__pylint-4661",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "e5191844fba090cbd9a5cc9e7de9e10c241b281c8ba6f7cc1377c8a49fdec344",
+        "instance_id": "psf__requests-1921",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "159fd9edba46d0a01cef618e02e7a7852e4d8aac77b49189a1c6dd0d54ca396c",
+        "instance_id": "pydata__xarray-3305",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "5d62a6d4aa578e538be7407caa64e9e33a9d046735ded176255efe0c3f5ca815",
+        "instance_id": "pylint-dev__pylint-4970",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "095cf49cc9b29f0d02652b07575c3b19ef3c9801e595c08f69996299932851cc",
+        "instance_id": "psf__requests-2317",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "92a0315a9e2e2aeefcd448fab9fd025ed3bac7b095f73f4c0ca4ed22d4dd4bb5",
+        "instance_id": "pydata__xarray-3677",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "e60c1154193a0186958ed453cae9e3fea1c7084fda597a199aebe1395ac58321",
+        "instance_id": "pylint-dev__pylint-6386",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "690d92ae823d746fdd7d05702061595be8db3d532e5e513fa0564d96059927ba",
+        "instance_id": "psf__requests-2931",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "1e2640f5a154b6b15ff04fda7f540975c5231f5471ce61b17948c645a4ae4883",
+        "instance_id": "pydata__xarray-3993",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "2689a67a90c384793d5373b50a141a0c5dc89688b135e68b7671ebc56ca5a0c7",
+        "instance_id": "pylint-dev__pylint-6528",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "6a4e365c59f5ae542a63eeb78e78de46bcd53de77c3d3940f79763da9001e1ae",
+        "instance_id": "psf__requests-5414",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "ac3f5ca7c7ef7a9184a92d2fedbaa5ac56768a8f37ec5a208875c84610b18717",
+        "instance_id": "pydata__xarray-4075",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "9b04d9e34ecdba38d2881f669931d75620ee9618b9a486d24ad8d0d8b57ee30f",
+        "instance_id": "pylint-dev__pylint-6903",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "ee0eaf82839cec49dd48aeaa1236593fecd7fda46ec273f48842c4fbe6fe5b2d",
+        "instance_id": "psf__requests-6028",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "b0d1371bb55a4ff619d770b04f51ff4b672829738bb5cbf1dfc062db3b05ee1b",
+        "instance_id": "pydata__xarray-4094",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "b135ee49e6d1390432a75aa08faa1feb52bd9aa5c631ecda21e7d5c7b3999125",
+        "instance_id": "pylint-dev__pylint-7080",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "14c3edd465a7926a64788c941448d0dcc12f380e5effe76ee86560e4901749ca",
+        "instance_id": "pydata__xarray-4356",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "be3434e2d6d5f8b244e4520fa8008dcc825ea0467e0ee71086b9a3287f2856bf",
+        "instance_id": "pylint-dev__pylint-7277",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "2dcba6b1fbb55b358827c532b85680b6bac7e18a095803e9e55f4cd46012835a",
+        "instance_id": "pydata__xarray-4629",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "39d5f247f7c88c85983391a7800de7c7dc932939d71572d691575a821446ae48",
+        "instance_id": "pylint-dev__pylint-8898",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "cb06507f7944142233ee8cba05fdf190015b8bd0799033ca9bae71b8e1042823",
+        "instance_id": "pydata__xarray-4687",
+        "matches_frozen_phase7c1": true
+      },
+      {
+        "graph_build_count": 1,
+        "graph_signature_sha256": "ea36c469c666e191482cb79a433dfd1e619795eea0b194b5463c24f564300259",
+        "instance_id": "pydata__xarray-4695",
+        "matches_frozen_phase7c1": true
+      }
+    ],
+    "status": "PASS",
+    "task_count": 30
+  },
+  "grid_modified_after_results": false,
+  "hybrid_reference_audit": {
+    "aggregate_metrics_match": true,
+    "metric_mismatch_instance_ids": [],
+    "ranking_mismatch_instance_ids": [],
+    "status": "PASS"
+  },
+  "phase": "7C.2",
+  "phase7a_evidence_manifest_sha256": "005c11d7493fbfdd2bd40049363d2d7c6a31ea5da3a4f34c2722ea33720dc483",
+  "phase7c1_graph_stats_sha256": "952e78fdbf4890a8f6410a5ff85c0838460251bfe29123ebbea18ab5ba9da7a8",
+  "pre_metric_implementation_commit": "6f6a5b2a946fc32e20cb08ef6031682ec3f72241",
+  "pre_metric_implementation_tag": "repocontext-v1-pre-metric",
+  "reproducibility": {
+    "graph_signature_reverified": true,
+    "non_selected_configuration_id": "G1",
+    "non_selected_repeat": {
+      "aggregate_metrics_identical": true,
+      "ordered_top_k_identity_mismatch_instance_ids": [],
+      "status": "PASS"
+    },
+    "selected_configuration_id": "G8",
+    "selected_configuration_unchanged": true,
+    "selected_repeat": {
+      "aggregate_metrics_identical": true,
+      "ordered_top_k_identity_mismatch_instance_ids": [],
+      "status": "PASS"
+    },
+    "stage_one_reused": true,
+    "status": "PASS"
+  },
+  "selected": {
+    "K_seed": 20,
+    "lambda_role": 0.2,
+    "lambda_struct": 0.5
+  },
+  "selected_configuration_id": "G8",
+  "selection_key_values": {
+    "FileHit@5": 0.8333333333333334,
+    "FileMRR@5": 0.7161111111111111,
+    "FileRecall@5": 0.7833333333333333,
+    "SymbolHit@5": 0.6666666666666666,
+    "SymbolMRR@5": 0.4841269841269841,
+    "SymbolRecall@5": 0.6666666666666666
+  },
+  "selection_status": "selected_by_frozen_protocol",
+  "stage_one_audit": {
+    "configuration_count": 8,
+    "graph_builds_per_task": 1,
+    "mismatches": [],
+    "stage_one_builds_per_task": 1,
+    "status": "PASS",
+    "task_count": 30
+  },
+  "test90_accessed": false,
+  "tie_breaking_path": [
+    {
+      "best_value": 0.7161111111111111,
+      "criterion": "FileMRR@5",
+      "metric_scope": "file",
+      "surviving_configuration_ids": [
+        "G8"
+      ]
+    }
+  ]
+}
