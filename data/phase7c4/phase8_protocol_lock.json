@@ -1,0 +1,55 @@
+{
+  "ablation_evidence": {
+    "preserved": true,
+    "rerun_for_model_selection_on_test": false,
+    "scope": "DEV30 ONLY"
+  },
+  "final_method": {
+    "configuration_id": "G8",
+    "method_id": "repocontext_v1",
+    "parameters": {
+      "K_seed": 20,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.5
+    },
+    "repocontext_v1_method_fingerprint_sha256": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+    "variant": "V1"
+  },
+  "frozen_reference_methods": [
+    {
+      "method_id": "random"
+    },
+    {
+      "method_id": "path"
+    },
+    {
+      "method_id": "bm25"
+    },
+    {
+      "method_id": "dense_coderank"
+    },
+    {
+      "method_id": "hybrid_rrf"
+    },
+    {
+      "evaluation_alias": "structure",
+      "method_id": "repocontext_v0"
+    },
+    {
+      "method_id": "repocontext_v1"
+    }
+  ],
+  "method_changes_after_observing_test": false,
+  "phase": "8",
+  "status": "locked_before_test_evaluation",
+  "test90_accessed": false,
+  "test_evaluation_campaign_count": 1,
+  "test_evaluation_count": "one_final_locked_evaluation_campaign",
+  "test_input": {
+    "contents_inspected_by_phase7c4": false,
+    "expected_task_count": 90,
+    "path": "data/dataset_v1/final/test.jsonl"
+  },
+  "test_results_used_for_tuning": false,
+  "tuning_on_test": false
+}

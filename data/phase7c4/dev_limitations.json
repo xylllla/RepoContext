@@ -1,0 +1,57 @@
+{
+  "limitations": [
+    {
+      "id": "L1",
+      "statement": "Dev contains 30 tasks.",
+      "value": 30
+    },
+    {
+      "id": "L2",
+      "statement": "Dev contains 3 repositories.",
+      "value": 3
+    },
+    {
+      "details": {
+        "K_seed": true,
+        "lambda_role": true,
+        "lambda_struct": true
+      },
+      "id": "L3",
+      "statement": "Selected G8 lies at the upper boundary of every preregistered parameter dimension."
+    },
+    {
+      "id": "L4",
+      "statement": "import_module is structurally dense but had zero observable effect on current Top-5 aggregate Dev metrics."
+    },
+    {
+      "details": {
+        "FileMRR@5": -0.002777777777777768,
+        "SymbolMRR@5": 0.002380952380952317,
+        "sign_convention": "Metric(V1) - Metric(V1-r)"
+      },
+      "id": "L5",
+      "statement": "same_file has a tiny mixed file/symbol MRR contribution."
+    },
+    {
+      "id": "L6",
+      "statement": "The static structural graph uses conservative one-hop resolution."
+    },
+    {
+      "details": {
+        "formal_structural_coverage": 1.0,
+        "gold_edit_file_intersection_count": 0,
+        "gold_edit_symbol_intersection_count": 0
+      },
+      "id": "L7",
+      "statement": "Some source files are not parseable by the runtime AST grammar, while Phase 7C.1 established 100% formal structural coverage and no Dev Gold intersection."
+    },
+    {
+      "id": "L8",
+      "statement": "Dev results cannot establish generalization."
+    }
+  ],
+  "method_changed_in_response": false,
+  "phase": "7C.4",
+  "scope": "DEV30 ONLY",
+  "test90_accessed": false
+}

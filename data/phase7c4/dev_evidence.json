@@ -1,0 +1,247 @@
+{
+  "complete_symbol_task_count": 21,
+  "dev_repository_count": 3,
+  "dev_task_count": 30,
+  "generalization_claim": false,
+  "methods": [
+    {
+      "file": {
+        "FileHit@5": 0.7333333333333333,
+        "FileMRR@5": 0.5772222222222222,
+        "FileRecall@5": 0.6916666666666667
+      },
+      "label": "Frozen Hybrid",
+      "symbol_complete": {
+        "SymbolHit@5": 0.5714285714285714,
+        "SymbolMRR@5": 0.4,
+        "SymbolRecall@5": 0.5714285714285714
+      },
+      "variant": "B0"
+    },
+    {
+      "file": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.6566666666666666,
+        "FileRecall@5": 0.7833333333333333
+      },
+      "label": "V1-A Role only",
+      "symbol_complete": {
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.44206349206349205,
+        "SymbolRecall@5": 0.6666666666666666
+      },
+      "variant": "V1-A"
+    },
+    {
+      "file": {
+        "FileHit@5": 0.7333333333333333,
+        "FileMRR@5": 0.6216666666666666,
+        "FileRecall@5": 0.6583333333333333
+      },
+      "label": "V1-B Structure only",
+      "symbol_complete": {
+        "SymbolHit@5": 0.6190476190476191,
+        "SymbolMRR@5": 0.44761904761904764,
+        "SymbolRecall@5": 0.5952380952380952
+      },
+      "variant": "V1-B"
+    },
+    {
+      "file": {
+        "FileHit@5": 0.8333333333333334,
+        "FileMRR@5": 0.7161111111111111,
+        "FileRecall@5": 0.7833333333333333
+      },
+      "label": "Selected V1",
+      "symbol_complete": {
+        "SymbolHit@5": 0.6666666666666666,
+        "SymbolMRR@5": 0.4841269841269841,
+        "SymbolRecall@5": 0.6666666666666666
+      },
+      "variant": "V1"
+    }
+  ],
+  "metric_recomputation_performed": false,
+  "metric_source": "frozen_phase7c3_aggregate_results",
+  "phase": "7C.4",
+  "relation_contribution_sign_convention": "Metric(V1) - Metric(V1-r)",
+  "relation_contributions": [
+    {
+      "ablated_variant": "V1-call",
+      "contribution": {
+        "file": {
+          "FileHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "FileMRR@5": {
+            "direction": "positive",
+            "value": 0.028888888888888853
+          },
+          "FileRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        },
+        "symbol_complete": {
+          "SymbolHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "SymbolMRR@5": {
+            "direction": "positive",
+            "value": 0.026190476190476097
+          },
+          "SymbolRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        }
+      },
+      "full_variant": "V1",
+      "relation": "call"
+    },
+    {
+      "ablated_variant": "V1-reverse-call",
+      "contribution": {
+        "file": {
+          "FileHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "FileMRR@5": {
+            "direction": "positive",
+            "value": 0.016111111111111187
+          },
+          "FileRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        },
+        "symbol_complete": {
+          "SymbolHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "SymbolMRR@5": {
+            "direction": "positive",
+            "value": 0.0357142857142857
+          },
+          "SymbolRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        }
+      },
+      "full_variant": "V1",
+      "relation": "reverse_call"
+    },
+    {
+      "ablated_variant": "V1-import",
+      "contribution": {
+        "file": {
+          "FileHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "FileMRR@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "FileRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        },
+        "symbol_complete": {
+          "SymbolHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "SymbolMRR@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "SymbolRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        }
+      },
+      "full_variant": "V1",
+      "relation": "import_module"
+    },
+    {
+      "ablated_variant": "V1-owner",
+      "contribution": {
+        "file": {
+          "FileHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "FileMRR@5": {
+            "direction": "positive",
+            "value": 0.01666666666666672
+          },
+          "FileRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        },
+        "symbol_complete": {
+          "SymbolHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "SymbolMRR@5": {
+            "direction": "positive",
+            "value": 0.002380952380952317
+          },
+          "SymbolRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        }
+      },
+      "full_variant": "V1",
+      "relation": "same_owner"
+    },
+    {
+      "ablated_variant": "V1-same-file",
+      "contribution": {
+        "file": {
+          "FileHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "FileMRR@5": {
+            "direction": "negative",
+            "value": -0.002777777777777768
+          },
+          "FileRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        },
+        "symbol_complete": {
+          "SymbolHit@5": {
+            "direction": "zero",
+            "value": 0.0
+          },
+          "SymbolMRR@5": {
+            "direction": "positive",
+            "value": 0.002380952380952317
+          },
+          "SymbolRecall@5": {
+            "direction": "zero",
+            "value": 0.0
+          }
+        }
+      },
+      "full_variant": "V1",
+      "relation": "same_file"
+    }
+  ],
+  "scope": "DEV30 ONLY",
+  "test90_accessed": false
+}

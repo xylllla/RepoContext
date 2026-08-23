@@ -1,0 +1,30 @@
+{
+  "decision": "freeze_repocontext_v1",
+  "dev_evidence_reference": "data/phase7c4/dev_evidence.json",
+  "dev_evidence_scope": "DEV30 ONLY",
+  "evidence_scope": "DEV30 ONLY",
+  "methodological_decision_not_test_result": true,
+  "phase": "7C.4",
+  "reasoning": [
+    "V1 outperformed frozen Hybrid on primary Dev metrics.",
+    "Role-only produced positive Dev evidence.",
+    "Structure-only produced positive MRR and Symbol evidence.",
+    "Full Role+Structure produced the strongest overall result.",
+    "call, reverse_call, and same_owner had positive MRR contributions.",
+    "import_module was neutral on reported Top-5 aggregate Dev metrics.",
+    "same_file had a tiny mixed file/symbol MRR effect.",
+    "No ablation exposed a sufficiently large and coherent defect to justify a Dev-driven redesign.",
+    "Further redesign on Dev30 would increase overfitting risk."
+  ],
+  "repocontext_v1_method_fingerprint_sha256": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+  "route": "A",
+  "selected_configuration_id": "G8",
+  "selected_parameters": {
+    "K_seed": 20,
+    "lambda_role": 0.2,
+    "lambda_struct": 0.5
+  },
+  "status": "final_method_decision_recorded",
+  "test90_accessed": false,
+  "v2_initiated": false
+}

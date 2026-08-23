@@ -1,0 +1,210 @@
+{
+  "final_method_semantic_configuration": {
+    "candidate_universe": {
+      "definition": "unchanged EvaluationCase RepoIndex; role and structure never remove candidates",
+      "status": "unchanged_from_frozen_phase7b_spec"
+    },
+    "full_v1": true,
+    "method_id": "repocontext_v1",
+    "stage_1": {
+      "bm25": {
+        "version": "frozen_v1"
+      },
+      "dense": {
+        "model_id": "nomic-ai/CodeRankEmbed",
+        "revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1"
+      },
+      "method": "frozen_hybrid_rrf",
+      "rrf": {
+        "k": 60,
+        "source_depth": 100
+      }
+    },
+    "stage_2": {
+      "call_import_resolver": {
+        "ambiguous_or_unresolved": "no edge",
+        "call_priority": [
+          "unique matching direct formal method under same owner",
+          "unique matching formal candidate in same file",
+          "unique matching formal candidate in a deterministically resolved repository-local imported module"
+        ],
+        "gold_dependent_resolution": false,
+        "import_module": "deterministic repository-local Python modules/packages only",
+        "repository_global_basename_fallback": false,
+        "reverse_call": "exact inversion of accepted call edges",
+        "status": "unchanged_from_frozen_phase7b_spec"
+      },
+      "configuration_id": "G8",
+      "disabled_relations": [],
+      "fixed_structural_denominator": 5,
+      "parameters": {
+        "K_seed": 20,
+        "lambda_role": 0.2,
+        "lambda_struct": 0.5
+      },
+      "propagation": {
+        "degree_normalized": true,
+        "gold_used": false,
+        "hop_count": 1,
+        "per_relation_support_clipped_to_unit_interval": true,
+        "recursive": false,
+        "sources": "top K_seed candidates in frozen Hybrid ranking",
+        "status": "unchanged_from_frozen_phase7b_spec"
+      },
+      "relations": [
+        "call",
+        "reverse_call",
+        "import_module",
+        "same_owner",
+        "same_file"
+      ],
+      "role_gating": {
+        "active": "seed_norm(c) > 0 or structural_support(c) > 0",
+        "filtering": false,
+        "inactive_role_contribution": 0,
+        "status": "unchanged_from_frozen_phase7b_spec"
+      },
+      "role_signal": {
+        "implementation": 1,
+        "other/support": 0,
+        "test": -1
+      },
+      "score": "seed_norm(c) + lambda_struct * structural_support(c) + lambda_role * role_signal(c) * active(c)",
+      "structural_support": "sum of call, reverse_call, import_module, same_owner, and same_file support divided by fixed denominator 5"
+    },
+    "tie_breaking": {
+      "order": [
+        "final v1 score descending",
+        "frozen Hybrid Stage-1 rank ascending, with missing rank treated as infinity",
+        "candidate identity ascending"
+      ],
+      "status": "unchanged_from_frozen_phase7b_spec"
+    },
+    "variant": "V1"
+  },
+  "fingerprint_inputs": {
+    "final_method_semantic_configuration": {
+      "candidate_universe": {
+        "definition": "unchanged EvaluationCase RepoIndex; role and structure never remove candidates",
+        "status": "unchanged_from_frozen_phase7b_spec"
+      },
+      "full_v1": true,
+      "method_id": "repocontext_v1",
+      "stage_1": {
+        "bm25": {
+          "version": "frozen_v1"
+        },
+        "dense": {
+          "model_id": "nomic-ai/CodeRankEmbed",
+          "revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1"
+        },
+        "method": "frozen_hybrid_rrf",
+        "rrf": {
+          "k": 60,
+          "source_depth": 100
+        }
+      },
+      "stage_2": {
+        "call_import_resolver": {
+          "ambiguous_or_unresolved": "no edge",
+          "call_priority": [
+            "unique matching direct formal method under same owner",
+            "unique matching formal candidate in same file",
+            "unique matching formal candidate in a deterministically resolved repository-local imported module"
+          ],
+          "gold_dependent_resolution": false,
+          "import_module": "deterministic repository-local Python modules/packages only",
+          "repository_global_basename_fallback": false,
+          "reverse_call": "exact inversion of accepted call edges",
+          "status": "unchanged_from_frozen_phase7b_spec"
+        },
+        "configuration_id": "G8",
+        "disabled_relations": [],
+        "fixed_structural_denominator": 5,
+        "parameters": {
+          "K_seed": 20,
+          "lambda_role": 0.2,
+          "lambda_struct": 0.5
+        },
+        "propagation": {
+          "degree_normalized": true,
+          "gold_used": false,
+          "hop_count": 1,
+          "per_relation_support_clipped_to_unit_interval": true,
+          "recursive": false,
+          "sources": "top K_seed candidates in frozen Hybrid ranking",
+          "status": "unchanged_from_frozen_phase7b_spec"
+        },
+        "relations": [
+          "call",
+          "reverse_call",
+          "import_module",
+          "same_owner",
+          "same_file"
+        ],
+        "role_gating": {
+          "active": "seed_norm(c) > 0 or structural_support(c) > 0",
+          "filtering": false,
+          "inactive_role_contribution": 0,
+          "status": "unchanged_from_frozen_phase7b_spec"
+        },
+        "role_signal": {
+          "implementation": 1,
+          "other/support": 0,
+          "test": -1
+        },
+        "score": "seed_norm(c) + lambda_struct * structural_support(c) + lambda_role * role_signal(c) * active(c)",
+        "structural_support": "sum of call, reverse_call, import_module, same_owner, and same_file support divided by fixed denominator 5"
+      },
+      "tie_breaking": {
+        "order": [
+          "final v1 score descending",
+          "frozen Hybrid Stage-1 rank ascending, with missing rank treated as infinity",
+          "candidate identity ascending"
+        ],
+        "status": "unchanged_from_frozen_phase7b_spec"
+      },
+      "variant": "V1"
+    },
+    "fingerprint_schema": "repocontext_v1_semantic_fingerprint_v1",
+    "frozen_input_sha256": {
+      "phase7b_design": "5bd9aabeaf5afcf6085e6f2f84e5f7a3c9df3742d25ea4ec251929a74147ad21",
+      "phase7b_spec": "3b6f637cebf9778df43c5a9639af8699a317d86c65ca7daa553cbc4581f65aaf",
+      "phase7c2_selection_manifest": "840be6d885cac261b3615cc6f6384da5bce49185b1206c81aae6005b1d02f93f",
+      "phase7c3_ablation_manifest": "1efd7cbf344c1361902e930b2c25cda5caf4384b10517bfc6124f22fc38664ca"
+    }
+  },
+  "frozen_evidence": {
+    "phase7a_evidence_manifest": {
+      "path": "data/phase7b/phase7a_evidence_manifest.json",
+      "sha256": "005c11d7493fbfdd2bd40049363d2d7c6a31ea5da3a4f34c2722ea33720dc483"
+    },
+    "phase7b_design": {
+      "path": "data/phase7b/repocontext_v1_design.md",
+      "sha256": "5bd9aabeaf5afcf6085e6f2f84e5f7a3c9df3742d25ea4ec251929a74147ad21"
+    },
+    "phase7b_spec": {
+      "path": "data/phase7b/repocontext_v1_spec.json",
+      "sha256": "3b6f637cebf9778df43c5a9639af8699a317d86c65ca7daa553cbc4581f65aaf"
+    },
+    "phase7c1_graph_stats": {
+      "path": "data/phase7c1/graph_stats.jsonl",
+      "sha256": "952e78fdbf4890a8f6410a5ff85c0838460251bfe29123ebbea18ab5ba9da7a8"
+    },
+    "phase7c2_selection_manifest": {
+      "path": "data/phase7c2/selection_manifest.json",
+      "sha256": "840be6d885cac261b3615cc6f6384da5bce49185b1206c81aae6005b1d02f93f"
+    },
+    "phase7c3_ablation_manifest": {
+      "path": "data/phase7c3/ablation_manifest.json",
+      "sha256": "1efd7cbf344c1361902e930b2c25cda5caf4384b10517bfc6124f22fc38664ca"
+    }
+  },
+  "method_id": "repocontext_v1",
+  "phase": "7C.4",
+  "repocontext_v1_method_fingerprint_sha256": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+  "selected_configuration_id": "G8",
+  "status": "repocontext_v1_final_method_frozen",
+  "test90_accessed": false,
+  "v2_initiated": false
+}
