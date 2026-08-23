@@ -1,0 +1,1345 @@
+{
+  "affected_cross_platform_instance_ids": [],
+  "cache_written": false,
+  "classification_counts": {
+    "A_ORDINARY_MISSING_CACHE": 83
+  },
+  "classification_definitions": {
+    "A": "ordinary missing cache",
+    "B": "audited cross-platform symlink representation mismatch",
+    "C": "true unexplained candidate fingerprint or cache mismatch"
+  },
+  "encoding_performed": false,
+  "phase": "8A",
+  "records": [
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "ed810453e46f3a214cf662e5cdf811763fdea052fa89adb120dee9a004ee88c7",
+      "instance_id": "matplotlib__matplotlib-13989",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10189,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "4ad434f6977add13a247f429896c22ab9fecf8883b088489edf7c2dd0bc69735",
+      "instance_id": "sympy__sympy-11618",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 22429,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "bd45257fa367a91e159ef9f2c7374b31f56d39f221848378949e58d65bcce98c",
+      "instance_id": "astropy__astropy-13033",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17609,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "dcb3cde262d400099106f0b0b45d37265fd033c06fd5c8e8f39952447c0ea796",
+      "instance_id": "django__django-10554",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31219,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "476867592883f1b87290a55f3cb8f502d903a37c750dcf71b00409422d540b24",
+      "instance_id": "matplotlib__matplotlib-14623",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10192,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "538668d2decf2e3860a35150fc56ad61f73fbf1505cc68d44c9f355b7bcca195",
+      "instance_id": "mwaskom__seaborn-3187",
+      "invalid_reason": null,
+      "repo": "mwaskom/seaborn",
+      "rows_requiring_new_encoding": 2698,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "5e8188f77c047cc3ae29e29b2ea6446469be4be7979b4e7482372aaa48166c24",
+      "instance_id": "pytest-dev__pytest-10081",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4928,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "ac5c9e60c24f59e1aabe8dd8f2595ea771287f987d5ce08de840147931d3ab31",
+      "instance_id": "scikit-learn__scikit-learn-10844",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 7488,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "3f4588c00953fcddc4a3040b11931a712f984337e7fa5b9ffe1c6f507adcb61e",
+      "instance_id": "sphinx-doc__sphinx-10435",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 7305,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "60005c46dffad5995c29eb5850a914c6e4a4737f5aa723c4147dca2641cc6bb2",
+      "instance_id": "sympy__sympy-12096",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 22697,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "65d16e944ed6738a88ea4450657d72b156cdbde1fb3ab22280495b8532a171a0",
+      "instance_id": "astropy__astropy-13236",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17728,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "9754c3e2afecb622f3eb1a9138559d6e65bcdb77212a0db794b8d7d74493fd14",
+      "instance_id": "django__django-10880",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 30908,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "d78eec32d6ac7e14dad71787d2a42aa00dfab9e9a5530d285048c5846a448ed3",
+      "instance_id": "matplotlib__matplotlib-20488",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10354,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "9eabcbc99a761f90335ed8bacc4463bbe651193b6b0e0c32e8489cca6faac5b0",
+      "instance_id": "pytest-dev__pytest-10356",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4950,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "a0d3c3b03283904a29927c9bc83f893f927d867a6faeaf52adb7b9fbb8d941b9",
+      "instance_id": "scikit-learn__scikit-learn-10908",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 7488,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "7ef90f4f71a933fa4f9ffb29de856a51899880d27a44aaea0db19457a82d5c59",
+      "instance_id": "sphinx-doc__sphinx-10449",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 7304,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "151bd864bf07deb5a9ed774625f90ffd34305f81d977a0baaabf621dc2105b25",
+      "instance_id": "sympy__sympy-12419",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 22917,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "0340fb9d41f671384687fba64d0ab03d6c7c1ebd07083ede1bca212080131424",
+      "instance_id": "astropy__astropy-13398",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17786,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "a609a4bb1784df4177945a90c35dfe57e2c7af93d0bd8906bb9f379d159333f9",
+      "instance_id": "django__django-10914",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 30871,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "59d4d9ac052d0927cd12d8543daaa8209bb8f7f714870f4a1e42dd2ad23624e6",
+      "instance_id": "matplotlib__matplotlib-20676",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10354,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "74f22d351f18b1fda8d75e9d7f059dc834343ab0dd7e2c0937db3e1a0a3af88e",
+      "instance_id": "pytest-dev__pytest-5262",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4001,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "995ab1be073e436a06c6c52b5f55a135d786bb9778320548f5a649c9f6487575",
+      "instance_id": "scikit-learn__scikit-learn-11310",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 7650,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "099ef2d5d0717358f2ee8c7ea30676dbdc22e523a02a98b5c36b8e5600f97fb9",
+      "instance_id": "sphinx-doc__sphinx-10466",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 7309,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "fb77ea0e1dcda02bc4817297b2f5ca214d74dbe47f04a2f10c2a0858c931dffb",
+      "instance_id": "sympy__sympy-12481",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 22923,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "a8b95a001f74ea0b8c4a153a9f9e8ed5e80b02506bb27b2094d094217ce3f760",
+      "instance_id": "astropy__astropy-13453",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17780,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "5e4199128af4e103062ef3e312d9727d8dcaef1458c72612e18f96a58a9ecf66",
+      "instance_id": "django__django-10973",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 30879,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "4c016825edad5f4f9076d1c2743642b7fb41b15095ff981cb976665d80b78dce",
+      "instance_id": "matplotlib__matplotlib-20826",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10408,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "f7f18dbd03ddfcf47e3948fa49e2632369c701f3c4189a9da6bc8da673e9b97c",
+      "instance_id": "pytest-dev__pytest-5631",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4053,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "d69c124b326df2dc1bd25dbbaee641a56045a96999f22463618b4520322805bf",
+      "instance_id": "scikit-learn__scikit-learn-11578",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 7421,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "6afc2c86b19f3f2bd2b249d8f12ccc0f749b14120de790dd8b0fa0c2a5c3becb",
+      "instance_id": "sphinx-doc__sphinx-10614",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 7336,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "6b6a4c386eb695d35fe59528573c035ae572218a03440c07bdb5d3123cbf8c25",
+      "instance_id": "sympy__sympy-12489",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 23065,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "b6ec8552b966475aab8c7b3a5bff34404fd87ffc3e917100c7a7478ed8abc17a",
+      "instance_id": "astropy__astropy-13579",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17801,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "84114ad1161dd7c468286b86c9ae74f7f92826bbe149f468d7938554df68635a",
+      "instance_id": "django__django-10999",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 30897,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "04c0ddbebc13fdf8ac438c593120d33b2caad22fd8287e8dcc6c0b661ed908b0",
+      "instance_id": "matplotlib__matplotlib-20859",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10436,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "acd42371586b83efba2c3dad4c15119e840bd1d7208a8f3af8b9e7d4f1be28ff",
+      "instance_id": "pytest-dev__pytest-5787",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4086,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "093cd302817a6593cc695f4b22f6b4e68ed4fc16c3c15dafb6c20dff4b4d236e",
+      "instance_id": "scikit-learn__scikit-learn-12585",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 8005,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "d508f90105cac1ef7e46ea64a99ad4fb0bcd61ccad658d37e4ffc2ec13ed663b",
+      "instance_id": "sphinx-doc__sphinx-10673",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 7351,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "4ef8bab22bd2f0a747c671c829fe9421a2869e834d51a546b71c27c3494e5742",
+      "instance_id": "sympy__sympy-13031",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 23312,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "a9d57e25cfe3b734b92ac2539ec902203156acaf51f5b38c5ac9ec001e95da9e",
+      "instance_id": "astropy__astropy-13977",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17959,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "af9baf2918b550b7143b1696003e7e54f9465ed713d340fb9faf0629989706d7",
+      "instance_id": "django__django-11066",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31191,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "350a793fbf87dd8a4ffc558babd528d2e9ef6dc4009d397998399e178319e849",
+      "instance_id": "matplotlib__matplotlib-21568",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10677,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "2f73714db078a864ccd881db59a1b338bf5ff3da4c5cb17ad01b4d92ede056e3",
+      "instance_id": "pytest-dev__pytest-5809",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4045,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "96497ae6851fa99ef7450cc16c8ab343d6ab524540ac16ddb10a46e6e406525b",
+      "instance_id": "scikit-learn__scikit-learn-12682",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 7947,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "4405bb90cb61a467892df1ecb0e9492e684a559f47683695f810de93e9201790",
+      "instance_id": "sphinx-doc__sphinx-11445",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 7225,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "86fd4e55d6369012dfd61ffb6d4e94aa0901fd174ce3d8d2a2b7c03cb76a3a96",
+      "instance_id": "sympy__sympy-13091",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 23512,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "8a0a03c384627a04c7ff11cdcbdc02d221eef322a76b4f8fd2e541a714337fa4",
+      "instance_id": "astropy__astropy-14096",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17959,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "b701af7de66ff7e5fa4b7ef81c5d5de4da611d5158a059bc53e144816255cedc",
+      "instance_id": "django__django-11087",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31059,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "cda281951b72ae748ed8c7949d1e7eb0e0efebbab931e00f093faeb0fb3d4b3f",
+      "instance_id": "matplotlib__matplotlib-22719",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10779,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "ad18ae6991e42a6f7fcd91f5738879b9b3afc9d14c7dd03db525336cff300578",
+      "instance_id": "pytest-dev__pytest-5840",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4086,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "2dcee2799b0119ee79f610903597f17bdc4fed405607091a2b5c7c7f6fdd451c",
+      "instance_id": "scikit-learn__scikit-learn-12973",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 8033,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "a0cf123dac64e90d7473b5c68bf6ee19e74deee097d9cce72e9f534a18f844db",
+      "instance_id": "sphinx-doc__sphinx-11510",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 7379,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "bcfd71b328218354af1db40e710c9048e0b8cbaf7fcbf34cec096b1d87cc257a",
+      "instance_id": "sympy__sympy-13372",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 24701,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "77d82f6d7cfeb0fa3e0218834c6c85085a99bd11491c95f4124bc8bf73d0082f",
+      "instance_id": "astropy__astropy-14182",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 17967,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "817dd1f31e277ad124bf15293b923115fd9a75f1a2b3f3cb8a5c6100d5cd6c42",
+      "instance_id": "django__django-11095",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31057,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "44314246e11da6c9b08a8042039a1494baafb444066ae6227b60f9a20561ff5a",
+      "instance_id": "matplotlib__matplotlib-22865",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10812,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "7158279d3588f1941d7fe1379e792f8748e572e747bc29037389c0b2b0781235",
+      "instance_id": "pytest-dev__pytest-6197",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4111,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "09485285637ab89ca0f8760c2733e1ac753212abd2c3fa322f6d66a19f987f55",
+      "instance_id": "scikit-learn__scikit-learn-13124",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 8071,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "349ccc4b2b24cd727667c5b885050277cfdab1a3eaf371566d181cabffc5b63e",
+      "instance_id": "sphinx-doc__sphinx-7440",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 6461,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "de5d3d1fec6c8c849e0745d6149d5247c329b6625c54a9f99301dd552db87fac",
+      "instance_id": "sympy__sympy-13480",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 24763,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "552ea3042c1b9604ca37b0f2188f9285919833e6a172c826569b6be44bb642dc",
+      "instance_id": "astropy__astropy-14309",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 18086,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "2401b0837ace8167f4ae8aa526cc98685d32f9d53af28c785543d3e558b6097f",
+      "instance_id": "django__django-11099",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31020,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "45dca3d2870321aaf8e2250da1970a0067bbd62b380994caedee41761bb9983e",
+      "instance_id": "matplotlib__matplotlib-22871",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10816,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "b127ecb91b5aacba936b9813b6c8bd65a2d99bf5e4bce8f4d13bd6112d7ad22a",
+      "instance_id": "pytest-dev__pytest-6202",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4110,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "48f32b242caab25cbee6431bbc6b8a7249a3ceaf174c54ce838589bffd60faa6",
+      "instance_id": "scikit-learn__scikit-learn-13135",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 8075,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "ad07deb5d3cc104fd5fedeecace34f875502f1ba1ccda3074dc920515030bd26",
+      "instance_id": "sphinx-doc__sphinx-7454",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 6462,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "c41286ee132c379fa4154eae37e1454ed4a6ce9003dd5308149bd8a9cbcb1740",
+      "instance_id": "sympy__sympy-13551",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 24791,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "08d21af21400ba9681c5b95ee76d49ccd40bce9d6c47fdf5d5052f74f612fe51",
+      "instance_id": "astropy__astropy-14365",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 18227,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "fafb9d56b37cb11e70ed0fe35b6fd099a318642474feadbd234a5177517b756a",
+      "instance_id": "django__django-11119",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31025,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "d69cffe592b52e45b350d4eb5548a0cf622e12a65cdd1c27337464d57f7e36ac",
+      "instance_id": "matplotlib__matplotlib-23299",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10869,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "e13c7c4caedffb5d2fec31a159cd7016d1cf07f3d9e95ba7dc2ccf4df7335b60",
+      "instance_id": "pytest-dev__pytest-7205",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4349,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "d58f8f22f967b113ab17f7d30d87312300360bb2256ae1100f7bc5f833c8ba05",
+      "instance_id": "scikit-learn__scikit-learn-13142",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 8074,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "b65763fb69ee19cb193d1188fbd3bbb942119817451732851255f227a35399f4",
+      "instance_id": "sphinx-doc__sphinx-7462",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 6462,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "3bea6fe8581505be37bc88cccf06a7cacb26956677c58967dba04426ea7cca4c",
+      "instance_id": "sympy__sympy-13615",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 24866,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "bc1b8ffec5dbcb8554e582fa54dcb65b5b96a27732acfd243e51036fde3cfc53",
+      "instance_id": "astropy__astropy-14369",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 18105,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "d594311f79ebf5535719d2639a7c45ee681de03ea8310ef05c9d4301d18dd224",
+      "instance_id": "django__django-11133",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31037,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "83627dc3fefaae745038fc2e1cf9b4c08b013a914da36236c8fd75572fa86cb3",
+      "instance_id": "matplotlib__matplotlib-23314",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10847,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "1a9f5c86c09d1c39fe165702f8415e5d5b18451818f2577843eff713632745c7",
+      "instance_id": "pytest-dev__pytest-7236",
+      "invalid_reason": null,
+      "repo": "pytest-dev/pytest",
+      "rows_requiring_new_encoding": 4365,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "66847c8ae2cba0cf7847e5086ed3d25bc897fb29edbd99275c2a0c8eb388c470",
+      "instance_id": "scikit-learn__scikit-learn-13328",
+      "invalid_reason": null,
+      "repo": "scikit-learn/scikit-learn",
+      "rows_requiring_new_encoding": 8315,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "03fe72230bdb1cc711a4ac018c466b42bdc8d3cc561f99b60b36f205869af311",
+      "instance_id": "sphinx-doc__sphinx-7590",
+      "invalid_reason": null,
+      "repo": "sphinx-doc/sphinx",
+      "rows_requiring_new_encoding": 6539,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "3ebc4af568bab696a84307554a0b1619f0c41b96b4e45868949e6611c31e8c68",
+      "instance_id": "sympy__sympy-13647",
+      "invalid_reason": null,
+      "repo": "sympy/sympy",
+      "rows_requiring_new_encoding": 24876,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "63b026a7fe9486bcd915a911e45d92f80c850bd16328f06ea252d05327d3b8c2",
+      "instance_id": "astropy__astropy-14508",
+      "invalid_reason": null,
+      "repo": "astropy/astropy",
+      "rows_requiring_new_encoding": 18182,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "e1a6b24da18876333f0ba2df97c3ea49201d8fdf114d81389e772981bd4beb75",
+      "instance_id": "django__django-11138",
+      "invalid_reason": null,
+      "repo": "django/django",
+      "rows_requiring_new_encoding": 31053,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    },
+    {
+      "audited_symlink_fallback_shape": false,
+      "changed_candidate_identities": {
+        "current_only": [],
+        "source_only": []
+      },
+      "classification": "A_ORDINARY_MISSING_CACHE",
+      "current_candidate_fingerprint": "54845c32a6a91d8f91bc6dc99fdf4176cf89685444b6849499977bb9256522b8",
+      "instance_id": "matplotlib__matplotlib-23412",
+      "invalid_reason": null,
+      "repo": "matplotlib/matplotlib",
+      "rows_requiring_new_encoding": 10871,
+      "rows_reusable_from_compatible_cache": 0,
+      "source_cache_path": null,
+      "source_candidate_fingerprint": null
+    }
+  ],
+  "unexplained_mismatch_instance_ids": []
+}

@@ -1,0 +1,66 @@
+{
+  "candidate_text_length_chars": {
+    "count": 1294020,
+    "max": 1113627,
+    "mean": 896.1276556776556,
+    "median": 336.0,
+    "min": 0,
+    "p95": 2784.0
+  },
+  "cuda_available": false,
+  "embedding_dimension": 768,
+  "embedding_dtype": "float32",
+  "encoding_performed": false,
+  "missing_task_count": 83,
+  "per_repository": {
+    "astropy/astropy": {
+      "missing_task_count": 12,
+      "rows_reusable": 0,
+      "rows_to_encode": 215189
+    },
+    "django/django": {
+      "missing_task_count": 12,
+      "rows_reusable": 0,
+      "rows_to_encode": 372216
+    },
+    "matplotlib/matplotlib": {
+      "missing_task_count": 13,
+      "rows_reusable": 0,
+      "rows_to_encode": 137604
+    },
+    "mwaskom/seaborn": {
+      "missing_task_count": 1,
+      "rows_reusable": 0,
+      "rows_to_encode": 2698
+    },
+    "pytest-dev/pytest": {
+      "missing_task_count": 11,
+      "rows_reusable": 0,
+      "rows_to_encode": 47084
+    },
+    "scikit-learn/scikit-learn": {
+      "missing_task_count": 11,
+      "rows_reusable": 0,
+      "rows_to_encode": 86567
+    },
+    "sphinx-doc/sphinx": {
+      "missing_task_count": 11,
+      "rows_reusable": 0,
+      "rows_to_encode": 77133
+    },
+    "sympy/sympy": {
+      "missing_task_count": 12,
+      "rows_reusable": 0,
+      "rows_to_encode": 284852
+    }
+  },
+  "phase": "8A",
+  "raw_embedding_bytes": 3758109696,
+  "raw_embedding_gib": 3.5000123977661133,
+  "rows_requiring_new_encoding": 1223343,
+  "rows_reusable_from_compatible_frozen_cache": 0,
+  "token_count_available_without_model_loading": false,
+  "token_truncation_risk": "not quantified without loading the frozen tokenizer",
+  "total_missing_candidate_rows": 1223343,
+  "wall_clock_duration_estimated": false
+}

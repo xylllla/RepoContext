@@ -1,0 +1,205 @@
+{
+  "ablation_executed": false,
+  "campaign": "locked_test90_final_evaluation",
+  "candidate_summary": {
+    "by_repository": {
+      "astropy/astropy": {
+        "max_candidate_count": 18227,
+        "mean_candidate_count": 17906.76923076923,
+        "task_count": 13,
+        "total_candidate_count": 232788
+      },
+      "django/django": {
+        "max_candidate_count": 31219,
+        "mean_candidate_count": 30926.615384615383,
+        "task_count": 13,
+        "total_candidate_count": 402046
+      },
+      "matplotlib/matplotlib": {
+        "max_candidate_count": 10871,
+        "mean_candidate_count": 10584.923076923076,
+        "task_count": 13,
+        "total_candidate_count": 137604
+      },
+      "mwaskom/seaborn": {
+        "max_candidate_count": 2698,
+        "mean_candidate_count": 2670.5,
+        "task_count": 2,
+        "total_candidate_count": 5341
+      },
+      "pallets/flask": {
+        "max_candidate_count": 967,
+        "mean_candidate_count": 967.0,
+        "task_count": 1,
+        "total_candidate_count": 967
+      },
+      "pytest-dev/pytest": {
+        "max_candidate_count": 4950,
+        "mean_candidate_count": 4334.333333333333,
+        "task_count": 12,
+        "total_candidate_count": 52012
+      },
+      "scikit-learn/scikit-learn": {
+        "max_candidate_count": 8315,
+        "mean_candidate_count": 7831.666666666667,
+        "task_count": 12,
+        "total_candidate_count": 93980
+      },
+      "sphinx-doc/sphinx": {
+        "max_candidate_count": 7379,
+        "mean_candidate_count": 7035.833333333333,
+        "task_count": 12,
+        "total_candidate_count": 84430
+      },
+      "sympy/sympy": {
+        "max_candidate_count": 24876,
+        "mean_candidate_count": 23737.666666666668,
+        "task_count": 12,
+        "total_candidate_count": 284852
+      }
+    },
+    "candidate_count": {
+      "count": 90,
+      "max": 31219,
+      "mean": 14378.0,
+      "median": 10556.5,
+      "min": 967,
+      "p95": 31045.8
+    },
+    "candidate_total": 1294020,
+    "deterministic_repeat_checked_instance_ids": [
+      "astropy__astropy-12907",
+      "astropy__astropy-13977",
+      "matplotlib__matplotlib-23412"
+    ],
+    "deterministic_repeat_mismatch_instance_ids": [],
+    "ready_task_count": 90,
+    "task_count": 90
+  },
+  "candidate_total": 1294020,
+  "checkout_failures": [],
+  "checkout_ready_count": 90,
+  "dense_cache_invalid_count": 0,
+  "dense_cache_missing_count": 83,
+  "dense_cache_valid_count": 7,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]"
+  },
+  "final_git_commit": "292a2cd88181acfcb233773f74279390a1a75625",
+  "final_git_tag": "repocontext-v1-final",
+  "final_method_fingerprint": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+  "formal_structure_loss_count": 0,
+  "freeze_verification": {
+    "current_commit": "292a2cd88181acfcb233773f74279390a1a75625",
+    "final_method_fingerprint": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+    "frozen_evidence": {
+      "phase7a_evidence_manifest": {
+        "path": "data/phase7b/phase7a_evidence_manifest.json",
+        "sha256": "005c11d7493fbfdd2bd40049363d2d7c6a31ea5da3a4f34c2722ea33720dc483"
+      },
+      "phase7b_design": {
+        "path": "data/phase7b/repocontext_v1_design.md",
+        "sha256": "5bd9aabeaf5afcf6085e6f2f84e5f7a3c9df3742d25ea4ec251929a74147ad21"
+      },
+      "phase7b_spec": {
+        "path": "data/phase7b/repocontext_v1_spec.json",
+        "sha256": "3b6f637cebf9778df43c5a9639af8699a317d86c65ca7daa553cbc4581f65aaf"
+      },
+      "phase7c1_graph_stats": {
+        "path": "data/phase7c1/graph_stats.jsonl",
+        "sha256": "952e78fdbf4890a8f6410a5ff85c0838460251bfe29123ebbea18ab5ba9da7a8"
+      },
+      "phase7c2_selection_manifest": {
+        "path": "data/phase7c2/selection_manifest.json",
+        "sha256": "840be6d885cac261b3615cc6f6384da5bce49185b1206c81aae6005b1d02f93f"
+      },
+      "phase7c3_ablation_manifest": {
+        "path": "data/phase7c3/ablation_manifest.json",
+        "sha256": "1efd7cbf344c1361902e930b2c25cda5caf4384b10517bfc6124f22fc38664ca"
+      }
+    },
+    "status": "PASS",
+    "tags_at_head": [
+      "repocontext-v1-final"
+    ]
+  },
+  "gpu_workload": {
+    "cuda_available": false,
+    "raw_embedding_bytes": 3758109696,
+    "rows_requiring_new_encoding": 1223343
+  },
+  "graph_ready_count": 90,
+  "graph_summary": {
+    "deterministic_repeat_checked_instance_ids": [
+      "astropy__astropy-12907",
+      "astropy__astropy-13977",
+      "matplotlib__matplotlib-23412"
+    ],
+    "deterministic_repeat_mismatch_instance_ids": [],
+    "edge_count_totals": {
+      "call": 843983,
+      "import_module": 480952214,
+      "reverse_call": 843983,
+      "same_file": 102071938,
+      "same_owner": 18312928
+    },
+    "graph_failure_instance_ids": [],
+    "graph_ready_count": 90,
+    "invalid_edge_count": 0,
+    "reverse_call_exact_inverse_all": true,
+    "self_loop_count": 0,
+    "task_count": 90
+  },
+  "membership_audit": {
+    "dev_test_repository_intersection": [],
+    "repo_disjoint": true,
+    "test_repository_count": 9,
+    "test_repository_distribution": {
+      "astropy/astropy": 13,
+      "django/django": 13,
+      "matplotlib/matplotlib": 13,
+      "mwaskom/seaborn": 2,
+      "pallets/flask": 1,
+      "pytest-dev/pytest": 12,
+      "scikit-learn/scikit-learn": 12,
+      "sphinx-doc/sphinx": 12,
+      "sympy/sympy": 12
+    },
+    "test_task_count": 90
+  },
+  "method_modified_after_freeze": false,
+  "phase": "8A",
+  "query_embeddings_computed": false,
+  "retrieval_ranking_executed": false,
+  "status": "GPU_REQUIRED",
+  "status_reasons": [
+    "substantial_dense_cache_materialization_requires_gpu"
+  ],
+  "structural_parse_coverage": {
+    "affected_instance_ids": [
+      "pytest-dev__pytest-5262",
+      "pytest-dev__pytest-5631",
+      "pytest-dev__pytest-5787",
+      "pytest-dev__pytest-5809",
+      "pytest-dev__pytest-5840",
+      "pytest-dev__pytest-6197",
+      "pytest-dev__pytest-6202"
+    ],
+    "affected_task_count": 7,
+    "block_phase8b": false,
+    "candidate_weighted_structural_parse_coverage": 0.9999945905009197,
+    "failed_file_candidate_count": 7,
+    "formal_candidate_structural_loss_count": 0,
+    "formal_candidate_structural_parse_coverage": 1.0,
+    "gold_intersection_computed": false,
+    "parse_failure_occurrences": 7,
+    "total_candidate_count": 1294020,
+    "total_formal_candidate_count": 1207238
+  },
+  "test90_accessed": true,
+  "test90_gold_ranks_computed": false,
+  "test90_metrics_computed": false,
+  "test90_results_used_for_tuning": false,
+  "test_task_count": 90
+}
