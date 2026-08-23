@@ -1,0 +1,1893 @@
+{
+  "descriptive_only": true,
+  "k_seed": 20,
+  "phase": "7C.3",
+  "relations": {
+    "call": {
+      "nonzero_supported_candidate_count": {
+        "max": 46.0,
+        "mean": 19.0,
+        "median": 16.0
+      },
+      "relation_support_among_nonzero_candidates": {
+        "max": 1.0,
+        "mean": 0.33359848031652467,
+        "median": 0.228493265993266,
+        "observation_count": 570
+      },
+      "task_count_with_nonzero_candidate_support": 30,
+      "task_count_with_top_k_seed_outgoing_edges": 30,
+      "tasks": [
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1142",
+          "nonzero_support": {
+            "max": 0.6945695695695695,
+            "mean": 0.24195028758189668,
+            "median": 0.1565848214285714
+          },
+          "nonzero_supported_candidate_count": 33,
+          "seed_with_outgoing_edge_count": 11
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-2905",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.24508927699267544,
+            "median": 0.09483830845771143
+          },
+          "nonzero_supported_candidate_count": 28,
+          "seed_with_outgoing_edge_count": 14
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4551",
+          "nonzero_support": {
+            "max": 0.4765625,
+            "mean": 0.1530985809178744,
+            "median": 0.08840579710144927
+          },
+          "nonzero_supported_candidate_count": 6,
+          "seed_with_outgoing_edge_count": 2
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1724",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.255867895785483,
+            "median": 0.11195632098993442
+          },
+          "nonzero_supported_candidate_count": 26,
+          "seed_with_outgoing_edge_count": 11
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3095",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.47091062460989447,
+            "median": 0.4458500694034581
+          },
+          "nonzero_supported_candidate_count": 24,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4604",
+          "nonzero_support": {
+            "max": 0.6925294117647058,
+            "mean": 0.4505803849047709,
+            "median": 0.32960587147480347
+          },
+          "nonzero_supported_candidate_count": 3,
+          "seed_with_outgoing_edge_count": 2
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1766",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.42003247671717964,
+            "median": 0.2534592437611119
+          },
+          "nonzero_supported_candidate_count": 16,
+          "seed_with_outgoing_edge_count": 13
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3151",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.28298564136985815,
+            "median": 0.17902003255171367
+          },
+          "nonzero_supported_candidate_count": 34,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4661",
+          "nonzero_support": {
+            "max": 0.9457932692307692,
+            "mean": 0.3404308645301814,
+            "median": 0.3017329892329892
+          },
+          "nonzero_supported_candidate_count": 12,
+          "seed_with_outgoing_edge_count": 7
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1921",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.4731100269233533,
+            "median": 0.4593180648374477
+          },
+          "nonzero_supported_candidate_count": 14,
+          "seed_with_outgoing_edge_count": 13
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3305",
+          "nonzero_support": {
+            "max": 0.8472222222222221,
+            "mean": 0.2945927028249023,
+            "median": 0.24206349206349204
+          },
+          "nonzero_supported_candidate_count": 27,
+          "seed_with_outgoing_edge_count": 13
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4970",
+          "nonzero_support": {
+            "max": 0.9621212121212123,
+            "mean": 0.4328515008609246,
+            "median": 0.4564393253476865
+          },
+          "nonzero_supported_candidate_count": 14,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2317",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.2860736999955025,
+            "median": 0.25777519893899203
+          },
+          "nonzero_supported_candidate_count": 18,
+          "seed_with_outgoing_edge_count": 11
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3677",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.4888316607696928,
+            "median": 0.21595860566448802
+          },
+          "nonzero_supported_candidate_count": 9,
+          "seed_with_outgoing_edge_count": 10
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6386",
+          "nonzero_support": {
+            "max": 0.4919354838709677,
+            "mean": 0.46967751220597515,
+            "median": 0.46567599067599064
+          },
+          "nonzero_supported_candidate_count": 6,
+          "seed_with_outgoing_edge_count": 6
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2931",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.6014396291399458,
+            "median": 0.5712672475374088
+          },
+          "nonzero_supported_candidate_count": 8,
+          "seed_with_outgoing_edge_count": 13
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3993",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.36165644932846464,
+            "median": 0.24008099008099013
+          },
+          "nonzero_supported_candidate_count": 29,
+          "seed_with_outgoing_edge_count": 17
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6528",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.2999028428575731,
+            "median": 0.16137566137566137
+          },
+          "nonzero_supported_candidate_count": 10,
+          "seed_with_outgoing_edge_count": 6
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-5414",
+          "nonzero_support": {
+            "max": 0.708904109589041,
+            "mean": 0.1490689708302506,
+            "median": 0.04239706732602625
+          },
+          "nonzero_supported_candidate_count": 23,
+          "seed_with_outgoing_edge_count": 5
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4075",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.5409039010610168,
+            "median": 0.4735796822339913
+          },
+          "nonzero_supported_candidate_count": 10,
+          "seed_with_outgoing_edge_count": 11
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6903",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.3922370971376523,
+            "median": 0.15774107440774107
+          },
+          "nonzero_supported_candidate_count": 18,
+          "seed_with_outgoing_edge_count": 12
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-6028",
+          "nonzero_support": {
+            "max": 0.8505747126436781,
+            "mean": 0.2965521088647426,
+            "median": 0.14250805585392048
+          },
+          "nonzero_supported_candidate_count": 14,
+          "seed_with_outgoing_edge_count": 6
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4094",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.3544252933417613,
+            "median": 0.23828125
+          },
+          "nonzero_supported_candidate_count": 32,
+          "seed_with_outgoing_edge_count": 17
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7080",
+          "nonzero_support": {
+            "max": 0.46923076923076923,
+            "mean": 0.4556298773690078,
+            "median": 0.4556298773690078
+          },
+          "nonzero_supported_candidate_count": 2,
+          "seed_with_outgoing_edge_count": 2
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4356",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.44426792080605076,
+            "median": 0.3467718776106934
+          },
+          "nonzero_supported_candidate_count": 30,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7277",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.7175516468916079,
+            "median": 0.7862603896304535
+          },
+          "nonzero_supported_candidate_count": 5,
+          "seed_with_outgoing_edge_count": 7
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4629",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.25778779624034315,
+            "median": 0.09838709677419354
+          },
+          "nonzero_supported_candidate_count": 42,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-8898",
+          "nonzero_support": {
+            "max": 0.8118997243642594,
+            "mean": 0.2756145978286641,
+            "median": 0.2140195509097948
+          },
+          "nonzero_supported_candidate_count": 15,
+          "seed_with_outgoing_edge_count": 7
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4687",
+          "nonzero_support": {
+            "max": 0.9279033155898828,
+            "mean": 0.46783138104004024,
+            "median": 0.44852941176470584
+          },
+          "nonzero_supported_candidate_count": 16,
+          "seed_with_outgoing_edge_count": 13
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4695",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.2540108740957299,
+            "median": 0.14083694083694082
+          },
+          "nonzero_supported_candidate_count": 46,
+          "seed_with_outgoing_edge_count": 18
+        }
+      ]
+    },
+    "import_module": {
+      "nonzero_supported_candidate_count": {
+        "max": 3736.0,
+        "mean": 1339.3333333333333,
+        "median": 628.5
+      },
+      "relation_support_among_nonzero_candidates": {
+        "max": 1.0,
+        "mean": 0.00879914075924229,
+        "median": 0.004103805016402406,
+        "observation_count": 40180
+      },
+      "task_count_with_nonzero_candidate_support": 30,
+      "task_count_with_top_k_seed_outgoing_edges": 30,
+      "tasks": [
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1142",
+          "nonzero_support": {
+            "max": 0.11640946867135567,
+            "mean": 0.043343576071746534,
+            "median": 0.04396109193595852
+          },
+          "nonzero_supported_candidate_count": 345,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-2905",
+          "nonzero_support": {
+            "max": 0.5111243218026454,
+            "mean": 0.0027892568889503794,
+            "median": 0.001462584358857708
+          },
+          "nonzero_supported_candidate_count": 3736,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4551",
+          "nonzero_support": {
+            "max": 0.4574553702077846,
+            "mean": 0.01200449279497881,
+            "median": 0.00875430539609644
+          },
+          "nonzero_supported_candidate_count": 423,
+          "seed_with_outgoing_edge_count": 11
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1724",
+          "nonzero_support": {
+            "max": 0.13808557311958852,
+            "mean": 0.03291285184814758,
+            "median": 0.030367275005552252
+          },
+          "nonzero_supported_candidate_count": 486,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3095",
+          "nonzero_support": {
+            "max": 0.0261568736694616,
+            "mean": 0.006783921798612291,
+            "median": 0.006348098382061841
+          },
+          "nonzero_supported_candidate_count": 2236,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4604",
+          "nonzero_support": {
+            "max": 0.17323169610007358,
+            "mean": 0.04376163562517822,
+            "median": 0.036292209059318875
+          },
+          "nonzero_supported_candidate_count": 55,
+          "seed_with_outgoing_edge_count": 4
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1766",
+          "nonzero_support": {
+            "max": 0.07694460605527348,
+            "mean": 0.028155756730972734,
+            "median": 0.018927691390085526
+          },
+          "nonzero_supported_candidate_count": 473,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3151",
+          "nonzero_support": {
+            "max": 0.05049971483917208,
+            "mean": 0.007670911413331592,
+            "median": 0.0049059493567585625
+          },
+          "nonzero_supported_candidate_count": 1710,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4661",
+          "nonzero_support": {
+            "max": 0.26462349788044576,
+            "mean": 0.015854930294761652,
+            "median": 0.012110879383297862
+          },
+          "nonzero_supported_candidate_count": 687,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1921",
+          "nonzero_support": {
+            "max": 0.09043529376570196,
+            "mean": 0.02568074159990104,
+            "median": 0.014624110340079495
+          },
+          "nonzero_supported_candidate_count": 550,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3305",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.003909010077679806,
+            "median": 0.0026335778693136235
+          },
+          "nonzero_supported_candidate_count": 2734,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4970",
+          "nonzero_support": {
+            "max": 0.5562757282247934,
+            "mean": 0.03207371068772545,
+            "median": 0.007708782291749807
+          },
+          "nonzero_supported_candidate_count": 326,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2317",
+          "nonzero_support": {
+            "max": 0.06119305587150942,
+            "mean": 0.018696929473482095,
+            "median": 0.009695596643766168
+          },
+          "nonzero_supported_candidate_count": 608,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3677",
+          "nonzero_support": {
+            "max": 0.03838960757477444,
+            "mean": 0.007279668973097889,
+            "median": 0.0025524753067349944
+          },
+          "nonzero_supported_candidate_count": 1938,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6386",
+          "nonzero_support": {
+            "max": 0.09242424242424242,
+            "mean": 0.017261281880831012,
+            "median": 0.016472571961656024
+          },
+          "nonzero_supported_candidate_count": 524,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2931",
+          "nonzero_support": {
+            "max": 0.10455103701914653,
+            "mean": 0.02587525569076948,
+            "median": 0.00664304413190679
+          },
+          "nonzero_supported_candidate_count": 582,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3993",
+          "nonzero_support": {
+            "max": 0.01238799258804476,
+            "mean": 0.004236661174825165,
+            "median": 0.004170757254436004
+          },
+          "nonzero_supported_candidate_count": 2899,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6528",
+          "nonzero_support": {
+            "max": 0.12737724285295593,
+            "mean": 0.0152948168689982,
+            "median": 0.006127793248286606
+          },
+          "nonzero_supported_candidate_count": 483,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-5414",
+          "nonzero_support": {
+            "max": 0.24058418603890033,
+            "mean": 0.02364034708928745,
+            "median": 0.015402715744142467
+          },
+          "nonzero_supported_candidate_count": 626,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4075",
+          "nonzero_support": {
+            "max": 0.7522087242365526,
+            "mean": 0.0053187964966726585,
+            "median": 0.0008824554779756938
+          },
+          "nonzero_supported_candidate_count": 2259,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6903",
+          "nonzero_support": {
+            "max": 0.34978241183911146,
+            "mean": 0.034405101193468075,
+            "median": 0.01442363650995539
+          },
+          "nonzero_supported_candidate_count": 368,
+          "seed_with_outgoing_edge_count": 19
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-6028",
+          "nonzero_support": {
+            "max": 0.3604076641843978,
+            "mean": 0.02298855478754535,
+            "median": 0.014328809115914349
+          },
+          "nonzero_supported_candidate_count": 626,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4094",
+          "nonzero_support": {
+            "max": 0.9951486569911194,
+            "mean": 0.005373844510850444,
+            "median": 0.005432836216922121
+          },
+          "nonzero_supported_candidate_count": 2473,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7080",
+          "nonzero_support": {
+            "max": 0.02448169382782195,
+            "mean": 0.009801414943136945,
+            "median": 0.0035937394623537598
+          },
+          "nonzero_supported_candidate_count": 476,
+          "seed_with_outgoing_edge_count": 10
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4356",
+          "nonzero_support": {
+            "max": 0.05952132791382563,
+            "mean": 0.006280262295605443,
+            "median": 0.0024054171341658906
+          },
+          "nonzero_supported_candidate_count": 2461,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7277",
+          "nonzero_support": {
+            "max": 0.2428099702592308,
+            "mean": 0.007929804882122797,
+            "median": 0.0004974888381247217
+          },
+          "nonzero_supported_candidate_count": 1624,
+          "seed_with_outgoing_edge_count": 19
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4629",
+          "nonzero_support": {
+            "max": 0.47721794675053236,
+            "mean": 0.006186555447953109,
+            "median": 0.006232294775146936
+          },
+          "nonzero_supported_candidate_count": 1918,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-8898",
+          "nonzero_support": {
+            "max": 0.19747303668346905,
+            "mean": 0.018069673012169243,
+            "median": 0.009226174105808442
+          },
+          "nonzero_supported_candidate_count": 631,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4687",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.003977138156197413,
+            "median": 0.0028145932276723417
+          },
+          "nonzero_supported_candidate_count": 2857,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4695",
+          "nonzero_support": {
+            "max": 0.012303692373758307,
+            "mean": 0.004206269450092685,
+            "median": 0.0016263616169905726
+          },
+          "nonzero_supported_candidate_count": 3066,
+          "seed_with_outgoing_edge_count": 20
+        }
+      ]
+    },
+    "reverse_call": {
+      "nonzero_supported_candidate_count": {
+        "max": 111.0,
+        "mean": 17.7,
+        "median": 13.5
+      },
+      "relation_support_among_nonzero_candidates": {
+        "max": 1.0,
+        "mean": 0.23422076318870472,
+        "median": 0.13565201921366304,
+        "observation_count": 531
+      },
+      "task_count_with_nonzero_candidate_support": 29,
+      "task_count_with_top_k_seed_outgoing_edges": 29,
+      "tasks": [
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1142",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.3862670560575325,
+            "median": 0.34552611367127495
+          },
+          "nonzero_supported_candidate_count": 22,
+          "seed_with_outgoing_edge_count": 12
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-2905",
+          "nonzero_support": {
+            "max": 0.5,
+            "mean": 0.04174975271229113,
+            "median": 0.027183600713012478
+          },
+          "nonzero_supported_candidate_count": 111,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4551",
+          "nonzero_support": {
+            "max": 0.5,
+            "mean": 0.378864536199095,
+            "median": 0.44852941176470584
+          },
+          "nonzero_supported_candidate_count": 5,
+          "seed_with_outgoing_edge_count": 4
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1724",
+          "nonzero_support": {
+            "max": 0.9533577533577533,
+            "mean": 0.2989127707612043,
+            "median": 0.1921955732439603
+          },
+          "nonzero_supported_candidate_count": 28,
+          "seed_with_outgoing_edge_count": 10
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3095",
+          "nonzero_support": {
+            "max": 0.8905583972719522,
+            "mean": 0.14802664298431473,
+            "median": 0.08015009656830768
+          },
+          "nonzero_supported_candidate_count": 48,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": false,
+          "has_seed_with_outgoing_edges": false,
+          "instance_id": "pylint-dev__pylint-4604",
+          "nonzero_support": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          "nonzero_supported_candidate_count": 0,
+          "seed_with_outgoing_edge_count": 0
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1766",
+          "nonzero_support": {
+            "max": 0.9846899086709183,
+            "mean": 0.3023887890808236,
+            "median": 0.19369959677419352
+          },
+          "nonzero_supported_candidate_count": 19,
+          "seed_with_outgoing_edge_count": 8
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3151",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.24464768124827152,
+            "median": 0.17879962779156328
+          },
+          "nonzero_supported_candidate_count": 25,
+          "seed_with_outgoing_edge_count": 10
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4661",
+          "nonzero_support": {
+            "max": 0.9457932692307692,
+            "mean": 0.4084114676283753,
+            "median": 0.3629024555371083
+          },
+          "nonzero_supported_candidate_count": 14,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1921",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.3268024513059603,
+            "median": 0.27232142857142855
+          },
+          "nonzero_supported_candidate_count": 20,
+          "seed_with_outgoing_edge_count": 10
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3305",
+          "nonzero_support": {
+            "max": 0.9692307692307692,
+            "mean": 0.25561999728666396,
+            "median": 0.0691609977324263
+          },
+          "nonzero_supported_candidate_count": 9,
+          "seed_with_outgoing_edge_count": 4
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4970",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.20032715295483847,
+            "median": 0.040922528805336575
+          },
+          "nonzero_supported_candidate_count": 25,
+          "seed_with_outgoing_edge_count": 8
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2317",
+          "nonzero_support": {
+            "max": 0.7601823708206686,
+            "mean": 0.21348505466592965,
+            "median": 0.14448924731182794
+          },
+          "nonzero_supported_candidate_count": 22,
+          "seed_with_outgoing_edge_count": 8
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3677",
+          "nonzero_support": {
+            "max": 0.725925925925926,
+            "mean": 0.5169742110322789,
+            "median": 0.5090165048532289
+          },
+          "nonzero_supported_candidate_count": 4,
+          "seed_with_outgoing_edge_count": 3
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6386",
+          "nonzero_support": {
+            "max": 0.5,
+            "mean": 0.4846153846153846,
+            "median": 0.4846153846153846
+          },
+          "nonzero_supported_candidate_count": 2,
+          "seed_with_outgoing_edge_count": 2
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2931",
+          "nonzero_support": {
+            "max": 0.8158216783216783,
+            "mean": 0.1656423926723034,
+            "median": 0.10960514640638863
+          },
+          "nonzero_supported_candidate_count": 23,
+          "seed_with_outgoing_edge_count": 5
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3993",
+          "nonzero_support": {
+            "max": 0.801030585106383,
+            "mean": 0.13756096037616333,
+            "median": 0.02600170502983802
+          },
+          "nonzero_supported_candidate_count": 20,
+          "seed_with_outgoing_edge_count": 4
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6528",
+          "nonzero_support": {
+            "max": 0.570578231292517,
+            "mean": 0.28329385989789585,
+            "median": 0.1962181337181337
+          },
+          "nonzero_supported_candidate_count": 12,
+          "seed_with_outgoing_edge_count": 7
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-5414",
+          "nonzero_support": {
+            "max": 0.9220000639304435,
+            "mean": 0.31705619946351865,
+            "median": 0.1961988304093567
+          },
+          "nonzero_supported_candidate_count": 13,
+          "seed_with_outgoing_edge_count": 6
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4075",
+          "nonzero_support": {
+            "max": 0.6985553206483439,
+            "mean": 0.42375964253131976,
+            "median": 0.38458685654947333
+          },
+          "nonzero_supported_candidate_count": 9,
+          "seed_with_outgoing_edge_count": 6
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6903",
+          "nonzero_support": {
+            "max": 0.7459677419354839,
+            "mean": 0.3347726646676631,
+            "median": 0.2983570797003633
+          },
+          "nonzero_supported_candidate_count": 10,
+          "seed_with_outgoing_edge_count": 5
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-6028",
+          "nonzero_support": {
+            "max": 0.7071285809460359,
+            "mean": 0.3987695598937133,
+            "median": 0.21264367816091953
+          },
+          "nonzero_supported_candidate_count": 7,
+          "seed_with_outgoing_edge_count": 4
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4094",
+          "nonzero_support": {
+            "max": 0.5,
+            "mean": 0.28725174596246184,
+            "median": 0.2163356612832824
+          },
+          "nonzero_supported_candidate_count": 4,
+          "seed_with_outgoing_edge_count": 2
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7080",
+          "nonzero_support": {
+            "max": 0.8842436974789916,
+            "mean": 0.22959612681638863,
+            "median": 0.14315711462450592
+          },
+          "nonzero_supported_candidate_count": 16,
+          "seed_with_outgoing_edge_count": 8
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4356",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.5058948373730549,
+            "median": 0.44661832474925456
+          },
+          "nonzero_supported_candidate_count": 12,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7277",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.767746001626457,
+            "median": 0.748238004879371
+          },
+          "nonzero_supported_candidate_count": 3,
+          "seed_with_outgoing_edge_count": 3
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4629",
+          "nonzero_support": {
+            "max": 0.9626894441498763,
+            "mean": 0.3454738198230242,
+            "median": 0.2510288065843621
+          },
+          "nonzero_supported_candidate_count": 18,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-8898",
+          "nonzero_support": {
+            "max": 1.0,
+            "mean": 0.48540879441204154,
+            "median": 0.4621212121212121
+          },
+          "nonzero_supported_candidate_count": 9,
+          "seed_with_outgoing_edge_count": 7
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4687",
+          "nonzero_support": {
+            "max": 0.801030585106383,
+            "mean": 0.4503973534468963,
+            "median": 0.34402415403896547
+          },
+          "nonzero_supported_candidate_count": 7,
+          "seed_with_outgoing_edge_count": 5
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4695",
+          "nonzero_support": {
+            "max": 0.6265432098765432,
+            "mean": 0.26716501319823416,
+            "median": 0.19675394446847552
+          },
+          "nonzero_supported_candidate_count": 14,
+          "seed_with_outgoing_edge_count": 6
+        }
+      ]
+    },
+    "same_file": {
+      "nonzero_supported_candidate_count": {
+        "max": 1450.0,
+        "mean": 498.6,
+        "median": 348.0
+      },
+      "relation_support_among_nonzero_candidates": {
+        "max": 0.8257318370666535,
+        "mean": 0.024731853153482062,
+        "median": 0.0111777093059446,
+        "observation_count": 14958
+      },
+      "task_count_with_nonzero_candidate_support": 30,
+      "task_count_with_top_k_seed_outgoing_edges": 30,
+      "tasks": [
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1142",
+          "nonzero_support": {
+            "max": 0.2577355514855515,
+            "mean": 0.07747944945467646,
+            "median": 0.05602995801033591
+          },
+          "nonzero_supported_candidate_count": 193,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-2905",
+          "nonzero_support": {
+            "max": 0.16666666666666666,
+            "mean": 0.007186664646288702,
+            "median": 0.005241971958389869
+          },
+          "nonzero_supported_candidate_count": 1450,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4551",
+          "nonzero_support": {
+            "max": 0.48803123399897586,
+            "mean": 0.03109202475071387,
+            "median": 0.011627906976744186
+          },
+          "nonzero_supported_candidate_count": 224,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1724",
+          "nonzero_support": {
+            "max": 0.2815294687950938,
+            "mean": 0.06223986769727519,
+            "median": 0.04041727869173521
+          },
+          "nonzero_supported_candidate_count": 257,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3095",
+          "nonzero_support": {
+            "max": 0.14644496450052003,
+            "mean": 0.013271084113470761,
+            "median": 0.0111777093059446
+          },
+          "nonzero_supported_candidate_count": 1143,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4604",
+          "nonzero_support": {
+            "max": 0.1918859649122807,
+            "mean": 0.052897826971716584,
+            "median": 0.040336134453781515
+          },
+          "nonzero_supported_candidate_count": 222,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1766",
+          "nonzero_support": {
+            "max": 0.24581683745221514,
+            "mean": 0.05643081751589027,
+            "median": 0.03343974681776148
+          },
+          "nonzero_supported_candidate_count": 236,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3151",
+          "nonzero_support": {
+            "max": 0.29455094952352767,
+            "mean": 0.018423115894377843,
+            "median": 0.003904589371980676
+          },
+          "nonzero_supported_candidate_count": 712,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4661",
+          "nonzero_support": {
+            "max": 0.46923076923076923,
+            "mean": 0.04254819184570803,
+            "median": 0.0198051948051948
+          },
+          "nonzero_supported_candidate_count": 256,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1921",
+          "nonzero_support": {
+            "max": 0.12495623994471605,
+            "mean": 0.04755692888870563,
+            "median": 0.03344230611549211
+          },
+          "nonzero_supported_candidate_count": 297,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3305",
+          "nonzero_support": {
+            "max": 0.487055417700579,
+            "mean": 0.012040327997817638,
+            "median": 0.008965314520870075
+          },
+          "nonzero_supported_candidate_count": 935,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4970",
+          "nonzero_support": {
+            "max": 0.44390598035311296,
+            "mean": 0.05102921049895167,
+            "median": 0.012396555307003069
+          },
+          "nonzero_supported_candidate_count": 231,
+          "seed_with_outgoing_edge_count": 17
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2317",
+          "nonzero_support": {
+            "max": 0.35516201189147945,
+            "mean": 0.03031395498633897,
+            "median": 0.021608434844447164
+          },
+          "nonzero_supported_candidate_count": 375,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3677",
+          "nonzero_support": {
+            "max": 0.4872779803438516,
+            "mean": 0.024157531626478948,
+            "median": 0.004024073397474932
+          },
+          "nonzero_supported_candidate_count": 584,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6386",
+          "nonzero_support": {
+            "max": 0.1942833809718252,
+            "mean": 0.039925155232955784,
+            "median": 0.02242647058823529
+          },
+          "nonzero_supported_candidate_count": 262,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2931",
+          "nonzero_support": {
+            "max": 0.24674640017586702,
+            "mean": 0.04873591848552698,
+            "median": 0.04458031729399321
+          },
+          "nonzero_supported_candidate_count": 309,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3993",
+          "nonzero_support": {
+            "max": 0.02604246063107324,
+            "mean": 0.014500685650316593,
+            "median": 0.008008455709831528
+          },
+          "nonzero_supported_candidate_count": 847,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6528",
+          "nonzero_support": {
+            "max": 0.40890813361079226,
+            "mean": 0.024915788803338695,
+            "median": 0.005373502466525722
+          },
+          "nonzero_supported_candidate_count": 305,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-5414",
+          "nonzero_support": {
+            "max": 0.5398515778249864,
+            "mean": 0.03760200420048989,
+            "median": 0.015640154982321044
+          },
+          "nonzero_supported_candidate_count": 371,
+          "seed_with_outgoing_edge_count": 19
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4075",
+          "nonzero_support": {
+            "max": 0.28941984233110324,
+            "mean": 0.03696972703379549,
+            "median": 0.005685152564170682
+          },
+          "nonzero_supported_candidate_count": 325,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6903",
+          "nonzero_support": {
+            "max": 0.49040364133848324,
+            "mean": 0.16137630364818217,
+            "median": 0.17255201630201628
+          },
+          "nonzero_supported_candidate_count": 74,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-6028",
+          "nonzero_support": {
+            "max": 0.8257318370666535,
+            "mean": 0.028444343530047225,
+            "median": 0.01673821018612278
+          },
+          "nonzero_supported_candidate_count": 476,
+          "seed_with_outgoing_edge_count": 19
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4094",
+          "nonzero_support": {
+            "max": 0.3255208333333333,
+            "mean": 0.011224254624436781,
+            "median": 0.00803259331855772
+          },
+          "nonzero_supported_candidate_count": 1184,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7080",
+          "nonzero_support": {
+            "max": 0.4621212121212121,
+            "mean": 0.017605560426162965,
+            "median": 0.005673363095238095
+          },
+          "nonzero_supported_candidate_count": 530,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4356",
+          "nonzero_support": {
+            "max": 0.16030048207467562,
+            "mean": 0.01660120892533297,
+            "median": 0.011193503400124028
+          },
+          "nonzero_supported_candidate_count": 931,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7277",
+          "nonzero_support": {
+            "max": 0.5391617444145533,
+            "mean": 0.060876828494460355,
+            "median": 0.03201726540197007
+          },
+          "nonzero_supported_candidate_count": 201,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4629",
+          "nonzero_support": {
+            "max": 0.19199710560450559,
+            "mean": 0.02996417512417692,
+            "median": 0.013391920939498793
+          },
+          "nonzero_supported_candidate_count": 396,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-8898",
+          "nonzero_support": {
+            "max": 0.4280391018195896,
+            "mean": 0.07550969318330325,
+            "median": 0.042108607994389896
+          },
+          "nonzero_supported_candidate_count": 151,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4687",
+          "nonzero_support": {
+            "max": 0.33064516129032256,
+            "mean": 0.01690637542988662,
+            "median": 0.011116883188926696
+          },
+          "nonzero_supported_candidate_count": 674,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4695",
+          "nonzero_support": {
+            "max": 0.06497216170418785,
+            "mean": 0.015980696572471094,
+            "median": 0.018486586909539065
+          },
+          "nonzero_supported_candidate_count": 807,
+          "seed_with_outgoing_edge_count": 20
+        }
+      ]
+    },
+    "same_owner": {
+      "nonzero_supported_candidate_count": {
+        "max": 986.0,
+        "mean": 297.6666666666667,
+        "median": 179.0
+      },
+      "relation_support_among_nonzero_candidates": {
+        "max": 0.9173450927182271,
+        "mean": 0.025925930100484024,
+        "median": 0.01062717770034843,
+        "observation_count": 8930
+      },
+      "task_count_with_nonzero_candidate_support": 30,
+      "task_count_with_top_k_seed_outgoing_edges": 30,
+      "tasks": [
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1142",
+          "nonzero_support": {
+            "max": 0.3092826617826617,
+            "mean": 0.1364428619291965,
+            "median": 0.09732945155648873
+          },
+          "nonzero_supported_candidate_count": 84,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-2905",
+          "nonzero_support": {
+            "max": 0.08260416666666666,
+            "mean": 0.008347786530823801,
+            "median": 0.00599571956024985
+          },
+          "nonzero_supported_candidate_count": 986,
+          "seed_with_outgoing_edge_count": 16
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4551",
+          "nonzero_support": {
+            "max": 0.48803123399897586,
+            "mean": 0.028076427601105382,
+            "median": 0.0125
+          },
+          "nonzero_supported_candidate_count": 132,
+          "seed_with_outgoing_edge_count": 8
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1724",
+          "nonzero_support": {
+            "max": 0.30653268721479543,
+            "mean": 0.08483586572740108,
+            "median": 0.05818833943833943
+          },
+          "nonzero_supported_candidate_count": 162,
+          "seed_with_outgoing_edge_count": 17
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3095",
+          "nonzero_support": {
+            "max": 0.16333046964490264,
+            "mean": 0.015638198174380794,
+            "median": 0.012798903785432747
+          },
+          "nonzero_supported_candidate_count": 844,
+          "seed_with_outgoing_edge_count": 17
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4604",
+          "nonzero_support": {
+            "max": 0.02948741986069659,
+            "mean": 0.029033767247455104,
+            "median": 0.02948741986069659
+          },
+          "nonzero_supported_candidate_count": 65,
+          "seed_with_outgoing_edge_count": 3
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1766",
+          "nonzero_support": {
+            "max": 0.7989047217196993,
+            "mean": 0.07430723462840265,
+            "median": 0.048412767780938275
+          },
+          "nonzero_supported_candidate_count": 119,
+          "seed_with_outgoing_edge_count": 13
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3151",
+          "nonzero_support": {
+            "max": 0.48560975964627684,
+            "mean": 0.030372271239114058,
+            "median": 0.004470903861046575
+          },
+          "nonzero_supported_candidate_count": 191,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4661",
+          "nonzero_support": {
+            "max": 0.4919354838709677,
+            "mean": 0.028786264681188042,
+            "median": 0.0119140625
+          },
+          "nonzero_supported_candidate_count": 49,
+          "seed_with_outgoing_edge_count": 3
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-1921",
+          "nonzero_support": {
+            "max": 0.7697619047619048,
+            "mean": 0.055454157715006745,
+            "median": 0.04406840555431347
+          },
+          "nonzero_supported_candidate_count": 153,
+          "seed_with_outgoing_edge_count": 12
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3305",
+          "nonzero_support": {
+            "max": 0.46789772727272727,
+            "mean": 0.013789064988510244,
+            "median": 0.011598969734469784
+          },
+          "nonzero_supported_candidate_count": 619,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-4970",
+          "nonzero_support": {
+            "max": 0.30484719279185263,
+            "mean": 0.06989226546035601,
+            "median": 0.014561033217749635
+          },
+          "nonzero_supported_candidate_count": 90,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2317",
+          "nonzero_support": {
+            "max": 0.42619441426977533,
+            "mean": 0.056698729738820494,
+            "median": 0.030357652098420347
+          },
+          "nonzero_supported_candidate_count": 178,
+          "seed_with_outgoing_edge_count": 18
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3677",
+          "nonzero_support": {
+            "max": 0.7572704169821936,
+            "mean": 0.03039011119602544,
+            "median": 0.0024905727942848305
+          },
+          "nonzero_supported_candidate_count": 393,
+          "seed_with_outgoing_edge_count": 17
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6386",
+          "nonzero_support": {
+            "max": 0.7695820433436532,
+            "mean": 0.04885163777088727,
+            "median": 0.02181273117766376
+          },
+          "nonzero_supported_candidate_count": 132,
+          "seed_with_outgoing_edge_count": 11
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-2931",
+          "nonzero_support": {
+            "max": 0.4915552002508524,
+            "mean": 0.07347834451611276,
+            "median": 0.05631200411821264
+          },
+          "nonzero_supported_candidate_count": 173,
+          "seed_with_outgoing_edge_count": 17
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-3993",
+          "nonzero_support": {
+            "max": 0.06808035714285714,
+            "mean": 0.015164858029382108,
+            "median": 0.019501278772378516
+          },
+          "nonzero_supported_candidate_count": 602,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6528",
+          "nonzero_support": {
+            "max": 0.5832008826061998,
+            "mean": 0.03874603516920209,
+            "median": 0.006694468832309042
+          },
+          "nonzero_supported_candidate_count": 78,
+          "seed_with_outgoing_edge_count": 6
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-5414",
+          "nonzero_support": {
+            "max": 0.11989971833721833,
+            "mean": 0.02337912829381073,
+            "median": 0.008206397577756801
+          },
+          "nonzero_supported_candidate_count": 239,
+          "seed_with_outgoing_edge_count": 8
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4075",
+          "nonzero_support": {
+            "max": 0.3237630771541609,
+            "mean": 0.03230849933512986,
+            "median": 0.006425001185535359
+          },
+          "nonzero_supported_candidate_count": 180,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-6903",
+          "nonzero_support": {
+            "max": 0.9173450927182271,
+            "mean": 0.3169294644599322,
+            "median": 0.33589684653458896
+          },
+          "nonzero_supported_candidate_count": 26,
+          "seed_with_outgoing_edge_count": 12
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "psf__requests-6028",
+          "nonzero_support": {
+            "max": 0.11452182284980743,
+            "mean": 0.022480245353666207,
+            "median": 0.008221165659246153
+          },
+          "nonzero_supported_candidate_count": 227,
+          "seed_with_outgoing_edge_count": 8
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4094",
+          "nonzero_support": {
+            "max": 0.08185568086883876,
+            "mean": 0.01137046740556484,
+            "median": 0.007480344185309959
+          },
+          "nonzero_supported_candidate_count": 918,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7080",
+          "nonzero_support": {
+            "max": 0.5,
+            "mean": 0.02704622326338079,
+            "median": 0.01062717770034843
+          },
+          "nonzero_supported_candidate_count": 345,
+          "seed_with_outgoing_edge_count": 20
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4356",
+          "nonzero_support": {
+            "max": 0.2236547084368693,
+            "mean": 0.014247843523428814,
+            "median": 0.004208057395143488
+          },
+          "nonzero_supported_candidate_count": 649,
+          "seed_with_outgoing_edge_count": 13
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-7277",
+          "nonzero_support": {
+            "max": 0.031482596459883015,
+            "mean": 0.031005587422612058,
+            "median": 0.031482596459883015
+          },
+          "nonzero_supported_candidate_count": 66,
+          "seed_with_outgoing_edge_count": 3
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4629",
+          "nonzero_support": {
+            "max": 0.07942708333333333,
+            "mean": 0.01882386438092802,
+            "median": 0.007148386057375149
+          },
+          "nonzero_supported_candidate_count": 232,
+          "seed_with_outgoing_edge_count": 9
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pylint-dev__pylint-8898",
+          "nonzero_support": {
+            "max": 0.7641014101410142,
+            "mean": 0.1440416447240087,
+            "median": 0.07515602676892999
+          },
+          "nonzero_supported_candidate_count": 58,
+          "seed_with_outgoing_edge_count": 15
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4687",
+          "nonzero_support": {
+            "max": 0.05555555555555555,
+            "mean": 0.020126222352305167,
+            "median": 0.021746396412238963
+          },
+          "nonzero_supported_candidate_count": 345,
+          "seed_with_outgoing_edge_count": 12
+        },
+        {
+          "has_nonzero_candidate_support": true,
+          "has_seed_with_outgoing_edges": true,
+          "instance_id": "pydata__xarray-4695",
+          "nonzero_support": {
+            "max": 0.09930456772562035,
+            "mean": 0.01866507928392792,
+            "median": 0.02117999692284939
+          },
+          "nonzero_supported_candidate_count": 595,
+          "seed_with_outgoing_edge_count": 17
+        }
+      ]
+    }
+  },
+  "task_count": 30
+}
