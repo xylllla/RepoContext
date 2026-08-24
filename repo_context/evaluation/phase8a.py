@@ -86,11 +86,13 @@ class FreezeVerification:
     tags_at_head: tuple[str, ...]
     fingerprint: str
     frozen_evidence: dict[str, dict[str, str]]
+    evaluation_commit: str | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return {
             "status": "PASS",
-            "current_commit": self.commit,
+            "current_commit": self.evaluation_commit or self.commit,
+            "final_method_commit": self.commit,
             "tags_at_head": list(self.tags_at_head),
             "final_method_fingerprint": self.fingerprint,
             "frozen_evidence": self.frozen_evidence,
@@ -105,8 +107,14 @@ def verify_final_freeze(
     phase8_lock_path: str | Path = "data/phase7c4/phase8_protocol_lock.json",
     frozen_input_paths: Mapping[str, str | Path] = DEFAULT_INPUT_PATHS,
 ) -> FreezeVerification:
-    commit = _git_output(("rev-parse", "HEAD"))
-    tags = tuple(_git_output(("tag", "--points-at", "HEAD")).splitlines())
+    evaluation_commit = _git_output(("rev-parse", "HEAD"))
+    commit = _git_output(("rev-parse", f"{FINAL_GIT_TAG}^{{commit}}"))
+    tags = tuple(_git_output(("tag", "--points-at", commit)).splitlines())
+    if not _git_is_ancestor(commit, evaluation_commit):
+        raise ValueError(
+            "Final method freeze verification failed: current evaluation commit "
+            "is not a descendant of repocontext-v1-final."
+        )
     method_manifest = _read_json(method_manifest_path)
     phase8_lock = _read_json(phase8_lock_path)
     fingerprint = method_manifest.get("repocontext_v1_method_fingerprint_sha256")
@@ -121,7 +129,13 @@ def verify_final_freeze(
     observed_hashes = {key: item["sha256"] for key, item in evidence.items()}
     if observed_hashes != FROZEN_EVIDENCE_SHA256:
         raise ValueError("Frozen evidence chain differs from Phase 7C.4.")
-    return FreezeVerification(commit, tags, fingerprint, evidence)
+    return FreezeVerification(
+        commit,
+        tags,
+        fingerprint,
+        evidence,
+        evaluation_commit=evaluation_commit,
+    )
 
 
 def validate_final_freeze_values(
@@ -982,6 +996,15 @@ def _git_output(args: tuple[str, ...]) -> str:
     if result.returncode != 0:
         raise RuntimeError(result.stderr.strip() or f"git {' '.join(args)} failed")
     return result.stdout.strip()
+
+
+def _git_is_ancestor(ancestor: str, descendant: str) -> bool:
+    result = subprocess.run(
+        ["git", "merge-base", "--is-ancestor", ancestor, descendant],
+        check=False,
+        capture_output=True,
+    )
+    return result.returncode == 0
 
 
 def _read_json(path: str | Path) -> dict[str, Any]:
