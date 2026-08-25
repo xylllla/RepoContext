@@ -1,0 +1,115 @@
+{
+  "campaign": "locked_test90_final_evaluation",
+  "candidate_fairness": {
+    "candidate_coverage_agreement_count": 90,
+    "candidate_coverage_mismatch_count": 0,
+    "candidate_fingerprint_agreement_count": 90,
+    "candidate_fingerprint_mismatch_count": 0,
+    "status": "PASS",
+    "task_count": 90
+  },
+  "candidate_fingerprint_mismatch_count": 0,
+  "complete_symbol_denominator": 66,
+  "dataset_frozen_sha_identity": {
+    "frozen_file_sha256": {
+      "all.jsonl": "8e37ce6a46760feb58a0bd9189edec2cf20672c49fd76ac3bd073368cbbc52ef",
+      "dataset_manifest.json": "c25992f9435d13f51c768619383874043920d027b349f706db00467a56066397",
+      "dataset_statistics.json": "56a5f68d1b7e7bb08a790d15cd64083aec438aefeae78a90da923c2603a440c8",
+      "dev.jsonl": "b03275ae1f877991998bf5f9811f3af8e8611633f36714f095321d5f0f7590d1",
+      "split_manifest.json": "a043213c07c9748a69a10d64154c75b55142568b4a32115bb9fc4aa4f0857fab",
+      "task_provenance.jsonl": "cc9843dc162fad3dc3669ca505ba33584c95403edada343ffa34f33e359030b6",
+      "test.jsonl": "b86ea9f844545f13dd4d216a28c87cdc691bb7c720ccd5f8b828808670b8e2c7"
+    },
+    "integrity_path": "data/dataset_v1/final/integrity.json",
+    "integrity_sha256": "bc588bc11612b8197cff785d80694668714983c5f0151d280d7a2682d1cd339e",
+    "test_path": "data/dataset_v1/final/test.jsonl",
+    "test_sha256": "b86ea9f844545f13dd4d216a28c87cdc691bb7c720ccd5f8b828808670b8e2c7"
+  },
+  "dense_cache_invalid_count": 0,
+  "dense_cache_missing_count": 0,
+  "dense_cache_valid_count": 90,
+  "evaluation_commit": "0ada79d1c46636ed2edf54366bc6786178e39ddf",
+  "file_denominator": 90,
+  "final_method_configuration": {
+    "configuration_id": "G8",
+    "full_v1": true,
+    "hop_count": 1,
+    "method_id": "repocontext_v1",
+    "parameters": {
+      "K_seed": 20,
+      "lambda_role": 0.2,
+      "lambda_struct": 0.5
+    },
+    "relations": [
+      "call",
+      "reverse_call",
+      "import_module",
+      "same_owner",
+      "same_file"
+    ],
+    "stage_one": {
+      "components": [
+        "bm25",
+        "dense_coderank"
+      ],
+      "method_id": "hybrid_rrf",
+      "rrf_k": 60,
+      "source_depth": 100
+    },
+    "structural_denominator": 5,
+    "variant": "V1"
+  },
+  "final_method_fingerprint": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+  "final_method_id": "repocontext_v1",
+  "graph_gate": {
+    "invalid_edge_count": 0,
+    "node_count_matches_candidate_count": 90,
+    "reverse_call_exact_inverse_count": 90,
+    "self_loop_count": 0,
+    "status": "PASS",
+    "task_count": 90
+  },
+  "grid_expanded_after_test": false,
+  "method_modified_after_test": false,
+  "methods_evaluated": [
+    "random",
+    "path",
+    "bm25",
+    "dense_coderank",
+    "hybrid_rrf",
+    "structure",
+    "repocontext_v1"
+  ],
+  "official_test_task_count": 90,
+  "phase": "8B",
+  "phase7c4_final_freeze_identity": {
+    "final_manifest_sha256": "64f04419b560b9534119aa17b55489334fbc455ed89e120f3af2b9308bf32fe8",
+    "final_method_commit": "292a2cd88181acfcb233773f74279390a1a75625",
+    "final_method_fingerprint": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+    "final_method_tag": "repocontext-v1-final",
+    "phase8_protocol_lock_sha256": "050a63f6871c0896f4932c722b053b7a89f368b3d7aaf7d94ec57abd03bd3498"
+  },
+  "phase8a_gpu_readiness_identity": {
+    "commit": "22d70b30ff530efc0a4cecad7e6d344052d40cf0",
+    "final_dense_cache_audit_sha256": "d15fa0c08986f668129fe1cbba472d382d104955eb88b68a4f0664ad009eaf4e",
+    "final_manifest_sha256": "6b418ab4f41b339f9b9b1e7a1fc274973be3e705a4a140b83c7a0d30f388e995",
+    "status": "READY_FOR_PHASE_8B",
+    "tag": "phase8a-gpu-ready"
+  },
+  "relations_changed_after_test": false,
+  "reproducibility": {
+    "candidate_fingerprint_mismatch_instance_ids": [],
+    "checked_instance_ids": [
+      "pallets__flask-5014",
+      "matplotlib__matplotlib-21568",
+      "django__django-10554"
+    ],
+    "graph_signature_mismatch_instance_ids": [],
+    "ordered_top5_identity_mismatches": [],
+    "status": "PASS"
+  },
+  "selected_configuration_changed": false,
+  "status": "official_test90_evaluation_complete",
+  "test_results_used_for_tuning": false,
+  "v2_initiated_after_test": false
+}

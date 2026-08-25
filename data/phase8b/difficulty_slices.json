@@ -1,0 +1,210 @@
+{
+  "descriptive_only": true,
+  "phase": "8B",
+  "slices": {
+    "explicit_file_false": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.45454545454545453,
+            "FileMRR@5": 0.3075757575757576,
+            "FileRecall@5": 0.4303030303030303,
+            "task_count": 55
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.2631578947368421,
+            "SymbolMRR@5": 0.13464912280701755,
+            "SymbolRecall@5": 0.25,
+            "task_count": 38
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.7454545454545455,
+            "FileMRR@5": 0.5748484848484848,
+            "FileRecall@5": 0.696969696969697,
+            "task_count": 55
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.34210526315789475,
+            "SymbolMRR@5": 0.20043859649122805,
+            "SymbolRecall@5": 0.3201754385964912,
+            "task_count": 38
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 55
+    },
+    "explicit_file_true": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.7428571428571429,
+            "FileMRR@5": 0.5876190476190476,
+            "FileRecall@5": 0.657482993197279,
+            "task_count": 35
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.6071428571428571,
+            "SymbolMRR@5": 0.4345238095238095,
+            "SymbolRecall@5": 0.5102040816326531,
+            "task_count": 28
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.8571428571428571,
+            "FileMRR@5": 0.7257142857142856,
+            "FileRecall@5": 0.757482993197279,
+            "task_count": 35
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.6785714285714286,
+            "SymbolMRR@5": 0.5071428571428571,
+            "SymbolRecall@5": 0.5660076530612245,
+            "task_count": 28
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 35
+    },
+    "explicit_symbol_false": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.5217391304347826,
+            "FileMRR@5": 0.35833333333333334,
+            "FileRecall@5": 0.483695652173913,
+            "task_count": 46
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.25806451612903225,
+            "SymbolMRR@5": 0.13010752688172042,
+            "SymbolRecall@5": 0.22580645161290322,
+            "task_count": 31
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.8043478260869565,
+            "FileMRR@5": 0.6623188405797101,
+            "FileRecall@5": 0.7409420289855073,
+            "task_count": 46
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.3548387096774194,
+            "SymbolMRR@5": 0.19569892473118278,
+            "SymbolRecall@5": 0.3064516129032258,
+            "task_count": 31
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 46
+    },
+    "explicit_symbol_true": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.6136363636363636,
+            "FileMRR@5": 0.4772727272727273,
+            "FileRecall@5": 0.5551948051948051,
+            "task_count": 44
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.5428571428571428,
+            "SymbolMRR@5": 0.37857142857142856,
+            "SymbolRecall@5": 0.47959183673469385,
+            "task_count": 35
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.7727272727272727,
+            "FileMRR@5": 0.6034090909090909,
+            "FileRecall@5": 0.6991341991341992,
+            "task_count": 44
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.6,
+            "SymbolMRR@5": 0.45,
+            "SymbolRecall@5": 0.5289965986394558,
+            "task_count": 35
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 44
+    },
+    "multi_file_false": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.5512820512820513,
+            "FileMRR@5": 0.40534188034188035,
+            "FileRecall@5": 0.5512820512820513,
+            "task_count": 78
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.3770491803278688,
+            "SymbolMRR@5": 0.22868852459016392,
+            "SymbolRecall@5": 0.36885245901639346,
+            "task_count": 61
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.7564102564102564,
+            "FileMRR@5": 0.6194444444444445,
+            "FileRecall@5": 0.7564102564102564,
+            "task_count": 78
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.45901639344262296,
+            "SymbolMRR@5": 0.30300546448087434,
+            "SymbolRecall@5": 0.43715846994535523,
+            "task_count": 61
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 78
+    },
+    "multi_file_true": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.6666666666666666,
+            "FileMRR@5": 0.4888888888888889,
+            "FileRecall@5": 0.306547619047619,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.8,
+            "SymbolMRR@5": 0.6666666666666667,
+            "SymbolRecall@5": 0.2571428571428572,
+            "task_count": 5
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 1.0,
+            "FileMRR@5": 0.725,
+            "FileRecall@5": 0.4871031746031746,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.8,
+            "SymbolMRR@5": 0.6666666666666667,
+            "SymbolRecall@5": 0.2696428571428572,
+            "task_count": 5
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 12
+    }
+  }
+}

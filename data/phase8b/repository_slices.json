@@ -1,0 +1,312 @@
+{
+  "descriptive_only": true,
+  "phase": "8B",
+  "repositories": {
+    "astropy/astropy": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.6923076923076923,
+            "FileMRR@5": 0.4807692307692308,
+            "FileRecall@5": 0.6410256410256411,
+            "task_count": 13
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.4,
+            "SymbolMRR@5": 0.17833333333333332,
+            "SymbolRecall@5": 0.4,
+            "task_count": 10
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.9230769230769231,
+            "FileMRR@5": 0.7,
+            "FileRecall@5": 0.8333333333333334,
+            "task_count": 13
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.5,
+            "SymbolMRR@5": 0.17333333333333334,
+            "SymbolRecall@5": 0.45,
+            "task_count": 10
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 13
+    },
+    "django/django": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.5384615384615384,
+            "FileMRR@5": 0.4256410256410256,
+            "FileRecall@5": 0.4807692307692308,
+            "task_count": 13
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.5,
+            "SymbolMRR@5": 0.4166666666666667,
+            "SymbolRecall@5": 0.5,
+            "task_count": 6
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.7692307692307693,
+            "FileMRR@5": 0.5794871794871794,
+            "FileRecall@5": 0.6730769230769231,
+            "task_count": 13
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.5,
+            "SymbolMRR@5": 0.4166666666666667,
+            "SymbolRecall@5": 0.5,
+            "task_count": 6
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 13
+    },
+    "matplotlib/matplotlib": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.15384615384615385,
+            "FileMRR@5": 0.11538461538461539,
+            "FileRecall@5": 0.15384615384615385,
+            "task_count": 13
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.0,
+            "SymbolMRR@5": 0.0,
+            "SymbolRecall@5": 0.0,
+            "task_count": 13
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.6153846153846154,
+            "FileMRR@5": 0.4025641025641026,
+            "FileRecall@5": 0.5641025641025641,
+            "task_count": 13
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.0,
+            "SymbolMRR@5": 0.0,
+            "SymbolRecall@5": 0.0,
+            "task_count": 13
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 13
+    },
+    "mwaskom/seaborn": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.5,
+            "FileMRR@5": 0.5,
+            "FileRecall@5": 0.5,
+            "task_count": 2
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 1.0,
+            "SymbolMRR@5": 1.0,
+            "SymbolRecall@5": 0.5,
+            "task_count": 1
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.5,
+            "FileMRR@5": 0.5,
+            "FileRecall@5": 0.5,
+            "task_count": 2
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 1.0,
+            "SymbolMRR@5": 1.0,
+            "SymbolRecall@5": 0.5,
+            "task_count": 1
+          }
+        }
+      },
+      "small_n": true,
+      "task_count": 2
+    },
+    "pallets/flask": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 1.0,
+            "FileMRR@5": 0.3333333333333333,
+            "FileRecall@5": 1.0,
+            "task_count": 1
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.0,
+            "SymbolMRR@5": 0.0,
+            "SymbolRecall@5": 0.0,
+            "task_count": 1
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 1.0,
+            "FileMRR@5": 0.5,
+            "FileRecall@5": 1.0,
+            "task_count": 1
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.0,
+            "SymbolMRR@5": 0.0,
+            "SymbolRecall@5": 0.0,
+            "task_count": 1
+          }
+        }
+      },
+      "small_n": true,
+      "task_count": 1
+    },
+    "pytest-dev/pytest": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.3333333333333333,
+            "FileMRR@5": 0.1597222222222222,
+            "FileRecall@5": 0.3333333333333333,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.16666666666666666,
+            "SymbolMRR@5": 0.05555555555555555,
+            "SymbolRecall@5": 0.16666666666666666,
+            "task_count": 6
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.75,
+            "FileMRR@5": 0.5611111111111111,
+            "FileRecall@5": 0.7083333333333334,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.3333333333333333,
+            "SymbolMRR@5": 0.2222222222222222,
+            "SymbolRecall@5": 0.3333333333333333,
+            "task_count": 6
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 12
+    },
+    "scikit-learn/scikit-learn": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.8333333333333334,
+            "FileMRR@5": 0.6069444444444444,
+            "FileRecall@5": 0.7916666666666666,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.7272727272727273,
+            "SymbolMRR@5": 0.5,
+            "SymbolRecall@5": 0.6590909090909091,
+            "task_count": 11
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.9166666666666666,
+            "FileMRR@5": 0.875,
+            "FileRecall@5": 0.875,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.8181818181818182,
+            "SymbolMRR@5": 0.7272727272727273,
+            "SymbolRecall@5": 0.725378787878788,
+            "task_count": 11
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 12
+    },
+    "sphinx-doc/sphinx": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.5833333333333334,
+            "FileMRR@5": 0.4236111111111111,
+            "FileRecall@5": 0.4583333333333333,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.375,
+            "SymbolMRR@5": 0.13541666666666666,
+            "SymbolRecall@5": 0.25,
+            "task_count": 8
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.75,
+            "FileMRR@5": 0.638888888888889,
+            "FileRecall@5": 0.6527777777777778,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.5,
+            "SymbolMRR@5": 0.2708333333333333,
+            "SymbolRecall@5": 0.375,
+            "task_count": 8
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 12
+    },
+    "sympy/sympy": {
+      "methods": {
+        "hybrid_rrf": {
+          "file": {
+            "FileHit@5": 0.8333333333333334,
+            "FileMRR@5": 0.7152777777777778,
+            "FileRecall@5": 0.7579365079365079,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.7,
+            "SymbolMRR@5": 0.5083333333333333,
+            "SymbolRecall@5": 0.6035714285714285,
+            "task_count": 10
+          }
+        },
+        "repocontext_v1": {
+          "file": {
+            "FileHit@5": 0.8333333333333334,
+            "FileMRR@5": 0.7291666666666666,
+            "FileRecall@5": 0.7579365079365079,
+            "task_count": 12
+          },
+          "symbol_complete": {
+            "SymbolHit@5": 0.8,
+            "SymbolMRR@5": 0.5083333333333333,
+            "SymbolRecall@5": 0.7035714285714285,
+            "task_count": 10
+          }
+        }
+      },
+      "small_n": false,
+      "task_count": 12
+    }
+  }
+}
