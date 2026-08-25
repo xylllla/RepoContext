@@ -1,0 +1,25 @@
+{
+  "dense_cache_root": "/root/autodl-tmp/RepoContext/data/cache/embeddings",
+  "embedding_arrays_in_artifacts": false,
+  "largest_individual_cache": {
+    "cache_path": "data/cache/embeddings/330e269758c71c16681baad0394c2a426b84964f122768d19d220e168cbbae59",
+    "cache_size_bytes": 100000209,
+    "instance_id": "django__django-10554",
+    "repo": "django/django"
+  },
+  "new_storage_written_bytes": 3913490388,
+  "per_repository_cache_bytes": {
+    "astropy/astropy": 745511331,
+    "django/django": 1287791713,
+    "matplotlib/matplotlib": 439731561,
+    "mwaskom/seaborn": 17054800,
+    "pallets/flask": 3081271,
+    "pytest-dev/pytest": 166336102,
+    "scikit-learn/scikit-learn": 300995987,
+    "sphinx-doc/sphinx": 269475734,
+    "sympy/sympy": 909718351
+  },
+  "persistent_storage_confirmed": true,
+  "phase": "8A-GPU",
+  "test90_cache_storage_bytes": 4139696850
+}

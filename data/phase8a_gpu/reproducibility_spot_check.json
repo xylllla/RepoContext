@@ -1,0 +1,57 @@
+{
+  "phase": "8A-GPU",
+  "records": [
+    {
+      "cache_candidate_fingerprint": "7f4eae88879ca93f3e7b69f093b00bc4595820d737b263ad9448585724182388",
+      "cache_load_success": true,
+      "candidate_count": 967,
+      "candidate_fingerprint": "7f4eae88879ca93f3e7b69f093b00bc4595820d737b263ad9448585724182388",
+      "embedding_dimension": 768,
+      "embedding_row_count": 967,
+      "instance_id": "pallets__flask-5014",
+      "max_seq_length": 8192,
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "normalize_embeddings": true,
+      "repo": "pallets/flask",
+      "row_norms_valid": true,
+      "size_class": "small",
+      "status": "PASS"
+    },
+    {
+      "cache_candidate_fingerprint": "350a793fbf87dd8a4ffc558babd528d2e9ef6dc4009d397998399e178319e849",
+      "cache_load_success": true,
+      "candidate_count": 10677,
+      "candidate_fingerprint": "350a793fbf87dd8a4ffc558babd528d2e9ef6dc4009d397998399e178319e849",
+      "embedding_dimension": 768,
+      "embedding_row_count": 10677,
+      "instance_id": "matplotlib__matplotlib-21568",
+      "max_seq_length": 8192,
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "normalize_embeddings": true,
+      "repo": "matplotlib/matplotlib",
+      "row_norms_valid": true,
+      "size_class": "medium",
+      "status": "PASS"
+    },
+    {
+      "cache_candidate_fingerprint": "dcb3cde262d400099106f0b0b45d37265fd033c06fd5c8e8f39952447c0ea796",
+      "cache_load_success": true,
+      "candidate_count": 31219,
+      "candidate_fingerprint": "dcb3cde262d400099106f0b0b45d37265fd033c06fd5c8e8f39952447c0ea796",
+      "embedding_dimension": 768,
+      "embedding_row_count": 31219,
+      "instance_id": "django__django-10554",
+      "max_seq_length": 8192,
+      "model_id": "nomic-ai/CodeRankEmbed",
+      "model_revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+      "normalize_embeddings": true,
+      "repo": "django/django",
+      "row_norms_valid": true,
+      "size_class": "large",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}
