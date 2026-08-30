@@ -1,0 +1,107 @@
+{
+  "dev": {
+    "comparisons": [
+      {
+        "absolute_difference": 0.13888888888888895,
+        "hybrid": 0.5772222222222222,
+        "metric": "FileMRR@5",
+        "repocontext_v1": 0.7161111111111111,
+        "scope": "file"
+      },
+      {
+        "absolute_difference": 0.10000000000000009,
+        "hybrid": 0.7333333333333333,
+        "metric": "FileHit@5",
+        "repocontext_v1": 0.8333333333333334,
+        "scope": "file"
+      },
+      {
+        "absolute_difference": 0.09166666666666667,
+        "hybrid": 0.6916666666666667,
+        "metric": "FileRecall@5",
+        "repocontext_v1": 0.7833333333333333,
+        "scope": "file"
+      },
+      {
+        "absolute_difference": 0.08412698412698405,
+        "hybrid": 0.4,
+        "metric": "SymbolMRR@5",
+        "repocontext_v1": 0.4841269841269841,
+        "scope": "symbol_complete"
+      },
+      {
+        "absolute_difference": 0.09523809523809523,
+        "hybrid": 0.5714285714285714,
+        "metric": "SymbolHit@5",
+        "repocontext_v1": 0.6666666666666666,
+        "scope": "symbol_complete"
+      },
+      {
+        "absolute_difference": 0.09523809523809523,
+        "hybrid": 0.5714285714285714,
+        "metric": "SymbolRecall@5",
+        "repocontext_v1": 0.6666666666666666,
+        "scope": "symbol_complete"
+      }
+    ],
+    "complete_symbol_denominator": 21,
+    "repository_count": 3,
+    "task_count": 30,
+    "used_for_finite_configuration_selection": true
+  },
+  "interpretation": "Dev30 selected one configuration from the frozen finite grid. Test90 was repository-disjoint and evaluated once after the method was frozen; Dev and Test are reported separately and are not pooled.",
+  "phase": "8C",
+  "pooling_performed": false,
+  "repository_overlap": [],
+  "test": {
+    "comparisons": [
+      {
+        "absolute_difference": 0.21703703703703697,
+        "hybrid": 0.4164814814814815,
+        "metric": "FileMRR@5",
+        "repocontext_v1": 0.6335185185185185,
+        "scope": "file"
+      },
+      {
+        "absolute_difference": 0.2222222222222222,
+        "hybrid": 0.5666666666666667,
+        "metric": "FileHit@5",
+        "repocontext_v1": 0.7888888888888889,
+        "scope": "file"
+      },
+      {
+        "absolute_difference": 0.20185185185185184,
+        "hybrid": 0.5186507936507937,
+        "metric": "FileRecall@5",
+        "repocontext_v1": 0.7205026455026455,
+        "scope": "file"
+      },
+      {
+        "absolute_difference": 0.06868686868686869,
+        "hybrid": 0.26186868686868686,
+        "metric": "SymbolMRR@5",
+        "repocontext_v1": 0.33055555555555555,
+        "scope": "symbol_complete"
+      },
+      {
+        "absolute_difference": 0.07575757575757575,
+        "hybrid": 0.4090909090909091,
+        "metric": "SymbolHit@5",
+        "repocontext_v1": 0.48484848484848486,
+        "scope": "symbol_complete"
+      },
+      {
+        "absolute_difference": 0.06407828282828287,
+        "hybrid": 0.36038961038961037,
+        "metric": "SymbolRecall@5",
+        "repocontext_v1": 0.42446789321789324,
+        "scope": "symbol_complete"
+      }
+    ],
+    "complete_symbol_denominator": 66,
+    "repo_disjoint_from_dev": true,
+    "repository_count": 9,
+    "task_count": 90,
+    "used_once_after_method_freeze": true
+  }
+}

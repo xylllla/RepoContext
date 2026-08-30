@@ -1,0 +1,75 @@
+{
+  "final_method_fingerprint": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+  "method_modified": false,
+  "output_artifact_sha256": {
+    "case_studies.jsonl": "e00f85be21357b34e989dc4272b2ab963c807ee1aec94ddcd6c83222477a5e15",
+    "confidence_intervals.json": "df5a17c1bfc855ea165605f935e0aeb9159d7d557c0b2621f2cb1b80e2548594",
+    "final_claims.md": "85dc5a6a5fc16ef032e47f45f19efe28ef496beb06dc7b32f77a7ef9d0f60d27",
+    "generalization_summary.json": "55650e7c32fb8614465aa82e6931655c2742ff90c05eb0e2807d9158636201c1",
+    "significance_tests.json": "4a8a16393bd92d8fbc0c7b6e7f15b94c45477d0a0bfd52c3474c5ba16477deab",
+    "statistical_analysis.json": "11a5a2535bfe8aefad47ab8e739c2fbf7054ea311bb6fffb5011fbd443934e8e",
+    "summary.md": "a0e0ae1936ca83dbc68e89b8064bd90fe9ea6e41182322df4c6533ebed58da2d"
+  },
+  "phase": "8C",
+  "retrieval_rerun": false,
+  "source_artifact_sha256": {
+    "phase7c4_dev_evidence": "bbab423969f3441e7c6a94a34c2f9216488255f0f415dc529f5207064e7ca18e",
+    "phase8b_difficulty_slices": "c4599b320cd2dbbb6daa69c93faa6ce38f17db594a7b4722c9bb46d318c3eee4",
+    "phase8b_method_summary": "48fc769b5703e3c1eb58d32cbc0c6846b7c1b1ad4a6ad8a887c0fd603134cf1a",
+    "phase8b_per_task_results": "9aa2e8d638b88a152dfb9df6ed566aab960cf09c0e630808864c2b0adfb4063c",
+    "phase8b_repository_slices": "25f9d761810a36c676c4acd239a5587a519e2e15793f6658dd562ca08cd19767"
+  },
+  "source_phase8b_manifest_sha256": "cd8f1d0c560e8d5f8eeee16843910d3a9fbe1dc02992b24673bd014ed9de1ac6",
+  "source_phase8b_status": "official_test90_evaluation_complete",
+  "statistical_protocol": {
+    "exact_mcnemar": {
+      "metrics": [
+        "file:FileHit@5",
+        "symbol_complete:SymbolHit@5"
+      ],
+      "sidedness": "two-sided"
+    },
+    "multiple_comparison_control": {
+      "alpha": 0.05,
+      "hypothesis_count": 6,
+      "method": "Holm-Bonferroni"
+    },
+    "paired_bootstrap": {
+      "confidence_level": 0.95,
+      "interval": "percentile",
+      "metrics": [
+        "file:FileMRR@5",
+        "file:FileRecall@5",
+        "symbol_complete:SymbolMRR@5",
+        "symbol_complete:SymbolRecall@5"
+      ],
+      "paired_unit": "task",
+      "resamples": 20000,
+      "seed": 20260825
+    },
+    "paired_sign_flip": {
+      "metrics": [
+        "file:FileMRR@5",
+        "file:FileRecall@5",
+        "symbol_complete:SymbolMRR@5",
+        "symbol_complete:SymbolRecall@5"
+      ],
+      "monte_carlo_p_value_correction": "plus_one",
+      "permutations": 100000,
+      "seed": 20260825,
+      "sidedness": "two-sided"
+    },
+    "primary_hypotheses": [
+      "file:FileMRR@5",
+      "file:FileHit@5",
+      "file:FileRecall@5",
+      "symbol_complete:SymbolMRR@5",
+      "symbol_complete:SymbolHit@5",
+      "symbol_complete:SymbolRecall@5"
+    ]
+  },
+  "status": "final_statistical_analysis_complete",
+  "test_ranking_regenerated": false,
+  "test_results_used_for_tuning": false,
+  "v2_initiated": false
+}

@@ -1,0 +1,621 @@
+{
+  "analysis_source": "frozen_phase8b_artifacts_only",
+  "case_study_selection_is_descriptive_only": true,
+  "difficulty_robustness": {
+    "descriptive_only": true,
+    "slice_based_tuning_performed": false,
+    "slices": {
+      "explicit_file_false": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.29090909090909095,
+            "direction": "improved",
+            "hybrid": 0.45454545454545453,
+            "repocontext_v1": 0.7454545454545455
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.2672727272727272,
+            "direction": "improved",
+            "hybrid": 0.3075757575757576,
+            "repocontext_v1": 0.5748484848484848
+          },
+          "FileRecall@5": {
+            "absolute_difference": 0.2666666666666667,
+            "direction": "improved",
+            "hybrid": 0.4303030303030303,
+            "repocontext_v1": 0.696969696969697
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.07894736842105265,
+            "direction": "improved",
+            "hybrid": 0.2631578947368421,
+            "repocontext_v1": 0.34210526315789475
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.06578947368421051,
+            "direction": "improved",
+            "hybrid": 0.13464912280701755,
+            "repocontext_v1": 0.20043859649122805
+          },
+          "SymbolRecall@5": {
+            "absolute_difference": 0.07017543859649122,
+            "direction": "improved",
+            "hybrid": 0.25,
+            "repocontext_v1": 0.3201754385964912
+          }
+        },
+        "small_n": false,
+        "task_count": 55
+      },
+      "explicit_file_true": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.11428571428571421,
+            "direction": "improved",
+            "hybrid": 0.7428571428571429,
+            "repocontext_v1": 0.8571428571428571
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.13809523809523805,
+            "direction": "improved",
+            "hybrid": 0.5876190476190476,
+            "repocontext_v1": 0.7257142857142856
+          },
+          "FileRecall@5": {
+            "absolute_difference": 0.09999999999999998,
+            "direction": "improved",
+            "hybrid": 0.657482993197279,
+            "repocontext_v1": 0.757482993197279
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.07142857142857151,
+            "direction": "improved",
+            "hybrid": 0.6071428571428571,
+            "repocontext_v1": 0.6785714285714286
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.07261904761904764,
+            "direction": "improved",
+            "hybrid": 0.4345238095238095,
+            "repocontext_v1": 0.5071428571428571
+          },
+          "SymbolRecall@5": {
+            "absolute_difference": 0.0558035714285714,
+            "direction": "improved",
+            "hybrid": 0.5102040816326531,
+            "repocontext_v1": 0.5660076530612245
+          }
+        },
+        "small_n": false,
+        "task_count": 35
+      },
+      "explicit_symbol_false": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.28260869565217395,
+            "direction": "improved",
+            "hybrid": 0.5217391304347826,
+            "repocontext_v1": 0.8043478260869565
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.3039855072463768,
+            "direction": "improved",
+            "hybrid": 0.35833333333333334,
+            "repocontext_v1": 0.6623188405797101
+          },
+          "FileRecall@5": {
+            "absolute_difference": 0.2572463768115943,
+            "direction": "improved",
+            "hybrid": 0.483695652173913,
+            "repocontext_v1": 0.7409420289855073
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.09677419354838712,
+            "direction": "improved",
+            "hybrid": 0.25806451612903225,
+            "repocontext_v1": 0.3548387096774194
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.06559139784946236,
+            "direction": "improved",
+            "hybrid": 0.13010752688172042,
+            "repocontext_v1": 0.19569892473118278
+          },
+          "SymbolRecall@5": {
+            "absolute_difference": 0.08064516129032259,
+            "direction": "improved",
+            "hybrid": 0.22580645161290322,
+            "repocontext_v1": 0.3064516129032258
+          }
+        },
+        "small_n": false,
+        "task_count": 46
+      },
+      "explicit_symbol_true": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.15909090909090906,
+            "direction": "improved",
+            "hybrid": 0.6136363636363636,
+            "repocontext_v1": 0.7727272727272727
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.1261363636363636,
+            "direction": "improved",
+            "hybrid": 0.4772727272727273,
+            "repocontext_v1": 0.6034090909090909
+          },
+          "FileRecall@5": {
+            "absolute_difference": 0.14393939393939403,
+            "direction": "improved",
+            "hybrid": 0.5551948051948051,
+            "repocontext_v1": 0.6991341991341992
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.05714285714285716,
+            "direction": "improved",
+            "hybrid": 0.5428571428571428,
+            "repocontext_v1": 0.6
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.07142857142857145,
+            "direction": "improved",
+            "hybrid": 0.37857142857142856,
+            "repocontext_v1": 0.45
+          },
+          "SymbolRecall@5": {
+            "absolute_difference": 0.04940476190476195,
+            "direction": "improved",
+            "hybrid": 0.47959183673469385,
+            "repocontext_v1": 0.5289965986394558
+          }
+        },
+        "small_n": false,
+        "task_count": 44
+      },
+      "multi_file_false": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.20512820512820507,
+            "direction": "improved",
+            "hybrid": 0.5512820512820513,
+            "repocontext_v1": 0.7564102564102564
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.21410256410256412,
+            "direction": "improved",
+            "hybrid": 0.40534188034188035,
+            "repocontext_v1": 0.6194444444444445
+          },
+          "FileRecall@5": {
+            "absolute_difference": 0.20512820512820507,
+            "direction": "improved",
+            "hybrid": 0.5512820512820513,
+            "repocontext_v1": 0.7564102564102564
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.08196721311475413,
+            "direction": "improved",
+            "hybrid": 0.3770491803278688,
+            "repocontext_v1": 0.45901639344262296
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.07431693989071042,
+            "direction": "improved",
+            "hybrid": 0.22868852459016392,
+            "repocontext_v1": 0.30300546448087434
+          },
+          "SymbolRecall@5": {
+            "absolute_difference": 0.06830601092896177,
+            "direction": "improved",
+            "hybrid": 0.36885245901639346,
+            "repocontext_v1": 0.43715846994535523
+          }
+        },
+        "small_n": false,
+        "task_count": 78
+      },
+      "multi_file_true": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.33333333333333337,
+            "direction": "improved",
+            "hybrid": 0.6666666666666666,
+            "repocontext_v1": 1.0
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.2361111111111111,
+            "direction": "improved",
+            "hybrid": 0.4888888888888889,
+            "repocontext_v1": 0.725
+          },
+          "FileRecall@5": {
+            "absolute_difference": 0.18055555555555558,
+            "direction": "improved",
+            "hybrid": 0.306547619047619,
+            "repocontext_v1": 0.4871031746031746
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.8,
+            "repocontext_v1": 0.8
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.6666666666666667,
+            "repocontext_v1": 0.6666666666666667
+          },
+          "SymbolRecall@5": {
+            "absolute_difference": 0.012500000000000011,
+            "direction": "improved",
+            "hybrid": 0.2571428571428572,
+            "repocontext_v1": 0.2696428571428572
+          }
+        },
+        "small_n": false,
+        "task_count": 12
+      }
+    }
+  },
+  "effects": [
+    {
+      "absolute_difference": 0.21703703703703697,
+      "hybrid_mean": 0.4164814814814815,
+      "metric": "FileMRR@5",
+      "n": 90,
+      "relative_improvement_vs_hybrid_percent": 52.112049799911055,
+      "repocontext_v1_mean": 0.6335185185185185,
+      "scope": "file"
+    },
+    {
+      "absolute_difference": 0.2222222222222222,
+      "hybrid_mean": 0.5666666666666667,
+      "metric": "FileHit@5",
+      "n": 90,
+      "percentage_point_difference": 22.22222222222222,
+      "repocontext_v1_mean": 0.7888888888888889,
+      "scope": "file"
+    },
+    {
+      "absolute_difference": 0.20185185185185184,
+      "hybrid_mean": 0.5186507936507937,
+      "metric": "FileRecall@5",
+      "n": 90,
+      "percentage_point_difference": 20.185185185185183,
+      "repocontext_v1_mean": 0.7205026455026455,
+      "scope": "file"
+    },
+    {
+      "absolute_difference": 0.06868686868686869,
+      "hybrid_mean": 0.26186868686868686,
+      "metric": "SymbolMRR@5",
+      "n": 66,
+      "relative_improvement_vs_hybrid_percent": 26.229508196721312,
+      "repocontext_v1_mean": 0.33055555555555555,
+      "scope": "symbol_complete"
+    },
+    {
+      "absolute_difference": 0.07575757575757575,
+      "hybrid_mean": 0.4090909090909091,
+      "metric": "SymbolHit@5",
+      "n": 66,
+      "percentage_point_difference": 7.575757575757574,
+      "repocontext_v1_mean": 0.48484848484848486,
+      "scope": "symbol_complete"
+    },
+    {
+      "absolute_difference": 0.06407828282828287,
+      "hybrid_mean": 0.36038961038961037,
+      "metric": "SymbolRecall@5",
+      "n": 66,
+      "percentage_point_difference": 6.407828282828287,
+      "repocontext_v1_mean": 0.42446789321789324,
+      "scope": "symbol_complete"
+    }
+  ],
+  "freeze_verification": {
+    "candidate_fingerprint_mismatch_count": 0,
+    "complete_symbol_denominator": 66,
+    "final_method_fingerprint": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+    "official_test_task_count": 90,
+    "selected_configuration_changed": false,
+    "source_phase8b_manifest_sha256": "cd8f1d0c560e8d5f8eeee16843910d3a9fbe1dc02992b24673bd014ed9de1ac6",
+    "source_phase8b_status": "official_test90_evaluation_complete",
+    "status": "PASS",
+    "test_results_used_for_tuning": false,
+    "v2_initiated_after_test": false
+  },
+  "method_modified": false,
+  "phase": "8C",
+  "primary_metric_order": [
+    "file:FileMRR@5",
+    "file:FileHit@5",
+    "file:FileRecall@5",
+    "symbol_complete:SymbolMRR@5",
+    "symbol_complete:SymbolHit@5",
+    "symbol_complete:SymbolRecall@5"
+  ],
+  "repository_robustness": {
+    "descriptive_only": true,
+    "per_repository_hypothesis_tests_performed": false,
+    "repositories": {
+      "astropy/astropy": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.23076923076923084,
+            "direction": "improved",
+            "hybrid": 0.6923076923076923,
+            "repocontext_v1": 0.9230769230769231
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.21923076923076917,
+            "direction": "improved",
+            "hybrid": 0.4807692307692308,
+            "repocontext_v1": 0.7
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.09999999999999998,
+            "direction": "improved",
+            "hybrid": 0.4,
+            "repocontext_v1": 0.5
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": -0.004999999999999977,
+            "direction": "worsened",
+            "hybrid": 0.17833333333333332,
+            "repocontext_v1": 0.17333333333333334
+          }
+        },
+        "small_n": false,
+        "task_count": 13
+      },
+      "django/django": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.23076923076923084,
+            "direction": "improved",
+            "hybrid": 0.5384615384615384,
+            "repocontext_v1": 0.7692307692307693
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.1538461538461538,
+            "direction": "improved",
+            "hybrid": 0.4256410256410256,
+            "repocontext_v1": 0.5794871794871794
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.5,
+            "repocontext_v1": 0.5
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.4166666666666667,
+            "repocontext_v1": 0.4166666666666667
+          }
+        },
+        "small_n": false,
+        "task_count": 13
+      },
+      "matplotlib/matplotlib": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.46153846153846156,
+            "direction": "improved",
+            "hybrid": 0.15384615384615385,
+            "repocontext_v1": 0.6153846153846154
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.28717948717948716,
+            "direction": "improved",
+            "hybrid": 0.11538461538461539,
+            "repocontext_v1": 0.4025641025641026
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.0,
+            "repocontext_v1": 0.0
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.0,
+            "repocontext_v1": 0.0
+          }
+        },
+        "small_n": false,
+        "task_count": 13
+      },
+      "mwaskom/seaborn": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.5,
+            "repocontext_v1": 0.5
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.5,
+            "repocontext_v1": 0.5
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 1.0,
+            "repocontext_v1": 1.0
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 1.0,
+            "repocontext_v1": 1.0
+          }
+        },
+        "small_n": true,
+        "task_count": 2
+      },
+      "pallets/flask": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 1.0,
+            "repocontext_v1": 1.0
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.16666666666666669,
+            "direction": "improved",
+            "hybrid": 0.3333333333333333,
+            "repocontext_v1": 0.5
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.0,
+            "repocontext_v1": 0.0
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.0,
+            "repocontext_v1": 0.0
+          }
+        },
+        "small_n": true,
+        "task_count": 1
+      },
+      "pytest-dev/pytest": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.4166666666666667,
+            "direction": "improved",
+            "hybrid": 0.3333333333333333,
+            "repocontext_v1": 0.75
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.4013888888888889,
+            "direction": "improved",
+            "hybrid": 0.1597222222222222,
+            "repocontext_v1": 0.5611111111111111
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.16666666666666666,
+            "direction": "improved",
+            "hybrid": 0.16666666666666666,
+            "repocontext_v1": 0.3333333333333333
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.16666666666666666,
+            "direction": "improved",
+            "hybrid": 0.05555555555555555,
+            "repocontext_v1": 0.2222222222222222
+          }
+        },
+        "small_n": false,
+        "task_count": 12
+      },
+      "scikit-learn/scikit-learn": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.08333333333333326,
+            "direction": "improved",
+            "hybrid": 0.8333333333333334,
+            "repocontext_v1": 0.9166666666666666
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.2680555555555556,
+            "direction": "improved",
+            "hybrid": 0.6069444444444444,
+            "repocontext_v1": 0.875
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.09090909090909094,
+            "direction": "improved",
+            "hybrid": 0.7272727272727273,
+            "repocontext_v1": 0.8181818181818182
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.2272727272727273,
+            "direction": "improved",
+            "hybrid": 0.5,
+            "repocontext_v1": 0.7272727272727273
+          }
+        },
+        "small_n": false,
+        "task_count": 12
+      },
+      "sphinx-doc/sphinx": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.16666666666666663,
+            "direction": "improved",
+            "hybrid": 0.5833333333333334,
+            "repocontext_v1": 0.75
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.21527777777777785,
+            "direction": "improved",
+            "hybrid": 0.4236111111111111,
+            "repocontext_v1": 0.638888888888889
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.125,
+            "direction": "improved",
+            "hybrid": 0.375,
+            "repocontext_v1": 0.5
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.13541666666666666,
+            "direction": "improved",
+            "hybrid": 0.13541666666666666,
+            "repocontext_v1": 0.2708333333333333
+          }
+        },
+        "small_n": false,
+        "task_count": 12
+      },
+      "sympy/sympy": {
+        "metrics": {
+          "FileHit@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.8333333333333334,
+            "repocontext_v1": 0.8333333333333334
+          },
+          "FileMRR@5": {
+            "absolute_difference": 0.01388888888888884,
+            "direction": "improved",
+            "hybrid": 0.7152777777777778,
+            "repocontext_v1": 0.7291666666666666
+          },
+          "SymbolHit@5": {
+            "absolute_difference": 0.10000000000000009,
+            "direction": "improved",
+            "hybrid": 0.7,
+            "repocontext_v1": 0.8
+          },
+          "SymbolMRR@5": {
+            "absolute_difference": 0.0,
+            "direction": "equal",
+            "hybrid": 0.5083333333333333,
+            "repocontext_v1": 0.5083333333333333
+          }
+        },
+        "small_n": false,
+        "task_count": 12
+      }
+    }
+  },
+  "retrieval_rerun": false,
+  "status": "final_statistical_analysis_complete",
+  "test_ranking_regenerated": false,
+  "test_results_used_for_tuning": false,
+  "v2_initiated": false
+}
