@@ -25,6 +25,10 @@ The official locked Test90 evaluation contains 90 tasks from nine repositories t
 | Hybrid RRF | 0.5667 | 0.5187 | 0.4165 |
 | **RepoContext-v1** | **0.7889** | **0.7205** | **0.6335** |
 
+![Locked Test90 main results](assets/fig2_test90_main_results.png)
+
+*Locked repo-disjoint Test90 performance. RepoContext-v1 improves all six aggregate primary metrics over Hybrid RRF; four remain significant after Holm correction.*
+
 Relative to Hybrid, RepoContext-v1 gains **+0.2170 File MRR@5**, or **+52.1% relative**. The paired 95% bootstrap confidence interval is `[0.1509, 0.2865]`, and the Holm-corrected randomization-test p-value is `0.000050`.
 
 File Hit@5 improves from `56.7%` to `78.9%` (**+22.2 percentage points**), while File Recall@5 improves from `51.9%` to `72.1%` (**+20.2 percentage points**).
@@ -60,6 +64,10 @@ flowchart LR
     P --> A[Role-aware reranking]
     A --> O[Ranked code context]
 ```
+
+![RepoContext-v1 method overview](assets/fig1_method_overview.png)
+
+*RepoContext-v1 architecture. Frozen Hybrid relevance seeds are followed by bounded one-hop structural propagation and role-aware reranking.*
 
 **Stage 1: hybrid relevance retrieval.** BM25 and `nomic-ai/CodeRankEmbed` independently rank the same candidate universe. Reciprocal-rank fusion combines their rankings with `rrf_k = 60` and a fusion depth of 100. Candidate embeddings are cached by the exact candidate fingerprint, model revision, representation, and truncation policy.
 
@@ -141,6 +149,8 @@ On the 66 complete-symbol tasks, the compact symbol-level results are:
 | **RepoContext-v1** | **0.4848** | **0.4245** | **0.3306** |
 
 These tables are descriptive summaries of the frozen artifacts. They are not regenerated estimates and do not imply end-to-end patch success.
+
+See the full experimental analysis in [results.md](results.md).
 
 ## 8. Dev30 Ablation
 

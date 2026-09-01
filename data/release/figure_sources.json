@@ -1,0 +1,123 @@
+{
+  "dataset_modified": false,
+  "figures": [
+    {
+      "figure_id": "fig1_method_overview",
+      "generation_script": "scripts/build_release_figures.py",
+      "metrics_used": [
+        "K_seed",
+        "lambda_struct",
+        "lambda_role",
+        "fixed_structural_denominator",
+        "relations"
+      ],
+      "output_paths": [
+        "assets/fig1_method_overview.svg",
+        "assets/fig1_method_overview.png"
+      ],
+      "output_sha256": {
+        "assets/fig1_method_overview.png": "c711d15e5de98b0ea62eff5854d741d50b76b0ee284c600211776429142044b9",
+        "assets/fig1_method_overview.svg": "b3ff00f8163494b42f2147adcb19dd2d3daa1aa133755e67de6cfc2de9d30d7b"
+      },
+      "retrieval_rerun": false,
+      "source_artifacts": [
+        {
+          "path": "data/phase7c4/repocontext_v1_final_manifest.json",
+          "sha256": "64f04419b560b9534119aa17b55489334fbc455ed89e120f3af2b9308bf32fe8"
+        }
+      ]
+    },
+    {
+      "figure_id": "fig2_test90_main_results",
+      "generation_script": "scripts/build_release_figures.py",
+      "metrics_used": [
+        "FileMRR@5",
+        "FileHit@5",
+        "FileRecall@5",
+        "SymbolMRR@5",
+        "SymbolHit@5",
+        "SymbolRecall@5"
+      ],
+      "output_paths": [
+        "assets/fig2_test90_main_results.svg",
+        "assets/fig2_test90_main_results.png"
+      ],
+      "output_sha256": {
+        "assets/fig2_test90_main_results.png": "ace94ab290ab95a7a1c0dd73a0e4106c9d999e8641c4c4347f491996c19b2030",
+        "assets/fig2_test90_main_results.svg": "2793a3c3c00ed54ed2a417a567e3b3d01a9852d187031c907c6db492dbf3674d"
+      },
+      "retrieval_rerun": false,
+      "source_artifacts": [
+        {
+          "path": "data/phase8b/method_summary.json",
+          "sha256": "48fc769b5703e3c1eb58d32cbc0c6846b7c1b1ad4a6ad8a887c0fd603134cf1a"
+        },
+        {
+          "path": "data/phase8c/significance_tests.json",
+          "sha256": "4a8a16393bd92d8fbc0c7b6e7f15b94c45477d0a0bfd52c3474c5ba16477deab"
+        }
+      ]
+    },
+    {
+      "figure_id": "fig3_dev_test_generalization",
+      "generation_script": "scripts/build_release_figures.py",
+      "metrics_used": [
+        "FileMRR@5",
+        "FileHit@5",
+        "FileRecall@5",
+        "SymbolMRR@5",
+        "SymbolHit@5",
+        "SymbolRecall@5"
+      ],
+      "output_paths": [
+        "assets/fig3_dev_test_generalization.svg",
+        "assets/fig3_dev_test_generalization.png"
+      ],
+      "output_sha256": {
+        "assets/fig3_dev_test_generalization.png": "aa5641d905c33d14b8349c09e8be587dd08fc7cb8d2d20170f89e75f0c086c51",
+        "assets/fig3_dev_test_generalization.svg": "9281d7a0875a55cdca55cb9ca143bb6ba6d19222ab1ec2a6cc130d63987dee15"
+      },
+      "retrieval_rerun": false,
+      "source_artifacts": [
+        {
+          "path": "data/phase8c/generalization_summary.json",
+          "sha256": "55650e7c32fb8614465aa82e6931655c2742ff90c05eb0e2807d9158636201c1"
+        }
+      ]
+    },
+    {
+      "figure_id": "fig4_repository_robustness",
+      "generation_script": "scripts/build_release_figures.py",
+      "metrics_used": [
+        "FileMRR@5",
+        "task_count"
+      ],
+      "output_paths": [
+        "assets/fig4_repository_robustness.svg",
+        "assets/fig4_repository_robustness.png"
+      ],
+      "output_sha256": {
+        "assets/fig4_repository_robustness.png": "0acecd67ecd34fbd23c9eeedeebe85e42bc70d8e4a774e7250695ced44e02138",
+        "assets/fig4_repository_robustness.svg": "2fe5c00603558b61c609ac024fd6fcc12e6a35e5fee05a1cc80bd05e8ac7d25c"
+      },
+      "retrieval_rerun": false,
+      "source_artifacts": [
+        {
+          "path": "data/phase8b/repository_slices.json",
+          "sha256": "25f9d761810a36c676c4acd239a5587a519e2e15793f6658dd562ca08cd19767"
+        }
+      ]
+    }
+  ],
+  "final_method_fingerprint": "848a40d4cb1f89a97e4f176245fc39f32c7955ee8ad56e35b5961422035f34b8",
+  "generation_script": "scripts/build_release_figures.py",
+  "gold_modified": false,
+  "method_modified": false,
+  "new_hypotheses_tested": false,
+  "phase": "9B",
+  "retrieval_rerun": false,
+  "schema_version": "1.0",
+  "source_phase8b_status": "official_test90_evaluation_complete",
+  "source_phase8c_status": "final_statistical_analysis_complete",
+  "test_ranking_regenerated": false
+}
